@@ -639,63 +639,14 @@ def enhance_cluster_metadata_with_llm(title: str, summary: str, current_category
     return None
 
 
-def enhance_prompt_with_gemini_flash(title: str, summary: str, category: str, api_key: str) -> Optional[str]:
-    """Use Gemini Flash to formulate a high-fidelity editorial visual prompt for Imagen 3."""
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={api_key}"
-    system_instruction = (
-        "You are an expert editorial art director for a premier news magazine. "
-        "Analyze the news headline, summary, and category to formulate a single, highly detailed, photorealistic editorial illustration prompt for Google Imagen 3.\n\n"
-        "Rules:\n"
-        "- Format: [Subject] + [Setting/Context] + [Symbolic visual storytelling elements] + [Lighting & 35mm photography style] + [Clean editorial composition].\n"
-        "- Aspect ratio: Landscape 16:9.\n"
-        "- Absolutely NO text, NO typography, NO titles, NO badges, NO logos, NO watermarks, NO icons.\n"
-        "- Avoid cheap flat icons, cartoonish graphics, or generic clipart.\n"
-        "- Output ONLY the prompt string without commentary or formatting quotes."
-    )
-    user_prompt = f"Category: {category}\nHeadline: {title}\nSummary: {summary}\nGenerate the Imagen 3 prompt:"
-    payload = {
-        "contents": [
-            {
-                "parts": [
-                    {"text": f"{system_instruction}\n\n{user_prompt}"}
-                ]
-            }
-        ],
-        "generationConfig": {
-            "temperature": 0.4,
-            "maxOutputTokens": 150
-        }
-    }
-    headers = {
-        "Content-Type": "application/json",
-        "User-Agent": USER_AGENT
-    }
-    try:
-        req = Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
-        with urlopen(req, timeout=15) as response:
-            resp_data = json.loads(response.read().decode("utf-8"))
-            candidates = resp_data.get("candidates", [])
-            if candidates:
-                parts = candidates[0].get("content", {}).get("parts", [])
-                if parts:
-                    prompt_text = parts[0].get("text", "").strip()
-                    prompt_text = prompt_text.replace('"', '').replace('`', '').strip()
-                    if prompt_text:
-                        print(f"info: Successfully constructed prompt using Gemini Flash: {prompt_text[:80]}...")
-                        return prompt_text
-    except Exception as e:
-        print(f"warn: Gemini Flash prompt construction failed: {e}", file=sys.stderr)
-    return None
-
-
 def enhance_prompt_with_llm(title: str, summary: str, category: str, api_key: str) -> Optional[str]:
     """Use Hugging Face Chat API to enhance a simple title & summary into a visual description prompt."""
     url = "https://router.huggingface.co/v1/chat/completions"
     
     system_instruction = (
-        "If no valid article image is available, generate an image-generation prompt for Google Imagen 3.\n\n"
+        "If no valid article image is available, generate an image-generation prompt for open-source diffusion models (FLUX / SDXL).\n\n"
         "First understand the article's factual subject and identify the most important visual concept.\n\n"
-        "Then create ONE concise Imagen 3 prompt following this structure:\n"
+        "Then create ONE concise editorial image prompt following this structure:\n"
         "[MAIN SUBJECT] + [CONTEXT/SETTING] + [IMPORTANT VISUAL ELEMENTS] + [COMPOSITION] + [LIGHTING/STYLE] + [EDITORIAL REQUIREMENTS]\n\n"
         "The image must communicate the article topic visually without inventing facts.\n\n"
         "Do not include:\n"
@@ -898,50 +849,6 @@ def extract_companies(title: str, summary: str, category: str) -> List[str]:
     return found[:3]
 
 
-def generate_gemini_image(prompt: str, api_key: str) -> Optional[bytes]:
-    """Generate image bytes using Google Imagen 3 (imagen-3.0-generate-002) via Gemini API."""
-    import base64
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key={api_key}"
-    payload = {
-        "instances": [
-            {
-                "prompt": prompt
-            }
-        ],
-        "parameters": {
-            "sampleCount": 1,
-            "aspectRatio": "16:9",
-            "outputMimeType": "image/jpeg"
-        }
-    }
-    headers = {
-        "Content-Type": "application/json",
-        "User-Agent": USER_AGENT
-    }
-    try:
-        req = Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
-        with urlopen(req, timeout=20) as response:
-            res = json.loads(response.read().decode("utf-8"))
-            print(f"debug: Google Imagen 3 response keys: {list(res.keys())}")
-            if "predictions" in res and len(res["predictions"]) > 0:
-                pred = res["predictions"][0]
-                img_b64 = pred.get("bytesBase64Encoded") or pred.get("imageBytes")
-                if img_b64:
-                    return base64.b64decode(img_b64)
-            else:
-                print(f"debug: predictions key not found in response: {res}")
-    except Exception as e:
-        error_details = str(e)
-        if hasattr(e, 'read'):
-            try:
-                err_body = e.read().decode('utf-8')
-                error_details = f"{e} - {err_body}"
-            except:
-                pass
-        print(f"warn: Google Imagen 3 generation failed: {error_details}", file=sys.stderr)
-    return None
-
-
 def generate_pollinations_image(prompt: str) -> Optional[bytes]:
     """Generate editorial image bytes using Pollinations AI (FLUX open diffusion model).
     Acts as a reliable zero-key LLM fallback image generation model."""
@@ -971,7 +878,7 @@ def generate_pollinations_image(prompt: str) -> Optional[bytes]:
 
 def fetch_ai_image(title: str, summary: str, category: str, trend_id: str) -> Optional[str]:
     import time
-    print(f"debug: Environment keys check - HF_API_KEY: {'present' if os.environ.get('HF_API_KEY') else 'missing'}, GEMINI_API_KEY: {'present' if os.environ.get('GEMINI_API_KEY') else 'missing'}")
+    print(f"debug: Environment keys check - HF_API_KEY: {'present' if os.environ.get('HF_API_KEY') else 'missing'}")
     generated_dir = BASE_DIR / "assets" / "images" / "generated"
     generated_dir.mkdir(parents=True, exist_ok=True)
     image_path = generated_dir / f"{trend_id}.jpg"
@@ -1001,16 +908,11 @@ def fetch_ai_image(title: str, summary: str, category: str, trend_id: str) -> Op
 
     print(f"info: Initiating image generation for cluster: {trend_id}...")
     
-    # 2. Construct enriched prompt using Gemini Flash (or HF LLM fallback)
-    gemini_key = os.environ.get("GEMINI_API_KEY")
+    # 2. Construct enriched prompt using Hugging Face open-source LLM
     api_key = os.environ.get("HF_API_KEY")
     enhanced_prompt = None
 
-    if gemini_key:
-        print("info: GEMINI_API_KEY detected. Enhancing prompt using Gemini Flash...")
-        enhanced_prompt = enhance_prompt_with_gemini_flash(title, summary, category, gemini_key)
-    
-    if not enhanced_prompt and api_key:
+    if api_key:
         print("info: Enhancing prompt using Hugging Face LLM...")
         enhanced_prompt = enhance_prompt_with_llm(title, summary, category, api_key)
         
@@ -1029,30 +931,7 @@ def fetch_ai_image(title: str, summary: str, category: str, trend_id: str) -> Op
 
     prompt_variations = [prompt_to_use]
 
-    # 2.5 Primary Model: Google Imagen 3 via Gemini API
-    if gemini_key:
-        print("info: GEMINI_API_KEY detected. Attempting generation with Google Imagen 3 (imagen-3.0-generate-002)...")
-        for p_idx, prompt in enumerate(prompt_variations):
-            print(f"info: Trying prompt variation {p_idx + 1} on Google Imagen 3...")
-            try:
-                image_bytes = generate_gemini_image(prompt, gemini_key)
-                if image_bytes:
-                    is_valid, validation_msg = validate_image_quality(image_bytes)
-                    if is_valid:
-                        try:
-                            image_path.write_bytes(image_bytes)
-                            print(f"info: AI image successfully generated and validated via Google Imagen 3: {image_path}")
-                            return f"assets/images/generated/{trend_id}.jpg", ""
-                        except Exception as e:
-                            print(f"warn: Failed to write Google Imagen 3 image bytes: {e}", file=sys.stderr)
-                    else:
-                        print(f"warn: Google Imagen 3 image failed quality validation: {validation_msg}", file=sys.stderr)
-            except Exception as e:
-                print(f"warn: Google Imagen 3 API Error: {str(e)}", file=sys.stderr)
-    else:
-        print("warn: GEMINI_API_KEY is missing. Skipping Google Imagen 3 generation.", file=sys.stderr)
-
-    # 2.6 Fallback Model 1: Hugging Face Open Source Models (FLUX.1-schnell / SDXL)
+    # 2.5 Primary Open-Source Models: Hugging Face Inference (FLUX.1-schnell / SDXL)
     hf_key = os.environ.get("HF_API_KEY")
     if hf_key:
         print("info: HF_API_KEY detected. Attempting generation with Hugging Face Open Source Models...")
