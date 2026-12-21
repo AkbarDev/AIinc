@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T22:58:35.074344+00:00",
-  "sources_scanned": 3101,
-  "feeds_polled": 79,
+  "generated_at": "2026-12-21T01:49:16.621458+00:00",
+  "sources_scanned": 3031,
+  "feeds_polled": 80,
   "feed_pool": 100,
   "continent_counts": {
-    "NA": 2636,
+    "NA": 2566,
     "SA": 0,
     "EU": 404,
     "AF": 0,
@@ -13,73 +13,133 @@
     "global": 0
   },
   "top_continent": "NA",
-  "clusters": 137,
+  "clusters": 152,
   "llm_radar": {
-    "lead_theme": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
-    "executive_summary": "Synthesized signal intelligence across 79 open publisher feeds. Detected high momentum in advertising, ai, brands.",
+    "lead_theme": "AI-Powered Cyberattacks Surge Due to Artex Security Tool",
+    "executive_summary": "Synthesized signal intelligence across 80 open publisher feeds. Detected high momentum in ads, advertising, ai.",
     "macro_signals": [
       {
-        "category": "TECHNOLOGY",
-        "headline": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
-        "insight": "\"If it replaces human creativity, then there's a problem.\"",
-        "score": 59.2,
-        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "category": "COMMERCE",
+        "headline": "AI-Powered Cyberattacks Surge Due to Artex Security Tool",
+        "insight": "Last month, the FBI issued a warning about Artex, an artificial intelligence-powered hacking framework that lets criminals reach privileged ...",
+        "score": 57.5,
+        "link": "https://www.pymnts.com/cybersecurity/2026/ai-powered-cyberattacks-surge-due-to-artex-security-tool/",
         "impact": "High Velocity"
       },
       {
-        "category": "BRANDS",
-        "headline": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
-        "insight": "OpenAI\u2019s Skydive, its voice-activated control system for computers, garnered a mixed reaction when it was unveiled last week .",
-        "score": 53.6,
-        "link": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
+        "category": "TECHNOLOGY",
+        "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "insight": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "score": 56.4,
+        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
         "impact": "Market Shift"
       },
       {
-        "category": "BRANDS",
-        "headline": "You\u2019ve got snail mail: Analog newsletters are booming",
-        "insight": "EJ Hill, an Albuquerque-based business strategist, wanted to create something that resonated with small business owners, something that spok...",
-        "score": 53.6,
-        "link": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming",
+        "category": "STARTUP",
+        "headline": "Google Cloud backs 10 Israeli cyber startups in new program",
+        "insight": "Founders were also offered chances to meet Google's AI experts and attend its Cyber Defense Summit.",
+        "score": 55.7,
+        "link": "https://www.techinasia.com/news/google-cloud-backs-10-israeli-cyber-startups-program",
         "impact": "Adoption Alert"
       }
     ],
     "category_velocity": {
-      "technology": 80,
+      "commerce": 75,
+      "technology": 87,
+      "startup": 99,
       "brands": 99,
       "media": 99,
-      "advertising": 36,
-      "startup": 99,
+      "ads": 56,
+      "advertising": 35,
       "digital-media": 25,
-      "ai": 36
+      "ai": 35
     },
-    "active_stories_count": 137
+    "active_stories_count": 152
   },
   "trends": [
     {
-      "id": "dune director says theres no ai in the film",
-      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "id": "aipowered cyberattacks surge due to artex security tool",
+      "title": "AI-Powered Cyberattacks Surge Due to Artex Security Tool",
+      "summary": "Last month, the FBI issued a warning about Artex, an artificial intelligence-powered hacking framework that lets criminals reach privileged enterprise access in under three hours.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Artex-AI-cyberattacks-2.jpeg?w=457",
+      "link": "https://www.pymnts.com/cybersecurity/2026/ai-powered-cyberattacks-surge-due-to-artex-security-tool/",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2026-12-21T00:55:44+00:00",
+      "source_count": 1,
+      "source_names": [
+        "PYMNTS"
+      ],
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "enterprise"
+      ],
+      "score": 0.5754,
+      "signals": {
+        "score": 0.5754,
+        "recency": 0.8617996370900569,
+        "keyword_volume": 0.6,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "in india astrology apps have overtaken dating apps with a boost from ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "category": "technology",
       "geo": "global",
-      "published_at": "2026-12-20T21:48:42+00:00",
+      "published_at": "2026-12-21T01:00:00+00:00",
       "source_count": 2,
       "source_names": [
         "TechCrunch",
         "TechCrunch AI"
       ],
       "keywords": [
-        "ai",
-        "film"
+        "ai"
       ],
-      "score": 0.5919,
+      "score": 0.564,
       "signals": {
-        "score": 0.5919,
-        "recency": 0.823555931665956,
-        "keyword_volume": 0.4,
+        "score": 0.564,
+        "recency": 0.8720743254867594,
+        "keyword_volume": 0.2,
         "source_signal": 0.4,
         "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "google cloud backs 10 israeli cyber startups in new program",
+      "title": "Google Cloud backs 10 Israeli cyber startups in new program",
+      "summary": "Founders were also offered chances to meet Google's AI experts and attend its Cyber Defense Summit.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797810673_1791502413_1779693217_1739370956_Google-Cloud.png",
+      "link": "https://www.techinasia.com/news/google-cloud-backs-10-israeli-cyber-startups-program",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T01:30:19+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [
+        "ai",
+        "cloud"
+      ],
+      "score": 0.5572,
+      "signals": {
+        "score": 0.5572,
+        "recency": 0.9486952493878341,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.8,
         "engagement": 0.6
       },
       "ai_image_pending": false,
@@ -93,7 +153,7 @@
       "link": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.724615+00:00",
+      "published_at": "2026-12-21T01:49:10.470161+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -121,7 +181,7 @@
       "link": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.725001+00:00",
+      "published_at": "2026-12-21T01:49:10.470632+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -149,7 +209,7 @@
       "link": "https://www.fastcompany.com/91660994/why-ebays-ceo-thinks-ai-will-be-a-boon-for-secondhand-shopping",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.725349+00:00",
+      "published_at": "2026-12-21T01:49:10.471074+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -177,7 +237,7 @@
       "link": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.726165+00:00",
+      "published_at": "2026-12-21T01:49:10.472102+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -205,7 +265,7 @@
       "link": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.726325+00:00",
+      "published_at": "2026-12-21T01:49:10.472307+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -233,7 +293,7 @@
       "link": "https://www.fastcompany.com/91654381/ai-chatbots-could-be-sending-you-to-scam-shopping-sites-how-to-protect-yourself",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.726513+00:00",
+      "published_at": "2026-12-21T01:49:10.472581+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -261,7 +321,7 @@
       "link": "https://www.fastcompany.com/91660234/ai-strict-liability-legal-standard-states",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.726836+00:00",
+      "published_at": "2026-12-21T01:49:10.472985+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -289,7 +349,7 @@
       "link": "https://www.fastcompany.com/91654647/5-new-rules-coexisting-ai",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.727231+00:00",
+      "published_at": "2026-12-21T01:49:10.473512+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -317,7 +377,7 @@
       "link": "https://www.fastcompany.com/91656674/ai-is-making-software-faster-to-build-and-easier-to-break",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.727483+00:00",
+      "published_at": "2026-12-21T01:49:10.473869+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -345,7 +405,7 @@
       "link": "https://www.fastcompany.com/91659959/skydive-chatgpt-openai",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.728697+00:00",
+      "published_at": "2026-12-21T01:49:10.475455+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -373,7 +433,7 @@
       "link": "https://www.fastcompany.com/91660578/2026-fight-against-big-tech-ai",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.729639+00:00",
+      "published_at": "2026-12-21T01:49:10.476677+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -394,88 +454,115 @@
       "image_failure_reason": ""
     },
     {
-      "id": "avengers doomsday stars say russo brothers gave opposing direction on set one would say do one thing while the other said dont listen to him",
-      "title": "\u2018Avengers: Doomsday\u2019 Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say \u2018Do One Thing,\u2019 While the Other Said, \u2018Don\u2019t Listen to Him\u2019",
-      "summary": "\u201cAvengers: Doomsday\u201d co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
-      "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+      "id": "nvidia israels sheba hospital to build ai health center",
+      "title": "Nvidia, Israel\u2019s Sheba hospital to build AI health center",
+      "summary": "Sheba and Nvidia previously teamed up with Mount Sinai on AI-driven genomic research.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797811400_1795048213_1794959862_1794548253_1794355594_1793337702_1792627170_1791877791_1790588680_1789015822_1786234991_1778369038_1776904514_1736233381_shutterstock_2320842535-scaled-1-1.jpg",
+      "link": "https://www.techinasia.com/news/nvidia-israels-sheba-hospital-build-ai-health-center",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T01:45:47+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.5276,
+      "signals": {
+        "score": 0.5276,
+        "recency": 0.9903422414791799,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "credit card skimmer attacks make aipowered comeback",
+      "title": "Credit Card Skimmer Attacks Make AI-Powered Comeback",
+      "summary": "New research shows credit card skimmer attacks on eCommerce sites making a comeback.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Checkout-AI-card-attacks-1.jpeg?w=457",
+      "link": "https://www.pymnts.com/cybersecurity/2026/credit-card-skimmer-attacks-make-ai-powered-comeback/",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2026-12-21T01:41:26+00:00",
+      "source_count": 1,
+      "source_names": [
+        "PYMNTS"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.5246,
+      "signals": {
+        "score": 0.5246,
+        "recency": 0.9784476141591951,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "anthropic places more curbs on using models for ai research",
+      "title": "Anthropic Places More Curbs on Using Models for AI Research",
+      "summary": "Anthropic says it is expanding the safeguards on the use of its Claude model for artificial intelligence research.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/08/Anthropic-revenue-1.jpg?w=457",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-places-more-curbs-on-using-models-for-ai-research/",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2026-12-21T00:33:02+00:00",
+      "source_count": 1,
+      "source_names": [
+        "PYMNTS"
+      ],
+      "keywords": [
+        "ai",
+        "artificial intelligence"
+      ],
+      "score": 0.5223,
+      "signals": {
+        "score": 0.5223,
+        "recency": 0.8091361916140372,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "young sheldon workers are driving ubers and losing their insurance because of hollywoods production exodus says annie potts its just got to change",
+      "title": "\u2018Young Sheldon\u2019 Workers Are \u2018Driving Ubers\u2019 and \u2018Losing Their Insurance\u2019 Because of Hollywood\u2019s Production Exodus, Says Annie Potts: \u2018It\u2019s Just Got to Change\u2019",
+      "summary": "Annie Potts, who starred as Connie \u201cMeemaw\u201d Tucker on \u201cYoung Sheldon,&#8221; recently spoke with Entertainment Weekly about Hollywood\u2019s production exodus and how it&#8217;s been",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1386337945.jpg",
+      "link": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T21:47:02+00:00",
+      "published_at": "2026-12-21T00:19:47+00:00",
       "source_count": 1,
       "source_names": [
         "Variety"
       ],
       "keywords": [
         "ai",
-        "film"
+        "hollywood"
       ],
-      "score": 0.5309,
+      "score": 0.521,
       "signals": {
-        "score": 0.5309,
-        "recency": 0.8197519849495845,
+        "score": 0.521,
+        "recency": 0.7798968699768078,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "timothe chalamets snl rallying cry for ai guardrails draws praise from elizabeth warren chuck schumer more we need to rein in ai",
-      "title": "Timoth\u00e9e Chalamet\u2019s \u2018SNL\u2019 Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: \u201cWe Need To Rein In AI\u201d",
-      "summary": "As Timoth\u00e9e Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Warren-Chalamet-SNL-Chuck-Schumer-3-shot.jpg",
-      "link": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T21:39:37+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "ai",
-        "govern"
-      ],
-      "score": 0.5268,
-      "signals": {
-        "score": 0.5268,
-        "recency": 0.8030363537022164,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "avengers doomsday all the box office records broken milestones",
-      "title": "\u2018Avengers: Doomsday\u2019: All The Box Office Records Broken & Milestones",
-      "summary": "Disney/Marvel Studio&#8217;s Avengers: Doomsday was bound to break records in its assembly of the Avengers, the Fantastic Four, the Thunderbolts and the X-Men in a multiverse war",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
-      "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T22:00:12+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "box office",
-        "studio"
-      ],
-      "score": 0.5186,
-      "signals": {
-        "score": 0.5186,
-        "recency": 0.8502886764709633,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -488,7 +575,7 @@
       "link": "https://www.fastcompany.com/91660725/congress-just-approved-a-sweeping-irs-overhaul-here-are-the-changes-that-could-affect-your-wallet",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.729201+00:00",
+      "published_at": "2026-12-21T01:49:10.476095+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -509,112 +596,29 @@
       "image_failure_reason": ""
     },
     {
-      "id": "did jd vance actually get booed on his tpusa entrance new video disputes viral claim that vp was mercilessly jeered",
-      "title": "Did JD Vance Actually Get Booed on His TPUSA Entrance? New Video Disputes Viral Claim That VP Was Mercilessly Jeered",
-      "summary": "Turning Point USA is disputing a viral claim that Vice President JD Vance was mercilessly booed as he made his stage entrance at AmericaFest on Saturday.",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/12/vance-2-scaled.jpg",
-      "link": "https://www.mediaite.com/media/news/did-jd-vance-actually-get-booed-on-his-tpusa-entrance-new-video-disputes-viral-claim-that-vp-was-mercilessly-jeered/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T22:27:26+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.5153,
-      "signals": {
-        "score": 0.5153,
-        "recency": 0.9171069165994978,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "rhobhs bozoma saint john suffers devastating severe injuries in 3story fall on honeymoon",
-      "title": "\u2018RHOBH\u2019s Bozoma Saint John Suffers \u201cDevastating & Severe Injuries\u201d In 3-Story Fall On Honeymoon",
-      "summary": "Bozoma Saint John is recovering after being airlifted for surgery following a three-story fall on her honeymoon with Keely Watson.",
-      "image": "https://deadline.com/wp-content/uploads/2026/04/NUP_210044_00534_Bozoma-e1797803285258.jpg",
-      "link": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T22:21:39+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.5116,
-      "signals": {
-        "score": 0.5116,
-        "recency": 0.9024914753236783,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "us senate passes new chip export controls",
-      "title": "US Senate passes new chip export controls",
-      "summary": "The House could take up the bill on Monday.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "id": "dune director says theres no ai in the film",
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "category": "technology",
       "geo": "global",
-      "published_at": "2026-12-20T21:05:06+00:00",
+      "published_at": "2026-12-20T21:48:42+00:00",
       "source_count": 2,
       "source_names": [
         "TechCrunch",
         "TechCrunch AI"
       ],
       "keywords": [
-        "bill"
+        "ai",
+        "film"
       ],
-      "score": 0.5084,
+      "score": 0.5141,
       "signals": {
-        "score": 0.5084,
-        "recency": 0.7296174499706561,
-        "keyword_volume": 0.2,
+        "score": 0.5141,
+        "recency": 0.512594849988889,
+        "keyword_volume": 0.4,
         "source_signal": 0.4,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "rhobh star bozoma saint john airlifted to hospital after devastating fall during honeymoon",
-      "title": "\u2018RHOBH\u2019 Star Bozoma Saint John Airlifted to Hospital After \u201cDevastating\u2019 Fall During Honeymoon",
-      "summary": "\"Every doctor and nurse has said that it's a miracle I survived the fall at all,\" she said on social media.",
-      "image": "assets/images/generated/rhobh star bozoma saint john airlifted to hospital after devastating fall during honeymoon.jpg",
-      "link": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T22:14:41+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.5073,
-      "signals": {
-        "score": 0.5073,
-        "recency": 0.8851944980644177,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.6
       },
@@ -622,141 +626,26 @@
       "image_failure_reason": ""
     },
     {
-      "id": "doomsday success marvel boss gives shoutout to theater workers as heroes behind the scenes congrats dune 3 russo brothers thank fans",
-      "title": "\u2018Doomsday\u2019 Success: Marvel Boss Gives Shoutout To Theater Workers As \u201cHeroes Behind The Scenes,\u201d Congrats \u2018Dune 3\u2019; Russo Brothers Thank Fans",
-      "summary": "When you&#8217;re building to a milestone box office opening weekend, it takes a village.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Feige-Doomsday-Russo.jpg",
-      "link": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
+      "id": "harry potter actor janet mcteer says shes deeply supportive of the trans community ahead of the shows premiere its a very emotional issue",
+      "title": "\u2018Harry Potter\u2019 Actor Janet McTeer Says She\u2019s \u2018Deeply Supportive\u2019 of the Trans Community Ahead of the Show\u2019s Premiere: \u2018It\u2019s a Very Emotional Issue\u2019",
+      "summary": "Janet McTeer, who plays Professor Minerva McGonagall in HBO\u2019s forthcoming \u201cHarry Potter\u201d series, is speaking about her \u201csupport\u201d for the transgender community ahead of the show\u2019s",
+      "image": "https://variety.com/wp-content/uploads/2026/12/janet-mcteer_0.jpg",
+      "link": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T22:33:02+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "box office"
-      ],
-      "score": 0.4989,
-      "signals": {
-        "score": 0.4989,
-        "recency": 0.9314845603910272,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "avengers doomsday box office all the records smashed in opening weekend",
-      "title": "\u2018Avengers: Doomsday\u2019 Box Office: All the Records Smashed in Opening Weekend",
-      "summary": "Marvel is once again flexing its box office dominance.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
-      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T20:22:12+00:00",
+      "published_at": "2026-12-21T01:18:27+00:00",
       "source_count": 1,
       "source_names": [
         "Variety"
       ],
       "keywords": [
-        "ai",
-        "box office"
+        "series"
       ],
-      "score": 0.4879,
+      "score": 0.4955,
       "signals": {
-        "score": 0.4879,
-        "recency": 0.6476521126415488,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "gold dealer promoted by don jr makes controversial deal to settle fraud claims",
-      "title": "Gold Dealer Promoted by Don Jr. Makes Controversial Deal to Settle Fraud Claims",
-      "summary": "Goldco, a gold dealer frequently promoted by Donald Trump Jr., has agreed to pay the SEC $6.1 million to settle claims it defrauded investors.",
-      "image": "https://am14.mediaite.com/med/cnt/uploads/2023/03/don-1200x721.jpg",
-      "link": "https://www.mediaite.com/media/news/gold-dealer-promoted-by-don-jr-makes-controversial-deal-to-settle-fraud-claims/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T21:38:45+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.4863,
-      "signals": {
-        "score": 0.4863,
-        "recency": 0.8011054432125712,
+        "score": 0.4955,
+        "recency": 0.9179332319791967,
         "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "denis villeneuve says he doesnt judge filmmakers using ai but didnt use technology in dune films",
-      "title": "Denis Villeneuve Says He Doesn\u2019t \u201cJudge Filmmakers\u201d Using AI, But Didn\u2019t Use Technology in \u2018Dune\u2019 Films",
-      "summary": "\"As long as it is a tool, an extension of human creativity, that\u2019s OK.",
-      "image": "assets/images/generated/denis villeneuve says he doesnt judge filmmakers using ai but didnt use technology in dune films.jpg",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T20:18:16+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [
-        "ai",
-        "film"
-      ],
-      "score": 0.4862,
-      "signals": {
-        "score": 0.4862,
-        "recency": 0.6406144302419932,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "us box office crossing 10b within next two days after record breaking 462m weekend",
-      "title": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
-      "summary": "The U.S./Canada box office will hit $10 billion either today or tomorrow, the first time since 2019 to cross that threshold and the biggest domestic annual haul post Covid.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
-      "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T20:47:16+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "bill",
-        "box office"
-      ],
-      "score": 0.4796,
-      "signals": {
-        "score": 0.4796,
-        "recency": 0.6943549732763397,
-        "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -765,29 +654,58 @@
       "image_failure_reason": ""
     },
     {
-      "id": "extrump aide vaults into bettors top 4 of 2028 gop contenders after bashing iran war in wild tpusa speech",
-      "title": "Ex-Trump Aide Vaults Into Bettors\u2019 Top 4 of 2028 GOP Contenders After Bashing Iran War in Wild TPUSA Speech",
-      "summary": "A little-known former Trump aide is witnessing his own political star on the rise after receiving a resounding reception at the TPUSA AmericaFest.",
-      "image": "https://am12.mediaite.com/med/cnt/uploads/2026/12/mcentee-1-scaled.jpg",
-      "link": "https://www.mediaite.com/media/news/ex-trump-aide-vaults-into-bettors-top-4-of-2028-gop-contenders-after-bashing-iran-war-in-wild-tpusa-speech/",
-      "category": "media",
+      "id": "ny governor vetoes ban on surveillance pricing",
+      "title": "NY Governor Vetoes Ban on Surveillance Pricing",
+      "summary": "New York Gov. Kathy Hochul has vetoed legislation that would have blocked businesses from using consumers\u2019 personal information to set prices.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/New-York-Surveillance-Pricing-1.jpeg?w=457",
+      "link": "https://www.pymnts.com/legal/2026/ny-governor-vetoes-ban-on-surveillance-pricing/",
+      "category": "commerce",
       "geo": "global",
-      "published_at": "2026-12-20T21:22:26+00:00",
+      "published_at": "2026-12-21T01:20:34+00:00",
       "source_count": 1,
       "source_names": [
-        "Mediaite"
+        "PYMNTS"
       ],
       "keywords": [
-        "ai"
+        "govern"
       ],
-      "score": 0.4774,
+      "score": 0.4908,
       "signals": {
-        "score": 0.4774,
-        "recency": 0.7656066329254563,
+        "score": 0.4908,
+        "recency": 0.9233462370464762,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "bitcoin investors rack up 400 billion in losses",
+      "title": "Bitcoin Investors Rack Up $400 Billion in Losses",
+      "summary": "Bitcoin investors have reportedly suffered upwards of $400 billion in paper losses due to artificial intelligence security concerns and industry troubles.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/bitcoin-losses-1.jpeg?w=457",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/bitcoin-investors-rack-up-400-billion-in-losses/",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2026-12-21T00:11:50+00:00",
+      "source_count": 1,
+      "source_names": [
+        "PYMNTS"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "bill"
+      ],
+      "score": 0.4907,
+      "signals": {
+        "score": 0.4907,
+        "recency": 0.7628629228426754,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -800,7 +718,7 @@
       "link": "https://www.fastcompany.com/91654650/7-books-to-help-you-feel-less-exhausted-and-stressed",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.725588+00:00",
+      "published_at": "2026-12-21T01:49:10.471372+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -826,7 +744,7 @@
       "link": "https://www.fastcompany.com/91658511/great-leaders-know-how-to-stay-calm-when-everyone-else-is-losing-control",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.725849+00:00",
+      "published_at": "2026-12-21T01:49:10.471691+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -852,7 +770,7 @@
       "link": "https://www.fastcompany.com/91657916/why-women-should-build-a-career-advisory-board",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.727763+00:00",
+      "published_at": "2026-12-21T01:49:10.474216+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -878,7 +796,7 @@
       "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.728313+00:00",
+      "published_at": "2026-12-21T01:49:10.474950+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -904,7 +822,7 @@
       "link": "https://www.fastcompany.com/91660694/annas-archive-shut-down-social-media-mourns-as-shadow-libraries-piracy-face-mounting-legal-troubles",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.728893+00:00",
+      "published_at": "2026-12-21T01:49:10.475694+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -930,7 +848,7 @@
       "link": "https://www.fastcompany.com/91660721/olive-garden-is-on-a-major-upswing-this-year-boosted-by-one-menu-staple-that-customers-cant-get-enough-of",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.729038+00:00",
+      "published_at": "2026-12-21T01:49:10.475880+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -956,7 +874,7 @@
       "link": "https://www.fastcompany.com/91660713/want-to-buy-a-house-in-2027-you-might-want-to-start-looking-now",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.729336+00:00",
+      "published_at": "2026-12-21T01:49:10.476267+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -982,7 +900,7 @@
       "link": "https://www.fastcompany.com/91655511/need-find-new-client-reach-back-out-people-youve-talked-before",
       "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T22:58:29.729855+00:00",
+      "published_at": "2026-12-21T01:49:10.476938+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -1001,28 +919,526 @@
       "image_failure_reason": ""
     },
     {
-      "id": "exchangewires 2027 calls openai buys wpp or openai goes bust ppc land",
-      "title": "ExchangeWire's 2027 calls: OpenAI buys WPP, or OpenAI goes bust - PPC Land",
-      "summary": "ExchangeWire's 2027 calls: OpenAI buys WPP, or OpenAI goes bust &nbsp;&nbsp; PPC Land",
-      "image": "assets/images/generated/exchangewires 2027 calls openai buys wpp or openai goes bust ppc land.jpg",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVUtalRjdFFOOGxjQ2QxRDEzSm5ZMUY5d25oMGp3M2oyeHhQVkt1MzRsYW5peVdtSTRiV1pOQjdrLS1GQ0w0U2cxVTFhd1VOSHlYYjYtRjkxRGdTbGw4S243UUIyMHIyZ2FpS0tXQVhxMXlTNEZjUFVOUXM0ZGRLb1MwWWM?oc=5",
-      "category": "advertising",
+      "id": "linkedin shares new ctv ad stats",
+      "title": "LinkedIn shares new CTV ad stats",
+      "summary": "The platform reported that CTV ads helped companies increase brand exposure and boost engagement, especially when paired with other LinkedIn ad formats.",
+      "image": "assets/images/generated/linkedin shares new ctv ad stats.jpg",
+      "link": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/",
+      "category": "ads",
       "geo": "global",
-      "published_at": "2026-12-20T21:31:25+00:00",
+      "published_at": "2026-12-20T17:43:22-05:00",
       "source_count": 1,
       "source_names": [
-        "Google News - WPP"
+        "Social Media Today"
+      ],
+      "keywords": [
+        "ai",
+        "platform"
+      ],
+      "score": 0.4692,
+      "signals": {
+        "score": 0.4692,
+        "recency": 0.5966541420027573,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "sea funding round sizes over the past 5 years",
+      "title": "SEA funding round sizes over the past 5 years",
+      "summary": "For startups, understanding how much their peers are raising could be crucial when they're pitching investors.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2023/11/1700504873_fi-sea-funding-round-sizes-over-the-past-5-years.png",
+      "link": "https://www.techinasia.com/visual-story/sea-funding-sizes-5-years",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
       ],
       "keywords": [
         "ai"
       ],
-      "score": 0.4702,
+      "score": 0.4645,
       "signals": {
-        "score": 0.4702,
-        "recency": 0.7849517159138231,
+        "score": 0.4645,
+        "recency": 0.738194979270851,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
-        "authority": 0.76,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "60 minutes connects donations to trump admin with fdas approval of fruitflavored vapes that appeal to kids",
+      "title": "60 Minutes Connects Donations to Trump Admin With FDA\u2019s Approval of Fruit-Flavored Vapes That Appeal To Kids",
+      "summary": "Donations to Donald Trump's ballroom and other entities may have led The FDA to approve highly-addictive fruit-flavored vapes that may appeal to kids.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/whittaker.jpeg",
+      "link": "https://www.mediaite.com/media/news/60-minutes-connects-donations-to-trump-admin-with-fdas-approval-of-fruit-flavored-vapes-that-appeal-to-kids/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-21T01:30:41+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.4634,
+      "signals": {
+        "score": 0.4634,
+        "recency": 0.9496620053135983,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "avengers doomsday stars say russo brothers gave opposing direction on set one would say do one thing while the other said dont listen to him",
+      "title": "\u2018Avengers: Doomsday\u2019 Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say \u2018Do One Thing,\u2019 While the Other Said, \u2018Don\u2019t Listen to Him\u2019",
+      "summary": "\u201cAvengers: Doomsday\u201d co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T21:47:02+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Variety"
+      ],
+      "keywords": [
+        "ai",
+        "film"
+      ],
+      "score": 0.4536,
+      "signals": {
+        "score": 0.4536,
+        "recency": 0.5102272105591058,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "trump writes massive post bragging about accomplishments the fake and totally corrupt news media refuses to cover",
+      "title": "Trump Writes Massive Post Bragging About Accomplishments \u2018The Fake and Totally Corrupt News Media Refuses\u2019 to Cover",
+      "summary": "Donald Trump wrote a massive post touting his legislative and confirmation accomplishments that he claimed the \"fake news\" refuses to write about.",
+      "image": "https://am14.mediaite.com/med/cnt/uploads/2026/10/Donald-Trump.jpg",
+      "link": "https://www.mediaite.com/media/news/trump-writes-massive-post-bragging-about-accomplishments-the-fake-and-totally-corrupt-news-media-refuses-to-cover/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T23:20:51+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4515,
+      "signals": {
+        "score": 0.4515,
+        "recency": 0.6621274031176737,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "timothe chalamets snl rallying cry for ai guardrails draws praise from elizabeth warren chuck schumer more we need to rein in ai",
+      "title": "Timoth\u00e9e Chalamet\u2019s \u2018SNL\u2019 Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: \u201cWe Need To Rein In AI\u201d",
+      "summary": "As Timoth\u00e9e Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Warren-Chalamet-SNL-Chuck-Schumer-3-shot.jpg",
+      "link": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T21:39:37+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "ai",
+        "govern"
+      ],
+      "score": 0.451,
+      "signals": {
+        "score": 0.451,
+        "recency": 0.4998231248592051,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "sec cftc get 4 new commissioners as crypto rules evolve",
+      "title": "SEC, CFTC get 4 new commissioners as crypto rules evolve",
+      "summary": "Nathan Anonick previously served as counsel to the Senate Agriculture Committee.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2026/09/1790724331_1762766810_shutterstock_2679330047-scaled-1.jpg",
+      "link": "https://www.techinasia.com/news/sec-cftc-4-commissioners-crypto-rules-evolve",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T01:18:24+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.4495,
+      "signals": {
+        "score": 0.4495,
+        "recency": 0.9178057501056458,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "youtube adds aiassisted effects creation for shorts",
+      "title": "YouTube adds AI-assisted effects creation for Shorts",
+      "summary": "The Effect Maker app now offers a conversational prompt option designed to streamline the creative process.",
+      "image": "assets/images/generated/youtube adds aiassisted effects creation for shorts.jpg",
+      "link": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
+      "category": "ads",
+      "geo": "global",
+      "published_at": "2026-12-20T18:20:37-05:00",
+      "source_count": 1,
+      "source_names": [
+        "Social Media Today"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4454,
+      "signals": {
+        "score": 0.4454,
+        "recency": 0.6616983855160059,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "real housewives of beverly hills star bozoma saint john hospitalized after falling 3 stories during honeymoon its a miracle i survived",
+      "title": "\u2018Real Housewives of Beverly Hills\u2019 Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: \u2018It\u2019s a Miracle I Survived\u2019",
+      "summary": "&#8220;Real Housewives of Beverly Hills&#8221; cast member Bozoma Saint John was hospitalized after falling three stories onto concrete, the reality star announced via Instagram",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2305196695.jpg",
+      "link": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T23:02:08+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Variety"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4431,
+      "signals": {
+        "score": 0.4431,
+        "recency": 0.6285824774885059,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "openai lenders concerned about startups creditworthiness",
+      "title": "OpenAI Lenders Concerned About Startup\u2019s Creditworthiness",
+      "summary": "Lenders are reportedly placing tougher criteria on OpenAI amid increasing concerns regarding the startup\u2019s creditworthiness.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/09/OpenAI-assessments-1.jpg?w=457",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2026-12-20T23:13:20+00:00",
+      "source_count": 1,
+      "source_names": [
+        "PYMNTS"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4421,
+      "signals": {
+        "score": 0.4421,
+        "recency": 0.6484457590526506,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "tom cruise supports dunesday with cinema double feature i am all in",
+      "title": "Tom Cruise Supports \u2018Dunesday\u2019 With Cinema Double Feature: \u201cI Am All In\u201d",
+      "summary": "As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Dunesday-Tom-Cruise.jpg",
+      "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T23:42:14+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "box office"
+      ],
+      "score": 0.4417,
+      "signals": {
+        "score": 0.4417,
+        "recency": 0.702648057780633,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "us senate passes new chip export controls",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "TechCrunch AI"
+      ],
+      "keywords": [
+        "bill"
+      ],
+      "score": 0.4395,
+      "signals": {
+        "score": 0.4395,
+        "recency": 0.45412598335662563,
+        "keyword_volume": 0.2,
+        "source_signal": 0.4,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "avengers doomsday all the box office records broken milestones",
+      "title": "\u2018Avengers: Doomsday\u2019: All The Box Office Records Broken & Milestones",
+      "summary": "Disney/Marvel Studio&#8217;s Avengers: Doomsday was bound to break records in its assembly of the Avengers, the Fantastic Four, the Thunderbolts and the X-Men in a multiverse war",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
+      "link": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T22:00:12+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "box office",
+        "studio"
+      ],
+      "score": 0.4383,
+      "signals": {
+        "score": 0.4383,
+        "recency": 0.5292337530508758,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "anthropics developer backlash has officially broken a github record",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary": "Comments",
+      "image": "assets/images/generated/anthropics developer backlash has officially broken a github record.jpg",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T00:50:08+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.4381,
+      "signals": {
+        "score": 0.4381,
+        "recency": 0.8484975935258043,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "lenskart zoho oyo founders join indias startup council",
+      "title": "Lenskart, Zoho, Oyo founders join India\u2019s startup council",
+      "summary": "ISRO astronaut Shubhanshu Shukla is also among the nominees to the advisory council.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797811653_Lenskart.png",
+      "link": "https://www.techinasia.com/news/lenskart-zoho-oyo-founders-join-indias-startup-council",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T01:00:13+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.4381,
+      "signals": {
+        "score": 0.4381,
+        "recency": 0.8725993430100425,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "did jd vance actually get booed on his tpusa entrance new video disputes viral claim that vp was mercilessly jeered",
+      "title": "Did JD Vance Actually Get Booed on His TPUSA Entrance? New Video Disputes Viral Claim That VP Was Mercilessly Jeered",
+      "summary": "Turning Point USA is disputing a viral claim that Vice President JD Vance was mercilessly booed as he made his stage entrance at AmericaFest on Saturday.",
+      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/12/vance-2-scaled.jpg",
+      "link": "https://www.mediaite.com/media/news/did-jd-vance-actually-get-booed-on-his-tpusa-entrance-new-video-disputes-viral-claim-that-vp-was-mercilessly-jeered/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T22:27:26+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4287,
+      "signals": {
+        "score": 0.4287,
+        "recency": 0.570822532219672,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "avengers doomsday who dies in the marvel blockbuster",
+      "title": "\u2018Avengers: Doomsday\u2019: Who Dies in the Marvel Blockbuster",
+      "summary": "But is anyone ever really dead in the MCU?",
+      "image": "assets/images/generated/avengers doomsday who dies in the marvel blockbuster.jpg",
+      "link": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-21T00:32:15+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [],
+      "score": 0.4278,
+      "signals": {
+        "score": 0.4278,
+        "recency": 0.8073774852983387,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "lending tech startups tap public markets but will investors buy in",
+      "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+      "summary": "Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability&#8230",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-24.jpg",
+      "link": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T00:30:29+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Inc42"
+      ],
+      "keywords": [],
+      "score": 0.4269,
+      "signals": {
+        "score": 0.4269,
+        "recency": 0.8034250610564794,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "avengers doomsday box office all the records smashed in opening weekend",
+      "title": "\u2018Avengers: Doomsday\u2019 Box Office: All the Records Smashed in Opening Weekend",
+      "summary": "Marvel is once again flexing its box office dominance.",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
+      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T20:22:12+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Variety"
+      ],
+      "keywords": [
+        "ai",
+        "box office"
+      ],
+      "score": 0.4268,
+      "signals": {
+        "score": 0.4268,
+        "recency": 0.40310940005364204,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
         "engagement": 0.6
       },
       "ai_image_pending": false,
@@ -1046,10 +1462,10 @@
         "film",
         "hollywood"
       ],
-      "score": 0.4637,
+      "score": 0.4268,
       "signals": {
-        "score": 0.4637,
-        "recency": 0.3908254716971998,
+        "score": 0.4268,
+        "recency": 0.24325624567017412,
         "keyword_volume": 0.6,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1059,23 +1475,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "trump revels in the defeat of foes who voted to impeach him in jawdropping attack now in the trump graveyard for all of eternity",
-      "title": "Trump Revels in the Defeat of Foes Who Voted to Impeach Him in Jaw-Dropping Attack: \u2018Now in THE TRUMP GRAVEYARD\u2019 for \u2018All of ETERNITY!\u2019",
-      "summary": "In a shocking post, Trump listed off 17 soon-to-be ex-members of Congress who are now, as far as he's concerned \"in THE TRUMP GRAVEYARD...for all of ETERNITY!\" The post Trump",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/09/AP26147629959972.jpg",
-      "link": "https://www.mediaite.com/politics/trump/trump-revels-in-the-defeat-of-foes-who-voted-to-impeach-him-in-jaw-dropping-attack-now-in-the-trump-graveyard-for-all-of-eternity/",
-      "category": "media",
+      "id": "undocumented credits easter egg in windows nt 40s avi driver mciavi32dll",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "summary": "Comments",
+      "image": "assets/images/generated/undocumented credits easter egg in windows nt 40s avi driver mciavi32dll.jpg",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T22:13:20+00:00",
+      "published_at": "2026-12-21T00:30:04+00:00",
       "source_count": 1,
       "source_names": [
-        "Mediaite"
+        "Hacker News"
       ],
       "keywords": [],
-      "score": 0.4465,
+      "score": 0.4266,
       "signals": {
-        "score": 0.4465,
-        "recency": 0.8818812349477493,
+        "score": 0.4266,
+        "recency": 0.8024957088628185,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1085,25 +1501,193 @@
       "image_failure_reason": ""
     },
     {
-      "id": "timothe chalamets antiai snl speech praised by elizabeth warren chuck schumer and more he is 100 correct",
-      "title": "Timoth\u00e9e Chalamet\u2019s Anti-AI \u2018SNL\u2019 Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is \u2018100% Correct\u2019",
-      "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timoth\u00e9e Chalamet\u2019s seemingly impromptu plea against artificial",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
-      "link": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
+      "id": "rhobhs bozoma saint john suffers devastating severe injuries in 3story fall on honeymoon",
+      "title": "\u2018RHOBH\u2019s Bozoma Saint John Suffers \u201cDevastating & Severe Injuries\u201d In 3-Story Fall On Honeymoon",
+      "summary": "Bozoma Saint John is recovering after being airlifted for surgery following a three-story fall on her honeymoon with Keely Watson.",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/NUP_210044_00534_Bozoma-e1797803285258.jpg",
+      "link": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T20:17:19+00:00",
+      "published_at": "2026-12-20T22:21:39+00:00",
       "source_count": 1,
       "source_names": [
-        "Variety"
+        "Deadline"
       ],
       "keywords": [
         "ai"
       ],
-      "score": 0.4457,
+      "score": 0.4264,
       "signals": {
-        "score": 0.4457,
-        "recency": 0.6389261485136415,
+        "score": 0.4264,
+        "recency": 0.5617256395372952,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "denis villeneuve says he doesnt judge filmmakers using ai but didnt use technology in dune films",
+      "title": "Denis Villeneuve Says He Doesn\u2019t \u201cJudge Filmmakers\u201d Using AI, But Didn\u2019t Use Technology in \u2018Dune\u2019 Films",
+      "summary": "\"As long as it is a tool, an extension of human creativity, that\u2019s OK.",
+      "image": "assets/images/generated/denis villeneuve says he doesnt judge filmmakers using ai but didnt use technology in dune films.jpg",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T20:18:16+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [
+        "ai",
+        "film"
+      ],
+      "score": 0.4257,
+      "signals": {
+        "score": 0.4257,
+        "recency": 0.39872902998384957,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "rhobh star bozoma saint john airlifted to hospital after devastating fall during honeymoon",
+      "title": "\u2018RHOBH\u2019 Star Bozoma Saint John Airlifted to Hospital After \u201cDevastating\u2019 Fall During Honeymoon",
+      "summary": "\"Every doctor and nurse has said that it's a miracle I survived the fall at all,\" she said on social media.",
+      "image": "assets/images/generated/rhobh star bozoma saint john airlifted to hospital after devastating fall during honeymoon.jpg",
+      "link": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T22:14:41+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4237,
+      "signals": {
+        "score": 0.4237,
+        "recency": 0.5509597144524787,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "japans smartphone act at one year app fees fall 4 switched browser or search",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "summary": "Comments",
+      "image": "https://tokyobrief.com/media/tokyo-brief-2026-12-21-japan-smartphone-act-one-year-app-fees-choice-screens-66b13457145344604edf9c5584fa200f153493a5a822aa7b0e36a141d8b8e4a3.png",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-21T00:22:16+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.4223,
+      "signals": {
+        "score": 0.4223,
+        "recency": 0.7852953123469963,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "us box office crossing 10b within next two days after record breaking 462m weekend",
+      "title": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
+      "summary": "The U.S./Canada box office will hit $10 billion either today or tomorrow, the first time since 2019 to cross that threshold and the biggest domestic annual haul post Covid.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
+      "link": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T20:47:16+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "bill",
+        "box office"
+      ],
+      "score": 0.414,
+      "signals": {
+        "score": 0.414,
+        "recency": 0.4321780339140231,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "doomsday success marvel boss gives shoutout to theater workers as heroes behind the scenes congrats dune 3 russo brothers thank fans",
+      "title": "\u2018Doomsday\u2019 Success: Marvel Boss Gives Shoutout To Theater Workers As \u201cHeroes Behind The Scenes,\u201d Congrats \u2018Dune 3\u2019; Russo Brothers Thank Fans",
+      "summary": "When you&#8217;re building to a milestone box office opening weekend, it takes a village.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Feige-Doomsday-Russo.jpg",
+      "link": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T22:33:02+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "box office"
+      ],
+      "score": 0.4109,
+      "signals": {
+        "score": 0.4109,
+        "recency": 0.5797714158098907,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "gold dealer promoted by don jr makes controversial deal to settle fraud claims",
+      "title": "Gold Dealer Promoted by Don Jr. Makes Controversial Deal to Settle Fraud Claims",
+      "summary": "Goldco, a gold dealer frequently promoted by Donald Trump Jr., has agreed to pay the SEC $6.1 million to settle claims it defrauded investors.",
+      "image": "https://am14.mediaite.com/med/cnt/uploads/2023/03/don-1200x721.jpg",
+      "link": "https://www.mediaite.com/media/news/gold-dealer-promoted-by-don-jr-makes-controversial-deal-to-settle-fraud-claims/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T21:38:45+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4107,
+      "signals": {
+        "score": 0.4107,
+        "recency": 0.49862129419449297,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1129,10 +1713,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.4454,
+      "score": 0.4079,
       "signals": {
-        "score": 0.4454,
-        "recency": 0.3976146493764166,
+        "score": 0.4079,
+        "recency": 0.24748194228677942,
         "keyword_volume": 0.2,
         "source_signal": 0.4,
         "authority": 0.84,
@@ -1142,14 +1726,14 @@
       "image_failure_reason": ""
     },
     {
-      "id": "tpusa reportedly boots 19 people from americafest after jd vance speech disrupted",
-      "title": "TPUSA Reportedly Boots 19 People from AmericaFest After JD Vance Speech Disrupted",
-      "summary": "Turning Point USA ejected 19 adults from its AmericaFest event after aggressive heckling derailed Vice President JD Vance's speech on Saturday, per Fox News.",
-      "image": "https://am12.mediaite.com/med/cnt/uploads/2026/12/vance-1.jpg",
-      "link": "https://www.mediaite.com/media/news/tpusa-reportedly-boots-19-people-from-americafest-after-jd-vance-speech-disrupted/",
+      "id": "extrump aide vaults into bettors top 4 of 2028 gop contenders after bashing iran war in wild tpusa speech",
+      "title": "Ex-Trump Aide Vaults Into Bettors\u2019 Top 4 of 2028 GOP Contenders After Bashing Iran War in Wild TPUSA Speech",
+      "summary": "A little-known former Trump aide is witnessing his own political star on the rise after receiving a resounding reception at the TPUSA AmericaFest.",
+      "image": "https://am12.mediaite.com/med/cnt/uploads/2026/12/mcentee-1-scaled.jpg",
+      "link": "https://www.mediaite.com/media/news/ex-trump-aide-vaults-into-bettors-top-4-of-2028-gop-contenders-after-bashing-iran-war-in-wild-tpusa-speech/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T20:13:01+00:00",
+      "published_at": "2026-12-20T21:22:26+00:00",
       "source_count": 1,
       "source_names": [
         "Mediaite"
@@ -1157,10 +1741,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.4438,
+      "score": 0.4051,
       "signals": {
-        "score": 0.4438,
-        "recency": 0.6313399274202903,
+        "score": 0.4051,
+        "recency": 0.4765262468100387,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1186,14 +1770,125 @@
         "ai",
         "festival"
       ],
-      "score": 0.443,
+      "score": 0.3988,
       "signals": {
-        "score": 0.443,
-        "recency": 0.46785971831623724,
+        "score": 0.3988,
+        "recency": 0.2912036364561458,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "exchangewires 2027 calls openai buys wpp or openai goes bust ppc land",
+      "title": "ExchangeWire's 2027 calls: OpenAI buys WPP, or OpenAI goes bust - PPC Land",
+      "summary": "ExchangeWire's 2027 calls: OpenAI buys WPP, or OpenAI goes bust &nbsp;&nbsp; PPC Land",
+      "image": "assets/images/generated/exchangewires 2027 calls openai buys wpp or openai goes bust ppc land.jpg",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVUtalRjdFFOOGxjQ2QxRDEzSm5ZMUY5d25oMGp3M2oyeHhQVkt1MzRsYW5peVdtSTRiV1pOQjdrLS1GQ0w0U2cxVTFhd1VOSHlYYjYtRjkxRGdTbGw4S243UUIyMHIyZ2FpS0tXQVhxMXlTNEZjUFVOUXM0ZGRLb1MwWWM?oc=5",
+      "category": "advertising",
+      "geo": "global",
+      "published_at": "2026-12-20T21:31:25+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Google News - WPP"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3961,
+      "signals": {
+        "score": 0.3961,
+        "recency": 0.4885669468173658,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.76,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "a16zs martin casado has been so successful in ai hes building his own westworld",
+      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "TechCrunch AI"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.396,
+      "signals": {
+        "score": 0.396,
+        "recency": 0.20006702465951848,
+        "keyword_volume": 0.2,
+        "source_signal": 0.4,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "tiktok launches third season of in the mix",
+      "title": "TikTok launches third season of In the Mix",
+      "summary": "The music video podcast showcases rising performers and new episodes will feature musicians including Shenseea and Dasha.",
+      "image": "assets/images/generated/tiktok launches third season of in the mix.jpg",
+      "link": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/",
+      "category": "ads",
+      "geo": "global",
+      "published_at": "2026-12-20T17:07:23-05:00",
+      "source_count": 1,
+      "source_names": [
+        "Social Media Today"
+      ],
+      "keywords": [
+        "music"
+      ],
+      "score": 0.395,
+      "signals": {
+        "score": 0.395,
+        "recency": 0.5398999881014677,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "new york cinema hilariously recreates avengers doomsday postcredits scene after disney draws backlash from moviegoers",
+      "title": "New York Cinema Hilariously Re-Creates \u2018Avengers: Doomsday\u2019 Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+      "summary": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
+      "image": "assets/images/generated/new york cinema hilariously recreates avengers doomsday postcredits scene after disney draws backlash from moviegoers.jpg",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T23:26:47+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [],
+      "score": 0.3943,
+      "signals": {
+        "score": 0.3943,
+        "recency": 0.6731306696418212,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -1215,10 +1910,10 @@
         "ai",
         "hollywood"
       ],
-      "score": 0.4351,
+      "score": 0.3939,
       "signals": {
-        "score": 0.4351,
-        "recency": 0.43631030066397053,
+        "score": 0.3939,
+        "recency": 0.2715667564497251,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1228,26 +1923,24 @@
       "image_failure_reason": ""
     },
     {
-      "id": "olivia rodrigos you seem pretty sad for a girl so in love becomes longestrunning no 1 album of 2026",
-      "title": "Olivia Rodrigo\u2019s \u2018You Seem Pretty Sad for a Girl So in Love\u2019 Becomes Longest-Running No. 1 Album of 2026",
-      "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as &#8220;You Seem Pretty Sad for a Girl So in Love&#8221; spends a sixth week atop the chart.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
-      "link": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
-      "category": "media",
+      "id": "hacks went exponential in 2026 cves hit a 32x pace",
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "summary": "Comments",
+      "image": "assets/images/generated/hacks went exponential in 2026 cves hit a 32x pace.jpg",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T20:36:33+00:00",
+      "published_at": "2026-12-20T23:18:37+00:00",
       "source_count": 1,
       "source_names": [
-        "Variety"
+        "Hacker News"
       ],
-      "keywords": [
-        "bill"
-      ],
-      "score": 0.4345,
+      "keywords": [],
+      "score": 0.3905,
       "signals": {
-        "score": 0.4345,
-        "recency": 0.6739896805869539,
-        "keyword_volume": 0.2,
+        "score": 0.3905,
+        "recency": 0.6580324758853328,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1256,14 +1949,14 @@
       "image_failure_reason": ""
     },
     {
-      "id": "snl makes its french debut with political jabs poop jokes and plenty of profanity",
-      "title": "\u2018SNL\u2019 Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity",
-      "summary": "Excuse my French! While Timoth\u00e9e Chalamet made headlines for dropping the F-bomb on &#8220;Saturday Night Live&#8221; during a fiery plea for AI guardrails, the show\u2019s new French",
-      "image": "https://variety.com/wp-content/uploads/2026/12/mail.google-2.jpg",
-      "link": "https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/",
+      "id": "timothe chalamets antiai snl speech praised by elizabeth warren chuck schumer and more he is 100 correct",
+      "title": "Timoth\u00e9e Chalamet\u2019s Anti-AI \u2018SNL\u2019 Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is \u2018100% Correct\u2019",
+      "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timoth\u00e9e Chalamet\u2019s seemingly impromptu plea against artificial",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
+      "link": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T19:49:13+00:00",
+      "published_at": "2026-12-20T20:17:19+00:00",
       "source_count": 1,
       "source_names": [
         "Variety"
@@ -1271,10 +1964,38 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.4337,
+      "score": 0.3854,
       "signals": {
-        "score": 0.4337,
-        "recency": 0.5909511270334457,
+        "score": 0.3854,
+        "recency": 0.3976782154781089,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "tpusa reportedly boots 19 people from americafest after jd vance speech disrupted",
+      "title": "TPUSA Reportedly Boots 19 People from AmericaFest After JD Vance Speech Disrupted",
+      "summary": "Turning Point USA ejected 19 adults from its AmericaFest event after aggressive heckling derailed Vice President JD Vance's speech on Saturday, per Fox News.",
+      "image": "https://am12.mediaite.com/med/cnt/uploads/2026/12/vance-1.jpg",
+      "link": "https://www.mediaite.com/media/news/tpusa-reportedly-boots-19-people-from-americafest-after-jd-vance-speech-disrupted/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T20:13:01+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3842,
+      "signals": {
+        "score": 0.3842,
+        "recency": 0.3929564258414746,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1300,10 +2021,10 @@
         "film",
         "studio"
       ],
-      "score": 0.4312,
+      "score": 0.3839,
       "signals": {
-        "score": 0.4312,
-        "recency": 0.5008550069660446,
+        "score": 0.3839,
+        "recency": 0.3117404505151189,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1313,85 +2034,26 @@
       "image_failure_reason": ""
     },
     {
-      "id": "a16zs martin casado has been so successful in ai hes building his own westworld",
-      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "category": "technology",
+      "id": "instagram chief says adding link in bio wont impact reach",
+      "title": "Instagram chief says adding \u2018link in bio\u2019 won\u2019t impact reach",
+      "summary": "In a new post, Adam Mosseri told creators that this and other common phrases such as &ldquo;sale&rdquo; won&rsquo;t impact engagement, but posting overly promotional content might.",
+      "image": "assets/images/generated/instagram chief says adding link in bio wont impact reach.jpg",
+      "link": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+      "category": "ads",
       "geo": "global",
-      "published_at": "2026-12-20T16:10:00+00:00",
-      "source_count": 2,
-      "source_names": [
-        "TechCrunch",
-        "TechCrunch AI"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.4264,
-      "signals": {
-        "score": 0.4264,
-        "recency": 0.32143589599598393,
-        "keyword_volume": 0.2,
-        "source_signal": 0.4,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "marvel fans push back against avengers doomsday earning the mcus lowest rotten tomatoes score dont believe these critics",
-      "title": "Marvel Fans Push Back Against \u2018Avengers: Doomsday\u2019 Earning the MCU\u2019s Lowest Rotten Tomatoes Score: \u2018Don\u2019t Believe These Critics\u2019",
-      "summary": "Ask any Marvel fan going to see \u201cAvengers: Doomsday\u201d this weekend about their most exhilarating moviegoing experience, and you\u2019ll find that the answer is almost a foregone",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055_0229ed.jpg",
-      "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T19:23:22+00:00",
+      "published_at": "2026-12-20T18:17:11-05:00",
       "source_count": 1,
       "source_names": [
-        "Variety"
+        "Social Media Today"
       ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.4235,
+      "keywords": [],
+      "score": 0.3839,
       "signals": {
-        "score": 0.4235,
-        "recency": 0.5500052166810716,
-        "keyword_volume": 0.2,
+        "score": 0.3839,
+        "recency": 0.655417740482781,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "annie potts asks why california govt not helping out more amid production exodus points to young sheldon workers driving ubers",
-      "title": "Annie Potts Asks Why California Govt \u201cNot Helping Out More\u201d Amid Production Exodus, Points To \u2018Young Sheldon\u2019 Workers \u201cDriving Ubers\u201d",
-      "summary": "Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/P1067MVY-e1797795280681.jpg",
-      "link": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T19:59:36+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "hollywood"
-      ],
-      "score": 0.4181,
-      "signals": {
-        "score": 0.4181,
-        "recency": 0.6082438746739898,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
+        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -1414,10 +2076,10 @@
         "ai",
         "award"
       ],
-      "score": 0.4124,
+      "score": 0.3798,
       "signals": {
-        "score": 0.4124,
-        "recency": 0.3457656026128349,
+        "score": 0.3798,
+        "recency": 0.21521023695878577,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1427,49 +2089,77 @@
       "image_failure_reason": ""
     },
     {
-      "id": "an unneccessary number of alphas",
-      "title": "An Unneccessary Number of Alphas",
-      "summary": "Comments",
-      "image": "https://thejpster.org.uk/lightning.png",
-      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T21:04:16+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.408,
-      "signals": {
-        "score": 0.408,
-        "recency": 0.7279304739601338,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "why marshals star brecken merrill says it doesnt feel like hes playing tate dutton anymore i just play myself",
-      "title": "Why \u2018Marshals\u2019 Star Brecken Merrill Says It Doesn\u2019t Feel Like He\u2019s Playing Tate Dutton Anymore: \u201cI Just Play Myself\u201d",
-      "summary": "The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.",
-      "image": "assets/images/generated/why marshals star brecken merrill says it doesnt feel like hes playing tate dutton anymore i just play myself.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/",
+      "id": "snl makes its french debut with political jabs poop jokes and plenty of profanity",
+      "title": "\u2018SNL\u2019 Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity",
+      "summary": "Excuse my French! While Timoth\u00e9e Chalamet made headlines for dropping the F-bomb on &#8220;Saturday Night Live&#8221; during a fiery plea for AI guardrails, the show\u2019s new French",
+      "image": "https://variety.com/wp-content/uploads/2026/12/mail.google-2.jpg",
+      "link": "https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T20:56:58+00:00",
+      "published_at": "2026-12-20T19:49:13+00:00",
       "source_count": 1,
       "source_names": [
-        "The Hollywood Reporter"
+        "Variety"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.378,
+      "signals": {
+        "score": 0.378,
+        "recency": 0.367817767640512,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "senate greenlights capital ones brian johnson as cfpb director",
+      "title": "Senate Greenlights Capital One\u2019s Brian Johnson as CFPB Director",
+      "summary": "The Senate has confirmed Capital One executive Brian Johnson to oversee the Consumer Financial Protection Bureau (CFPB).",
+      "image": "https://www.pymnts.com/wp-content/uploads/2025/12/CFPB-workers1.jpg?w=457",
+      "link": "https://www.pymnts.com/legal/2026/senate-approves-trumps-pick-to-head-cfpb/",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2026-12-20T22:56:01+00:00",
+      "source_count": 1,
+      "source_names": [
+        "PYMNTS"
       ],
       "keywords": [],
-      "score": 0.4043,
+      "score": 0.3745,
       "signals": {
-        "score": 0.4043,
-        "recency": 0.7133183133368088,
+        "score": 0.3745,
+        "recency": 0.6179926151423424,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "mixtureofloops transformer",
+      "title": "Mixture-of-Loops Transformer",
+      "summary": "Comments",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-20T22:37:03+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.3726,
+      "signals": {
+        "score": 0.3726,
+        "recency": 0.5862763835043668,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1479,24 +2169,108 @@
       "image_failure_reason": ""
     },
     {
-      "id": "iskierka programming language for synthetic data generation",
-      "title": "Iskierka \u2013 programming language for synthetic data generation",
-      "summary": "Comments",
-      "image": "assets/images/generated/iskierka programming language for synthetic data generation.jpg",
-      "link": "https://github.com/wojfil/iskierka",
-      "category": "startup",
+      "id": "marvel fans push back against avengers doomsday earning the mcus lowest rotten tomatoes score dont believe these critics",
+      "title": "Marvel Fans Push Back Against \u2018Avengers: Doomsday\u2019 Earning the MCU\u2019s Lowest Rotten Tomatoes Score: \u2018Don\u2019t Believe These Critics\u2019",
+      "summary": "Ask any Marvel fan going to see \u201cAvengers: Doomsday\u201d this weekend about their most exhilarating moviegoing experience, and you\u2019ll find that the answer is almost a foregone",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055_0229ed.jpg",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T20:53:11+00:00",
+      "published_at": "2026-12-20T19:23:22+00:00",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
+        "Variety"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3716,
+      "signals": {
+        "score": 0.3716,
+        "recency": 0.34233235497124,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "olivia rodrigos you seem pretty sad for a girl so in love becomes longestrunning no 1 album of 2026",
+      "title": "Olivia Rodrigo\u2019s \u2018You Seem Pretty Sad for a Girl So in Love\u2019 Becomes Longest-Running No. 1 Album of 2026",
+      "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as &#8220;You Seem Pretty Sad for a Girl So in Love&#8221; spends a sixth week atop the chart.",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
+      "link": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T20:36:33+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Variety"
+      ],
+      "keywords": [
+        "bill"
+      ],
+      "score": 0.3709,
+      "signals": {
+        "score": 0.3709,
+        "recency": 0.4195023384940673,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "trump revels in the defeat of foes who voted to impeach him in jawdropping attack now in the trump graveyard for all of eternity",
+      "title": "Trump Revels in the Defeat of Foes Who Voted to Impeach Him in Jaw-Dropping Attack: \u2018Now in THE TRUMP GRAVEYARD\u2019 for \u2018All of ETERNITY!\u2019",
+      "summary": "In a shocking post, Trump listed off 17 former and soon-to-be ex-members of Congress who are now, as far as he's concerned, \"in THE TRUMP GRAVEYARD...for all of ETERNITY!\" The",
+      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/09/AP26147629959972.jpg",
+      "link": "https://www.mediaite.com/politics/trump/trump-revels-in-the-defeat-of-foes-who-voted-to-impeach-him-in-jaw-dropping-attack-now-in-the-trump-graveyard-for-all-of-eternity/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T22:13:20+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
       ],
       "keywords": [],
-      "score": 0.4025,
+      "score": 0.3632,
       "signals": {
-        "score": 0.4025,
-        "recency": 0.7058611196720872,
+        "score": 0.3632,
+        "recency": 0.5488974846208912,
         "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "annie potts asks why california govt not helping out more amid production exodus points to young sheldon workers driving ubers",
+      "title": "Annie Potts Asks Why California Govt \u201cNot Helping Out More\u201d Amid Production Exodus, Points To \u2018Young Sheldon\u2019 Workers \u201cDriving Ubers\u201d",
+      "summary": "Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P1067MVY-e1797795280681.jpg",
+      "link": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T19:59:36+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "hollywood"
+      ],
+      "score": 0.3606,
+      "signals": {
+        "score": 0.3606,
+        "recency": 0.3785810601405967,
+        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1520,40 +2294,14 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.4019,
+      "score": 0.3581,
       "signals": {
-        "score": 0.4019,
-        "recency": 0.46352621780112285,
+        "score": 0.3581,
+        "recency": 0.2885063939725924,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "jennifer aniston wraps olivia wildes naughty teases wild wacky christmas ride",
-      "title": "Jennifer Aniston Wraps Olivia Wilde\u2019s \u2018Naughty\u2019, Teases \u201cWild & Wacky Christmas Ride\u201d",
-      "summary": "Christmas came early for Olivia Wilde&#8217;s upcoming holiday movie Naughty, which is celebrating a different kind of wrapping.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Naughty-Wrap.jpg",
-      "link": "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T20:42:48+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [],
-      "score": 0.3974,
-      "signals": {
-        "score": 0.3974,
-        "recency": 0.6857930536873639,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -1574,10 +2322,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3943,
+      "score": 0.3534,
       "signals": {
-        "score": 0.3943,
-        "recency": 0.4332106326890461,
+        "score": 0.3534,
+        "recency": 0.26963747177150327,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1587,114 +2335,30 @@
       "image_failure_reason": ""
     },
     {
-      "id": "avengers doomsday 975m ww is 2nd highest opening of alltime behind endgame dune 3 181m ww global box office update",
-      "title": "\u2018Avengers: Doomsday\u2019 $975M WW Is 2nd Highest Opening Of All-Time Behind \u2018Endgame\u2019; \u2018Dune 3\u2019 $181M WW \u2013 Global Box Office Update",
-      "summary": "SUNDAY AM: Disney/Marvel&#8217;s Avengers: Doomsday just pushed Sony/Marvel&#8217;s Spider-Man: Brand New Day out of the way, with the Russo Brothers directed movie now the No.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-and-Dune-3.jpg",
-      "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-      "category": "media",
+      "id": "google cloud tells sites to publish markdown llmstxt for ai bots via sejournal mattgsouthern",
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-web-crawler.jpg",
+      "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "category": "digital-media",
       "geo": "global",
-      "published_at": "2026-12-20T16:30:00+00:00",
+      "published_at": "2026-12-20T13:04:43+00:00",
       "source_count": 1,
       "source_names": [
-        "Deadline"
+        "Search Engine Journal"
       ],
       "keywords": [
-        "box office",
-        "game"
+        "ai",
+        "cloud"
       ],
-      "score": 0.3909,
+      "score": 0.3499,
       "signals": {
-        "score": 0.3909,
-        "recency": 0.3397988038192204,
+        "score": 0.3499,
+        "recency": 0.1195789123442107,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "willie geist delivers emotional goodbye to morning joe after 20 years its not a job its a life",
-      "title": "Willie Geist Delivers Emotional Goodbye to \u2018Morning Joe\u2019 After 20 Years: It\u2019s \u2018Not a Job, It\u2019s a Life\u2019",
-      "summary": "After nearly 20 years, Willie Geist has said goodbye to \u201cMorning Joe\u201d and his longtime MS Now colleagues, Joe Scarborough and Mika Brzezinski.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2255582603.jpg",
-      "link": "https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T17:31:49+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Variety"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3869,
-      "signals": {
-        "score": 0.3869,
-        "recency": 0.40345568370266316,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
+        "authority": 0.8,
         "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "dune part three artisans built a 300foot sandworm in the abu dhabi desert",
-      "title": "\u2018Dune: Part Three\u2019 Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
-      "summary": "Sandworms are back! As Denis Villeneuve\u2019s \u201cDune\u201d trilogy concludes, the filmmaker wanted the finale, \u201cDune: Part Three,\u201d to feel completely new and fresh.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-29530_High_Res_JPEG.jpeg",
-      "link": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T18:24:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Variety"
-      ],
-      "keywords": [
-        "film"
-      ],
-      "score": 0.3826,
-      "signals": {
-        "score": 0.3826,
-        "recency": 0.4663891426200569,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the debut tops 1 million on second weekend in limited release specialty box office",
-      "title": "\u2018The Debut\u2019 Tops $1 Million On Second Weekend In Limited Release \u2014 Specialty Box Office",
-      "summary": "A24\u2019s The Debut continued its terrific limited run in week two with $258k on five screens, topping $1 million (at $1,000,865).",
-      "image": "https://deadline.com/wp-content/uploads/2026/09/The-Debut.jpg",
-      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T18:21:56+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "box office"
-      ],
-      "score": 0.3819,
-      "signals": {
-        "score": 0.3819,
-        "recency": 0.4637193939674465,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -1715,10 +2379,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3796,
+      "score": 0.3443,
       "signals": {
-        "score": 0.3796,
-        "recency": 0.3744940485858227,
+        "score": 0.3443,
+        "recency": 0.23309129747661664,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1743,10 +2407,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3778,
+      "score": 0.3431,
       "signals": {
-        "score": 0.3778,
-        "recency": 0.36711255991514413,
+        "score": 0.3431,
+        "recency": 0.22849693669023127,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1771,10 +2435,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3768,
+      "score": 0.3425,
       "signals": {
-        "score": 0.3768,
-        "recency": 0.3631401595364434,
+        "score": 0.3425,
+        "recency": 0.2260244489114147,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1784,24 +2448,26 @@
       "image_failure_reason": ""
     },
     {
-      "id": "i got a live feed of everyones gemini chat titles",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "Comments",
-      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "category": "startup",
+      "id": "the debut tops 1 million on second weekend in limited release specialty box office",
+      "title": "\u2018The Debut\u2019 Tops $1 Million On Second Weekend In Limited Release \u2014 Specialty Box Office",
+      "summary": "A24\u2019s The Debut continued its terrific limited run in week two with $258k on five screens, topping $1 million (at $1,000,865).",
+      "image": "https://deadline.com/wp-content/uploads/2026/09/The-Debut.jpg",
+      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T19:52:05+00:00",
+      "published_at": "2026-12-20T18:21:56+00:00",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
+        "Deadline"
       ],
-      "keywords": [],
-      "score": 0.3749,
+      "keywords": [
+        "box office"
+      ],
+      "score": 0.3382,
       "signals": {
-        "score": 0.3749,
-        "recency": 0.5956756345455245,
-        "keyword_volume": 0.0,
+        "score": 0.3382,
+        "recency": 0.2886266300175174,
+        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1810,23 +2476,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "colman domingo reacts to kenan thompsons snl impression of him i am laughing",
-      "title": "Colman Domingo Reacts to Kenan Thompson\u2019s \u2018SNL\u2019 Impression of Him: \u201cI Am Laughing\u201d",
-      "summary": "Thompson portrayed Domingo during a sketch with host Timoth\u00e9e Chalamet for the final episode of 2026.",
-      "image": "assets/images/generated/colman domingo reacts to kenan thompsons snl impression of him i am laughing.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/",
+      "id": "why marshals star brecken merrill says it doesnt feel like hes playing tate dutton anymore i just play myself",
+      "title": "Why \u2018Marshals\u2019 Star Brecken Merrill Says It Doesn\u2019t Feel Like He\u2019s Playing Tate Dutton Anymore: \u201cI Just Play Myself\u201d",
+      "summary": "The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.",
+      "image": "assets/images/generated/why marshals star brecken merrill says it doesnt feel like hes playing tate dutton anymore i just play myself.jpg",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/",
       "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T19:47:50+00:00",
+      "published_at": "2026-12-20T20:56:58+00:00",
       "source_count": 1,
       "source_names": [
         "The Hollywood Reporter"
       ],
       "keywords": [],
-      "score": 0.3732,
+      "score": 0.337,
       "signals": {
-        "score": 0.3732,
-        "recency": 0.5886846998769711,
+        "score": 0.337,
+        "recency": 0.44398113080134805,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1836,55 +2502,24 @@
       "image_failure_reason": ""
     },
     {
-      "id": "google cloud tells sites to publish markdown llmstxt for ai bots via sejournal mattgsouthern",
-      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
-      "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-web-crawler.jpg",
-      "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
-      "category": "digital-media",
+      "id": "iskierka programming language for synthetic data generation",
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "summary": "Comments",
+      "image": "assets/images/generated/iskierka programming language for synthetic data generation.jpg",
+      "link": "https://github.com/wojfil/iskierka",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T13:04:43+00:00",
+      "published_at": "2026-12-20T20:53:11+00:00",
       "source_count": 1,
       "source_names": [
-        "Search Engine Journal"
+        "Hacker News"
       ],
-      "keywords": [
-        "ai",
-        "cloud"
-      ],
-      "score": 0.368,
+      "keywords": [],
+      "score": 0.3358,
       "signals": {
-        "score": 0.368,
-        "recency": 0.19212039013925475,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "box office avengers doomsday assembles secondbiggest global debut ever with 975 million",
-      "title": "Box Office: \u2018Avengers: Doomsday\u2019 Assembles Second-Biggest Global Debut Ever With $975 Million",
-      "summary": "Now those are some heroic ticket sales. Disney and Marvel&#8217;s &#8220;Avengers: Doomsday&#8221; powered to $975 million worldwide in its first weekend of release, including a",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD053_c1f83f-e1797785606358.jpg",
-      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T17:23:44+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Variety"
-      ],
-      "keywords": [
-        "box office"
-      ],
-      "score": 0.3646,
-      "signals": {
-        "score": 0.3646,
-        "recency": 0.3944975572459947,
-        "keyword_volume": 0.2,
+        "score": 0.3358,
+        "recency": 0.43933964997299246,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1893,23 +2528,49 @@
       "image_failure_reason": ""
     },
     {
-      "id": "the views alyssa farah griffin goes off on tpusa promoting bigotry antijew hate and misogyny",
-      "title": "The View\u2019s Alyssa Farah Griffin Goes OFF on TPUSA: Promoting \u2018Bigotry, Anti-Jew Hate, and Misogyny\u2019",
-      "summary": "Alyssa Farah Griffin, condemned some of the rhetoric coming out of the Turning Point USA AmericaFest gathering that's set to wrap up Sunday in Phoenix, AZ.",
-      "image": "https://am14.mediaite.com/med/cnt/uploads/2026/05/griffin.jpg",
-      "link": "https://www.mediaite.com/media/news/the-views-alyssa-farah-griffin-goes-off-on-tpusa-promoting-bigotry-anti-jew-hate-and-misogyny/",
-      "category": "media",
+      "id": "threads wants to improve the reach of link posts",
+      "title": "Threads wants to improve the reach of link posts",
+      "summary": "App developers have refined the detection of low-quality links in order to prioritize the sharing of more reliable information.",
+      "image": "assets/images/generated/threads wants to improve the reach of link posts.jpg",
+      "link": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/",
+      "category": "ads",
       "geo": "global",
-      "published_at": "2026-12-20T19:16:46+00:00",
+      "published_at": "2026-12-20T16:11:33-05:00",
       "source_count": 1,
       "source_names": [
-        "Mediaite"
+        "Social Media Today"
       ],
       "keywords": [],
-      "score": 0.361,
+      "score": 0.3356,
       "signals": {
-        "score": 0.361,
-        "recency": 0.5400136568615526,
+        "score": 0.3356,
+        "recency": 0.462335733287173,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "jennifer aniston wraps olivia wildes naughty teases wild wacky christmas ride",
+      "title": "Jennifer Aniston Wraps Olivia Wilde\u2019s \u2018Naughty\u2019, Teases \u201cWild & Wacky Christmas Ride\u201d",
+      "summary": "Christmas came early for Olivia Wilde&#8217;s upcoming holiday movie Naughty, which is celebrating a different kind of wrapping.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Naughty-Wrap.jpg",
+      "link": "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T20:42:48+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [],
+      "score": 0.3327,
+      "signals": {
+        "score": 0.3327,
+        "recency": 0.4268489533761051,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1934,10 +2595,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3567,
+      "score": 0.33,
       "signals": {
-        "score": 0.3567,
-        "recency": 0.28266985171163106,
+        "score": 0.33,
+        "recency": 0.1759383967296543,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1962,10 +2623,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3561,
+      "score": 0.3296,
       "signals": {
-        "score": 0.3561,
-        "recency": 0.28028512613922985,
+        "score": 0.3296,
+        "recency": 0.17445410404223852,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1975,24 +2636,55 @@
       "image_failure_reason": ""
     },
     {
-      "id": "the joys of flying semi private",
-      "title": "The Joys of Flying (Semi) Private",
-      "summary": "As commercial travel becomes ever more inconvenient, what was once a luxury can save time, aggravation and, yes, even money \u2014 especially if you have a dog",
-      "image": "assets/images/generated/the joys of flying semi private.jpg",
-      "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756/",
-      "category": "media",
+      "id": "your biggest 2027 competitor may be your customers own agent",
+      "title": "Your Biggest 2027 Competitor May Be Your Customer\u2019s Own Agent",
+      "summary": "About six months ago we bought an AI agent from a well-funded vendor.",
+      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/11/competitor-csm-buy-more-scaled.jpg?resize=1000%2C560&#038;quality=70&#038;ssl=1",
+      "link": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T19:00:00+00:00",
+      "published_at": "2026-12-20T15:00:10+00:00",
       "source_count": 1,
       "source_names": [
-        "The Hollywood Reporter"
+        "SaaStr"
       ],
-      "keywords": [],
-      "score": 0.3549,
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3272,
       "signals": {
-        "score": 0.3549,
-        "recency": 0.5154397169299224,
-        "keyword_volume": 0.0,
+        "score": 0.3272,
+        "recency": 0.16478983787971715,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "igarchitects stacks metalclad boxes to create compact family home in tokyo",
+      "title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
+      "summary": "Japanese studio IGArchitects has arranged a family home on a compact site in Tokyo as a series of overlapping boxes to accommodate two grand pianos, a car parking space and a",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "link": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Dezeen"
+      ],
+      "keywords": [
+        "series",
+        "studio"
+      ],
+      "score": 0.3271,
+      "signals": {
+        "score": 0.3271,
+        "recency": 0.08456676346647476,
+        "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2016,10 +2708,10 @@
       "keywords": [
         "box office"
       ],
-      "score": 0.3532,
+      "score": 0.3203,
       "signals": {
-        "score": 0.3532,
-        "recency": 0.34878817869110285,
+        "score": 0.3203,
+        "recency": 0.21709153836388348,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2029,77 +2721,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "your biggest 2027 competitor may be your customers own agent",
-      "title": "Your Biggest 2027 Competitor May Be Your Customer\u2019s Own Agent",
-      "summary": "About six months ago we bought an AI agent from a well-funded vendor.",
-      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/11/competitor-csm-buy-more-scaled.jpg?resize=1000%2C560&#038;quality=70&#038;ssl=1",
-      "link": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T15:00:10+00:00",
-      "source_count": 1,
-      "source_names": [
-        "SaaStr"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3522,
-      "signals": {
-        "score": 0.3522,
-        "recency": 0.26475811933548293,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the underrated pleasures of an internet radio",
-      "title": "The underrated pleasures of an internet radio",
-      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
-      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-      "category": "technology",
-      "geo": "global",
-      "published_at": "2026-12-20T18:34:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "keywords": [],
-      "score": 0.3459,
-      "signals": {
-        "score": 0.3459,
-        "recency": 0.47952600835525955,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "3fs high performance distributed filesystem",
-      "title": "3FS: High Performance Distributed Filesystem",
+      "id": "i got a live feed of everyones gemini chat titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "summary": "Comments",
-      "image": "assets/images/generated/3fs high performance distributed filesystem.jpg",
-      "link": "https://github.com/deepseek-ai/3fs",
+      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T18:22:56+00:00",
+      "published_at": "2026-12-20T19:52:05+00:00",
       "source_count": 1,
       "source_names": [
         "Hacker News"
       ],
       "keywords": [],
-      "score": 0.3423,
+      "score": 0.3187,
       "signals": {
-        "score": 0.3423,
-        "recency": 0.4650092940936759,
+        "score": 0.3187,
+        "recency": 0.3707583793540681,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2109,158 +2747,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "igarchitects stacks metalclad boxes to create compact family home in tokyo",
-      "title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
-      "summary": "Japanese studio IGArchitects has arranged a family home on a compact site in Tokyo as a series of overlapping boxes to accommodate two grand pianos, a car parking space and a",
-      "image": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-sq_dezeen_2364_col_0-1024x1024.jpg",
-      "link": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
-      "category": "brands",
+      "id": "colman domingo reacts to kenan thompsons snl impression of him i am laughing",
+      "title": "Colman Domingo Reacts to Kenan Thompson\u2019s \u2018SNL\u2019 Impression of Him: \u201cI Am Laughing\u201d",
+      "summary": "Thompson portrayed Domingo during a sketch with host Timoth\u00e9e Chalamet for the final episode of 2026.",
+      "image": "assets/images/generated/colman domingo reacts to kenan thompsons snl impression of him i am laughing.jpg",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T11:00:00+00:00",
+      "published_at": "2026-12-20T19:47:50+00:00",
       "source_count": 1,
       "source_names": [
-        "Dezeen"
-      ],
-      "keywords": [
-        "series",
-        "studio"
-      ],
-      "score": 0.34,
-      "signals": {
-        "score": 0.34,
-        "recency": 0.13586843425390788,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "a 17 year old macos bug",
-      "title": "A 17 year old macOS bug",
-      "summary": "Comments",
-      "image": "assets/images/generated/a 17 year old macos bug.jpg",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T18:11:16+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
+        "The Hollywood Reporter"
       ],
       "keywords": [],
-      "score": 0.3385,
+      "score": 0.3176,
       "signals": {
-        "score": 0.3385,
-        "recency": 0.4501811175699693,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "what models do when humanity disappears",
-      "title": "What models do when humanity disappears",
-      "summary": "Comments",
-      "image": "https://octopus-os.si/img/experiments/og/silent-earth.png",
-      "link": "https://octopus-os.si/experiments/silent-earth/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T18:09:31+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.338,
-      "signals": {
-        "score": 0.338,
-        "recency": 0.4479980475093018,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "copilot fusion optimizes each turn of an agentic coding task to reduce costs",
-      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent",
-      "image": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
-      "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "category": "technology",
-      "geo": "global",
-      "published_at": "2026-12-20T18:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "InfoQ"
-      ],
-      "keywords": [],
-      "score": 0.3351,
-      "signals": {
-        "score": 0.3351,
-        "recency": 0.43631030066397053,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "recover revenue from christmas returns",
-      "title": "Recover Revenue from Christmas Returns",
-      "summary": "Applying basic unit economics to returned stock turns a drain into a reliable source of cash.",
-      "image": "https://www.practicalecommerce.com/wp-content/uploads/2026/12/121926-featured-returned.jpg",
-      "link": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2026-12-20T14:03:51+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Practical Ecommerce"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3336,
-      "signals": {
-        "score": 0.3336,
-        "recency": 0.22641768715640795,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.78,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "luxir opensource fulltext vector and faceted search with analytics engine",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "summary": "Comments",
-      "image": "assets/images/generated/luxir opensource fulltext vector and faceted search with analytics engine.jpg",
-      "link": "https://luxir.org/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T17:54:24+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.3334,
-      "signals": {
-        "score": 0.3334,
-        "recency": 0.4295757670471297,
+        "score": 0.3176,
+        "recency": 0.36640710584619557,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2285,10 +2788,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3334,
+      "score": 0.3155,
       "signals": {
-        "score": 0.3334,
-        "recency": 0.18961967502174626,
+        "score": 0.3155,
+        "recency": 0.11802242584312854,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2298,53 +2801,29 @@
       "image_failure_reason": ""
     },
     {
-      "id": "cynthia nixon discusses her gilded age evolution",
-      "title": "Cynthia Nixon Discusses Her \u2018Gilded Age\u2019 Evolution",
-      "summary": "The actress shares her takes on the slow-burn HBO drama, her wish for one more season of 'And Just Like That...' and her new gig nominating judges.",
-      "image": "assets/images/generated/cynthia nixon discusses her gilded age evolution.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/cynthia-nixon-gilded-age-season-4-interview-1236780891/",
-      "category": "media",
+      "id": "recover revenue from christmas returns",
+      "title": "Recover Revenue from Christmas Returns",
+      "summary": "Applying basic unit economics to returned stock turns a drain into a reliable source of cash.",
+      "image": "https://www.practicalecommerce.com/wp-content/uploads/2026/12/121926-featured-returned.jpg",
+      "link": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
+      "category": "brands",
       "geo": "global",
-      "published_at": "2026-12-20T17:53:35+00:00",
+      "published_at": "2026-12-20T14:03:51+00:00",
       "source_count": 1,
       "source_names": [
-        "The Hollywood Reporter"
+        "Practical Ecommerce"
       ],
-      "keywords": [],
-      "score": 0.3332,
-      "signals": {
-        "score": 0.3332,
-        "recency": 0.42860237096543397,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "lode runner 2099 now with online vscoop play",
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "summary": "Comments",
-      "image": "assets/images/generated/lode runner 2099 now with online vscoop play.jpg",
-      "link": "https://loderunner2099.techpique.com",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T17:41:43+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
+      "keywords": [
+        "ai"
       ],
-      "keywords": [],
-      "score": 0.3297,
+      "score": 0.3122,
       "signals": {
-        "score": 0.3297,
-        "recency": 0.41470467978849435,
-        "keyword_volume": 0.0,
+        "score": 0.3122,
+        "recency": 0.14092611797233182,
+        "keyword_volume": 0.2,
         "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
+        "authority": 0.78,
+        "engagement": 0.6
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -2365,10 +2844,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3262,
+      "score": 0.311,
       "signals": {
-        "score": 0.3262,
-        "recency": 0.16078477218928242,
+        "score": 0.311,
+        "recency": 0.10007510481302972,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2378,26 +2857,24 @@
       "image_failure_reason": ""
     },
     {
-      "id": "2026 was a landmark year for video game art here are 10 games that impressed",
-      "title": "2026 was a landmark year for video game art \u2013 here are 10 games that impressed",
-      "summary": "From GTA 6 to Control Resonant, and Guns of Eschaton, these are the games that made me stop playing and simply admire the view.",
-      "image": "https://cdn.mos.cms.futurecdn.net/FiFkVavixv6FsUoa4iaKVg-1920-80.jpg",
-      "link": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
-      "category": "brands",
+      "id": "the views alyssa farah griffin goes off on tpusa promoting bigotry antijew hate and misogyny",
+      "title": "The View\u2019s Alyssa Farah Griffin Goes OFF on TPUSA: Promoting \u2018Bigotry, Anti-Jew Hate, and Misogyny\u2019",
+      "summary": "Alyssa Farah Griffin, condemned some of the rhetoric coming out of the Turning Point USA AmericaFest gathering that's set to wrap up Sunday in Phoenix, AZ.",
+      "image": "https://am14.mediaite.com/med/cnt/uploads/2026/05/griffin.jpg",
+      "link": "https://www.mediaite.com/media/news/the-views-alyssa-farah-griffin-goes-off-on-tpusa-promoting-bigotry-anti-jew-hate-and-misogyny/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T14:00:00+00:00",
+      "published_at": "2026-12-20T19:16:46+00:00",
       "source_count": 1,
       "source_names": [
-        "Creative Bloq"
+        "Mediaite"
       ],
-      "keywords": [
-        "game"
-      ],
-      "score": 0.322,
+      "keywords": [],
+      "score": 0.31,
       "signals": {
-        "score": 0.322,
-        "recency": 0.22400917757113978,
-        "keyword_volume": 0.2,
+        "score": 0.31,
+        "recency": 0.336113442678931,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2406,23 +2883,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "jasons takes on this weeks 20vc catching up by q3 is too late agents already picked their tools and what 0 growth does to a team",
-      "title": "Jason\u2019s Takes on This Week\u2019s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
-      "summary": "The deeper cuts: why Exa looked cheap until we ran it at scale, what worries me about ClickHouse at $25B, and why super reps came true and didn&#8217;t matter Thursday&#8217;s",
-      "image": "assets/images/generated/jasons takes on this weeks 20vc catching up by q3 is too late agents already picked their tools and what 0 growth does to a team.jpg",
-      "link": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team/",
-      "category": "startup",
+      "id": "the joys of flying semi private",
+      "title": "The Joys of Flying (Semi) Private",
+      "summary": "As commercial travel becomes ever more inconvenient, what was once a luxury can save time, aggravation and, yes, even money \u2014 especially if you have a dog",
+      "image": "assets/images/generated/the joys of flying semi private.jpg",
+      "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2026-12-20T17:00:54+00:00",
+      "published_at": "2026-12-20T19:00:00+00:00",
       "source_count": 1,
       "source_names": [
-        "SaaStr"
+        "The Hollywood Reporter"
       ],
       "keywords": [],
-      "score": 0.3186,
+      "score": 0.3062,
       "signals": {
-        "score": 0.3186,
-        "recency": 0.3702531727478838,
+        "score": 0.3062,
+        "recency": 0.3208182155200316,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2447,14 +2924,68 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3155,
+      "score": 0.3044,
       "signals": {
-        "score": 0.3155,
-        "recency": 0.11801448753926726,
+        "score": 0.3044,
+        "recency": 0.07345417136919276,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "2026 was a landmark year for video game art here are 10 games that impressed",
+      "title": "2026 was a landmark year for video game art \u2013 here are 10 games that impressed",
+      "summary": "From GTA 6 to Control Resonant, and Guns of Eschaton, these are the games that made me stop playing and simply admire the view.",
+      "image": "https://cdn.mos.cms.futurecdn.net/FiFkVavixv6FsUoa4iaKVg-1920-80.jpg",
+      "link": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Creative Bloq"
+      ],
+      "keywords": [
+        "game"
+      ],
+      "score": 0.3009,
+      "signals": {
+        "score": 0.3009,
+        "recency": 0.13942702172144342,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "the underrated pleasures of an internet radio",
+      "title": "The underrated pleasures of an internet radio",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2026-12-20T18:34:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "keywords": [],
+      "score": 0.3006,
+      "signals": {
+        "score": 0.3006,
+        "recency": 0.2984649285706747,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -2475,14 +3006,40 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3113,
+      "score": 0.2995,
       "signals": {
-        "score": 0.3113,
-        "recency": 0.12500499405973933,
+        "score": 0.2995,
+        "recency": 0.0778051783906092,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.8,
         "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "3fs high performance distributed filesystem",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "summary": "Comments",
+      "image": "assets/images/generated/3fs high performance distributed filesystem.jpg",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-20T18:22:56+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.2984,
+      "signals": {
+        "score": 0.2984,
+        "recency": 0.28942948521688167,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -2503,10 +3060,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.305,
+      "score": 0.2978,
       "signals": {
-        "score": 0.305,
-        "recency": 0.07611831257070488,
+        "score": 0.2978,
+        "recency": 0.047377298266384114,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2516,23 +3073,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "house democrat swipes at gavin newsom on cnn i dont think he understands politics",
-      "title": "House Democrat Swipes at Gavin Newsom on CNN: \u2018I Don\u2019t Think He Understands Politics\u2019",
-      "summary": "During a panel discussion on CNN Sunday, Rep.",
-      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-10-54-34-AM-scaled-e1797782095302.jpg",
-      "link": "https://www.mediaite.com/media/news/house-democrat-swipes-at-gavin-newsom-on-cnn-i-dont-think-he-understands-politics/",
-      "category": "media",
+      "id": "a 17 year old macos bug",
+      "title": "A 17 year old macOS bug",
+      "summary": "Comments",
+      "image": "assets/images/generated/a 17 year old macos bug.jpg",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T15:55:16+00:00",
+      "published_at": "2026-12-20T18:11:16+00:00",
       "source_count": 1,
       "source_names": [
-        "Mediaite"
+        "Hacker News"
       ],
       "keywords": [],
-      "score": 0.3031,
+      "score": 0.2961,
       "signals": {
-        "score": 0.3031,
-        "recency": 0.3085463908295547,
+        "score": 0.2961,
+        "recency": 0.2802001825933154,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2542,54 +3099,24 @@
       "image_failure_reason": ""
     },
     {
-      "id": "timothe chalamet calls for guardrails on ai during snl goodnights",
-      "title": "Timoth\u00e9e Chalamet Calls for \u201cGuardrails\u201d on AI During \u2018SNL\u2019 Goodnights",
-      "summary": "\"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die,\" the Oscar",
-      "image": "assets/images/generated/timothe chalamet calls for guardrails on ai during snl goodnights.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
-      "category": "media",
+      "id": "copilot fusion optimizes each turn of an agentic coding task to reduce costs",
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent",
+      "image": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
+      "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "technology",
       "geo": "global",
-      "published_at": "2026-12-20T06:18:55+00:00",
+      "published_at": "2026-12-20T18:00:00+00:00",
       "source_count": 1,
       "source_names": [
-        "The Hollywood Reporter"
+        "InfoQ"
       ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3016,
+      "keywords": [],
+      "score": 0.2939,
       "signals": {
-        "score": 0.3016,
-        "recency": 0.06223390733883656,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "cloudflare blocks users who try to avoid being fingerprinted",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary": "Comments",
-      "image": "assets/images/generated/cloudflare blocks users who try to avoid being fingerprinted.jpg",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T11:13:15+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [
-        "cloud"
-      ],
-      "score": 0.3012,
-      "signals": {
-        "score": 0.3012,
-        "recency": 0.1409623139736904,
-        "keyword_volume": 0.2,
+        "score": 0.2939,
+        "recency": 0.2715667564497251,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2598,23 +3125,49 @@
       "image_failure_reason": ""
     },
     {
-      "id": "what about corruption cnns jake tapper bluntly confronts mike johnson about the trump family making a lot of money",
-      "title": "\u2018What About Corruption?\u2019 CNN\u2019s Jake Tapper Bluntly Confronts Mike Johnson About the Trump Family \u2018Making a Lot of Money\u2019",
-      "summary": "\"You don't think the Trumps are making a lot of money?\" Tapper pointedly asked Johnson during a showdown interview Sunday on CNN.",
-      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/State-of-the-Union-With-Jake-Tapper-and-Dana-Bash-9-10-57-am-2026-12-20.jpg",
-      "link": "https://www.mediaite.com/media/news/what-about-corruption-cnns-jake-tapper-bluntly-confronts-mike-johnson-about-the-trump-family-making-a-lot-of-money/",
-      "category": "media",
+      "id": "luxir opensource fulltext vector and faceted search with analytics engine",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "summary": "Comments",
+      "image": "assets/images/generated/luxir opensource fulltext vector and faceted search with analytics engine.jpg",
+      "link": "https://luxir.org/",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T15:24:12+00:00",
+      "published_at": "2026-12-20T17:54:24+00:00",
       "source_count": 1,
       "source_names": [
-        "Mediaite"
+        "Hacker News"
       ],
       "keywords": [],
-      "score": 0.2968,
+      "score": 0.2928,
       "signals": {
-        "score": 0.2968,
-        "recency": 0.28303651319309525,
+        "score": 0.2928,
+        "recency": 0.26737507120245046,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "cynthia nixon discusses her gilded age evolution",
+      "title": "Cynthia Nixon Discusses Her \u2018Gilded Age\u2019 Evolution",
+      "summary": "The actress shares her takes on the slow-burn HBO drama, her wish for one more season of 'And Just Like That...' and her new gig nominating judges.",
+      "image": "assets/images/generated/cynthia nixon discusses her gilded age evolution.jpg",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/cynthia-nixon-gilded-age-season-4-interview-1236780891/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T17:53:35+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [],
+      "score": 0.2927,
+      "signals": {
+        "score": 0.2927,
+        "recency": 0.266769213361724,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2639,10 +3192,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.2957,
+      "score": 0.2921,
       "signals": {
-        "score": 0.2957,
-        "recency": 0.03899369573639273,
+        "score": 0.2921,
+        "recency": 0.024270321963531162,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2667,10 +3220,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.2957,
+      "score": 0.2921,
       "signals": {
-        "score": 0.2957,
-        "recency": 0.038966626181259185,
+        "score": 0.2921,
+        "recency": 0.0242534734241431,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2680,77 +3233,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "ask hn what are your predictions for 2027",
-      "title": "Ask HN: What are your predictions for 2027?",
+      "id": "lode runner 2099 now with online vscoop play",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
       "summary": "Comments",
-      "image": "assets/images/generated/ask hn what are your predictions for 2027.jpg",
-      "link": "https://news.ycombinator.com/item?id=50977627",
+      "image": "assets/images/generated/lode runner 2099 now with online vscoop play.jpg",
+      "link": "https://loderunner2099.techpique.com",
       "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T15:06:01+00:00",
+      "published_at": "2026-12-20T17:41:43+00:00",
       "source_count": 1,
       "source_names": [
         "Hacker News"
       ],
       "keywords": [],
-      "score": 0.2933,
+      "score": 0.2905,
       "signals": {
-        "score": 0.2933,
-        "recency": 0.2690955852387277,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "three survive us military strike on suspected drug trafficking boat off south america",
-      "title": "Three Survive U.S. Military Strike on Suspected Drug Trafficking Boat Off South America",
-      "summary": "\u201cAll three individuals were transferred to Coast Guard Cutter Spencer, who will coordinate with Colombia for further transfer,\u201d a Coast Guard official said.",
-      "image": "https://am11.mediaite.com/med/cnt/uploads/2026/12/boat-strike-scaled.jpg",
-      "link": "https://www.mediaite.com/media/news/three-survive-u-s-military-strike-on-suspected-drug-trafficking-boat-off-south-america/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T00:44:01+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2921,
-      "signals": {
-        "score": 0.2921,
-        "recency": 0.024547799271181663,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "watch nick fuentes coordinated efforts for his fans to heckle jd vance at tpusa event",
-      "title": "WATCH: Nick Fuentes Coordinated Efforts for His Fans to Heckle JD Vance at TPUSA Event",
-      "summary": "The far-right activist called on his fans to heckle Vance at TPUSA's Americafest \u2014 and a CNN report indicates many of those fans followed through.",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/12/Screen-Shot-2026-12-20-at-9-29-59-AM-scaled-e1797777051657.jpg",
-      "link": "https://www.mediaite.com/media/news/watch-nick-fuentes-coordinated-efforts-for-his-fans-to-heckle-jd-vance-at-tpusa-event/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T14:56:05+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2914,
-      "signals": {
-        "score": 0.2914,
-        "recency": 0.26177204279138144,
+        "score": 0.2905,
+        "recency": 0.258119060226861,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2775,10 +3274,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.2906,
+      "score": 0.2866,
       "signals": {
-        "score": 0.2906,
-        "recency": 0.04230986845489547,
+        "score": 0.2866,
+        "recency": 0.026334362779483464,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.8,
@@ -2803,10 +3302,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.2876,
+      "score": 0.2847,
       "signals": {
-        "score": 0.2876,
-        "recency": 0.030204270407672863,
+        "score": 0.2847,
+        "recency": 0.01879963808569206,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.8,
@@ -2816,57 +3315,27 @@
       "image_failure_reason": ""
     },
     {
-      "id": "us ai startup cognition plans sales expansion in israel",
-      "title": "US AI startup Cognition plans sales expansion in Israel",
-      "summary": "Cognition works with local partner Proceed Tech for licensing, integration, and support in Israel.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797725701_1795492960_1777078158_Cognition-AI.png",
-      "link": "https://www.techinasia.com/news/ai-startup-cognition-plans-sales-expansion-israel",
+      "id": "jasons takes on this weeks 20vc catching up by q3 is too late agents already picked their tools and what 0 growth does to a team",
+      "title": "Jason\u2019s Takes on This Week\u2019s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+      "summary": "The deeper cuts: why Exa looked cheap until we ran it at scale, what worries me about ClickHouse at $25B, and why super reps came true and didn&#8217;t matter Thursday&#8217;s",
+      "image": "assets/images/generated/jasons takes on this weeks 20vc catching up by q3 is too late agents already picked their tools and what 0 growth does to a team.jpg",
+      "link": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team/",
       "category": "startup",
       "geo": "global",
-      "published_at": "2026-12-20T01:30:13+00:00",
+      "published_at": "2026-12-20T17:00:54+00:00",
       "source_count": 1,
       "source_names": [
-        "Tech in Asia"
+        "SaaStr"
       ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.287,
+      "keywords": [],
+      "score": 0.2836,
       "signals": {
-        "score": 0.287,
-        "recency": 0.027909176479755275,
-        "keyword_volume": 0.2,
+        "score": 0.2836,
+        "recency": 0.23045170612600568,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "indias funding round sizes over the past 5 years",
-      "title": "India\u2019s funding round sizes over the past 5 years",
-      "summary": "For startups, understanding how much their peers are raising could be crucial when they're pitching to investors.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2023/10/1697773387_VC-Newsletter-GIF-India-on-the-up-600x320-1.gif",
-      "link": "https://www.techinasia.com/visual-story/indias-funding-sizes-5-years",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T00:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2854,
-      "signals": {
-        "score": 0.2854,
-        "recency": 0.02172261076876038,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
+        "authority": 0.84,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -2887,11 +3356,115 @@
       "keywords": [
         "studio"
       ],
-      "score": 0.2808,
+      "score": 0.2752,
       "signals": {
-        "score": 0.2808,
-        "recency": 0.059048178119410114,
+        "score": 0.2752,
+        "recency": 0.03675256390177178,
         "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "house democrat swipes at gavin newsom on cnn i dont think he understands politics",
+      "title": "House Democrat Swipes at Gavin Newsom on CNN: \u2018I Don\u2019t Think He Understands Politics\u2019",
+      "summary": "During a panel discussion on CNN Sunday, Rep.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-10-54-34-AM-scaled-e1797782095302.jpg",
+      "link": "https://www.mediaite.com/media/news/house-democrat-swipes-at-gavin-newsom-on-cnn-i-dont-think-he-understands-politics/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T15:55:16+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.274,
+      "signals": {
+        "score": 0.274,
+        "recency": 0.19204438319319891,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "what about corruption cnns jake tapper bluntly confronts mike johnson about the trump family making a lot of money",
+      "title": "\u2018What About Corruption?\u2019 CNN\u2019s Jake Tapper Bluntly Confronts Mike Johnson About the Trump Family \u2018Making a Lot of Money\u2019",
+      "summary": "\"You don't think the Trumps are making a lot of money?\" Tapper pointedly asked Johnson during a showdown interview Sunday on CNN.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/State-of-the-Union-With-Jake-Tapper-and-Dana-Bash-9-10-57-am-2026-12-20.jpg",
+      "link": "https://www.mediaite.com/media/news/what-about-corruption-cnns-jake-tapper-bluntly-confronts-mike-johnson-about-the-trump-family-making-a-lot-of-money/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T15:24:12+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.27,
+      "signals": {
+        "score": 0.27,
+        "recency": 0.17616661290764682,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "ask hn what are your predictions for 2027",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "summary": "Comments",
+      "image": "assets/images/generated/ask hn what are your predictions for 2027.jpg",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-20T15:06:01+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.2679,
+      "signals": {
+        "score": 0.2679,
+        "recency": 0.16748954848650982,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "watch nick fuentes coordinated efforts for his fans to heckle jd vance at tpusa event",
+      "title": "WATCH: Nick Fuentes Coordinated Efforts for His Fans to Heckle JD Vance at TPUSA Event",
+      "summary": "The far-right activist called on his fans to heckle Vance at TPUSA's Americafest \u2014 and a CNN report indicates many of those fans followed through.",
+      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/12/Screen-Shot-2026-12-20-at-9-29-59-AM-scaled-e1797777051657.jpg",
+      "link": "https://www.mediaite.com/media/news/watch-nick-fuentes-coordinated-efforts-for-his-fans-to-heckle-jd-vance-at-tpusa-event/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2026-12-20T14:56:05+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.2667,
+      "signals": {
+        "score": 0.2667,
+        "recency": 0.16293125438911835,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2913,39 +3486,11 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2806,
+      "score": 0.26,
       "signals": {
-        "score": 0.2806,
-        "recency": 0.2183974683381115,
+        "score": 0.26,
+        "recency": 0.13593420096467157,
         "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "timothe chalamet addresses opera ballet controversy in buzzy snl monologue as michael b jordan tina fey and jason momoa make cameos",
-      "title": "Timoth\u00e9e Chalamet Addresses Opera, Ballet Controversy in Buzzy \u2018SNL\u2019 Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
-      "summary": "Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.",
-      "image": "assets/images/generated/timothe chalamet addresses opera ballet controversy in buzzy snl monologue as michael b jordan tina fey and jason momoa make cameos.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T04:53:58+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [
-        "cloud"
-      ],
-      "score": 0.2783,
-      "signals": {
-        "score": 0.2783,
-        "recency": 0.04915250260786964,
-        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2967,10 +3512,10 @@
         "YourStory"
       ],
       "keywords": [],
-      "score": 0.271,
+      "score": 0.254,
       "signals": {
-        "score": 0.271,
-        "recency": 0.17984649634759237,
+        "score": 0.254,
+        "recency": 0.11193943759209557,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2993,10 +3538,10 @@
         "Hacker News"
       ],
       "keywords": [],
-      "score": 0.2705,
+      "score": 0.2537,
       "signals": {
-        "score": 0.2705,
-        "recency": 0.17807348133128964,
+        "score": 0.2537,
+        "recency": 0.11083588368474738,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3019,10 +3564,10 @@
         "Creative Bloq"
       ],
       "keywords": [],
-      "score": 0.26,
+      "score": 0.2471,
       "signals": {
-        "score": 0.26,
-        "recency": 0.13586843425390788,
+        "score": 0.2471,
+        "recency": 0.08456676346647476,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3045,10 +3590,10 @@
         "Hacker News"
       ],
       "keywords": [],
-      "score": 0.2564,
+      "score": 0.2449,
       "signals": {
-        "score": 0.2564,
-        "recency": 0.12158041688440502,
+        "score": 0.2449,
+        "recency": 0.07567366484554265,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3071,10 +3616,10 @@
         "Creative Bloq"
       ],
       "keywords": [],
-      "score": 0.2548,
+      "score": 0.2439,
       "signals": {
-        "score": 0.2548,
-        "recency": 0.11501014658543494,
+        "score": 0.2439,
+        "recency": 0.07158421980751811,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3097,10 +3642,10 @@
         "Dezeen"
       ],
       "keywords": [],
-      "score": 0.2548,
+      "score": 0.2439,
       "signals": {
-        "score": 0.2548,
-        "recency": 0.11501014658543494,
+        "score": 0.2439,
+        "recency": 0.07158421980751811,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3123,39 +3668,13 @@
         "Hacker News"
       ],
       "keywords": [],
-      "score": 0.254,
+      "score": 0.2434,
       "signals": {
-        "score": 0.254,
-        "recency": 0.11189045984973124,
+        "score": 0.2434,
+        "recency": 0.06964247512107587,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "mapping chinas biotech titans",
-      "title": "Mapping China\u2019s biotech titans",
-      "summary": "Mapping China\u2019s biotech sector: Key players, top investors, and funding insights in one report.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2025/06/1750017927_Featured-image-Biotech-in-China.png",
-      "link": "https://www.techinasia.com/visual-story/mapping-chinas-biotech-titans",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T11:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.254,
-      "signals": {
-        "score": 0.254,
-        "recency": 0.13586843425390788,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3175,10 +3694,10 @@
         "YourStory"
       ],
       "keywords": [],
-      "score": 0.2529,
+      "score": 0.2427,
       "signals": {
-        "score": 0.2529,
-        "recency": 0.10754299552945151,
+        "score": 0.2427,
+        "recency": 0.06693654133394639,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3201,10 +3720,10 @@
         "YourStory"
       ],
       "keywords": [],
-      "score": 0.2523,
+      "score": 0.2424,
       "signals": {
-        "score": 0.2523,
-        "recency": 0.1052964404745483,
+        "score": 0.2424,
+        "recency": 0.06553824826473076,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3227,13 +3746,39 @@
         "YourStory"
       ],
       "keywords": [],
-      "score": 0.2511,
+      "score": 0.2416,
       "signals": {
-        "score": 0.2511,
-        "recency": 0.10045828612172517,
+        "score": 0.2416,
+        "recency": 0.06252690087549917,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "mapping chinas biotech titans",
+      "title": "Mapping China\u2019s biotech titans",
+      "summary": "Mapping China\u2019s biotech sector: Key players, top investors, and funding insights in one report.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2025/06/1750017927_Featured-image-Biotech-in-China.png",
+      "link": "https://www.techinasia.com/visual-story/mapping-chinas-biotech-titans",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.2411,
+      "signals": {
+        "score": 0.2411,
+        "recency": 0.08456676346647476,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3253,39 +3798,13 @@
         "Hacker News"
       ],
       "keywords": [],
-      "score": 0.246,
+      "score": 0.2384,
       "signals": {
-        "score": 0.246,
-        "recency": 0.0798877246858474,
+        "score": 0.2384,
+        "recency": 0.049723442788467985,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "these are the most active investors in chinas startups",
-      "title": "These are the most active investors in China\u2019s startups",
-      "summary": "Which investors are writing the most checks to China-based startups?",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2015/06/Shanghai.jpg",
-      "link": "https://www.techinasia.com/active-investors-chinas-startups",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T09:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.2443,
-      "signals": {
-        "score": 0.2443,
-        "recency": 0.0973539872615613,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3305,10 +3824,10 @@
         "MarkTechPost"
       ],
       "keywords": [],
-      "score": 0.2415,
+      "score": 0.2357,
       "signals": {
-        "score": 0.2415,
-        "recency": 0.06206989547197244,
+        "score": 0.2357,
+        "recency": 0.038633330821769826,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3331,13 +3850,39 @@
         "The Guardian Media"
       ],
       "keywords": [],
-      "score": 0.2408,
+      "score": 0.2352,
       "signals": {
-        "score": 0.2408,
-        "recency": 0.05920694647833491,
+        "score": 0.2352,
+        "recency": 0.03685138395757712,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "these are the most active investors in chinas startups",
+      "title": "These are the most active investors in China\u2019s startups",
+      "summary": "Which investors are writing the most checks to China-based startups?",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2015/06/Shanghai.jpg",
+      "link": "https://www.techinasia.com/active-investors-chinas-startups",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-20T09:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.2351,
+      "signals": {
+        "score": 0.2351,
+        "recency": 0.060594733857616774,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3357,10 +3902,10 @@
         "Inc42"
       ],
       "keywords": [],
-      "score": 0.2396,
+      "score": 0.2345,
       "signals": {
-        "score": 0.2396,
-        "recency": 0.05441504760613438,
+        "score": 0.2345,
+        "recency": 0.03386882674547769,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3383,39 +3928,13 @@
         "YourStory"
       ],
       "keywords": [],
-      "score": 0.2392,
+      "score": 0.2342,
       "signals": {
-        "score": 0.2392,
-        "recency": 0.05283863136750616,
+        "score": 0.2342,
+        "recency": 0.03288763917303791,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "is kotex mandate altering the investment case for wpp lsewpp simply wall st",
-      "title": "Is Kotex Mandate Altering The Investment Case For WPP (LSE:WPP)? - Simply Wall St",
-      "summary": "Is Kotex Mandate Altering The Investment Case For WPP (LSE:WPP)?",
-      "image": "assets/images/generated/is kotex mandate altering the investment case for wpp lsewpp simply wall st.jpg",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFBxZGhaM3ZYSmpwdHhjV1ZwUnNLZS1hZC1qYktzSDNtRk51dTZEUDFnQTIxbjh4RGpXYlczanluMXVSZmFUSkNRbGtwbVRkajl1Z21ZM1BYcTVUQ3VNNUVUcm1wcU1wNENxbEZrSHVjVWxhSzIybFRqQ0JDSXMzVllubEw4aWc1RFFxSWc0SVVsSWVHb0lFVXlZdlRtQzQxMld0OWwtbmU5M2FwZ2ROTDc1ZGdreVp2eldWRElMWdIBxAFBVV95cUxNQlhqVk5oY2hZZ0NhZnYwMmRlSVljcTNhMW9iYzRJUFhJa2VMLXJxUl90cW90LXdhRlQ1S2RlS2g2dGp6SDFJcEtuanFyQmpIMEE5VnpUQ3Z0VTIwOElkNjlEUmd1eHRTbk1aYUxqV1o1NzlyQ3RPTmlFSHlWWXAzZVo2a2RhVmRQUDN1bnRUZFpMTXM0bTZUYUJjV1BsRzVTYWpEN3k4R1ZVSWZpa3pBWEU4SGtCaV9mRmNoVFBCYVRfakNa?oc=5",
-      "category": "advertising",
-      "geo": "global",
-      "published_at": "2026-12-20T09:09:19+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Google News - WPP"
-      ],
-      "keywords": [],
-      "score": 0.239,
-      "signals": {
-        "score": 0.239,
-        "recency": 0.09990635713468966,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.76,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3435,10 +3954,10 @@
         "YourStory"
       ],
       "keywords": [],
-      "score": 0.239,
+      "score": 0.2341,
       "signals": {
-        "score": 0.239,
-        "recency": 0.05187394556804262,
+        "score": 0.2341,
+        "recency": 0.03228720275621543,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3461,39 +3980,13 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2389,
+      "score": 0.234,
       "signals": {
-        "score": 0.2389,
-        "recency": 0.051531655130739394,
+        "score": 0.234,
+        "recency": 0.03207415551969421,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "malaysias highestfunded tech companies in the last decade",
-      "title": "Malaysia\u2019s highest-funded tech companies in the last decade",
-      "summary": "Find out which local players are raking in funding and might define the country\u2019s tech future.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2024/12/1735217376_shutterstock_2288016817-scaled.jpg",
-      "link": "https://www.techinasia.com/visual-story/malaysias-highestfunded-tech-companies-decade",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T07:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.2374,
-      "signals": {
-        "score": 0.2374,
-        "recency": 0.06975718008211053,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3513,10 +4006,10 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.237,
+      "score": 0.2328,
       "signals": {
-        "score": 0.237,
-        "recency": 0.04385752367224672,
+        "score": 0.2328,
+        "recency": 0.027297649015996718,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3539,13 +4032,39 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2356,
+      "score": 0.232,
       "signals": {
-        "score": 0.2356,
-        "recency": 0.038400708548386946,
+        "score": 0.232,
+        "recency": 0.023901236917824215,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "malaysias highestfunded tech companies in the last decade",
+      "title": "Malaysia\u2019s highest-funded tech companies in the last decade",
+      "summary": "Find out which local players are raking in funding and might define the country\u2019s tech future.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2024/12/1735217376_shutterstock_2288016817-scaled.jpg",
+      "link": "https://www.techinasia.com/visual-story/malaysias-highestfunded-tech-companies-decade",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2026-12-20T07:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.2309,
+      "signals": {
+        "score": 0.2309,
+        "recency": 0.04341802406486814,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3565,10 +4084,10 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2334,
+      "score": 0.2306,
       "signals": {
-        "score": 0.2334,
-        "recency": 0.02961166891647804,
+        "score": 0.2306,
+        "recency": 0.018430793104067412,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3578,130 +4097,26 @@
       "image_failure_reason": ""
     },
     {
-      "id": "top gop senator shreds heritage foundation prez as increasingly irrelevant",
-      "title": "Top Gop Senator Shreds Heritage Foundation Prez as \u2018Increasingly Irrelevant\u2019",
-      "summary": "Senate Majority Leader John Thune jabbed back at Heritage Foundation President Kevin Roberts by saying he is \"ill-informed\" and driving the org into the ground The post Top Gop",
-      "image": "assets/images/generated/top gop senator shreds heritage foundation prez as increasingly irrelevant.jpg",
-      "link": "https://www.mediaite.com/politics/top-gop-senator-shreds-heritage-foundation-prez-as-increasingly-irrelevant/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T00:55:58+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2323,
-      "signals": {
-        "score": 0.2323,
-        "recency": 0.025376324979638733,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "watch home video of brian thompson trading dad jokes with his kids shown during luigi mangione sentencing",
-      "title": "WATCH: Home Video of Brian Thompson Trading Dad Jokes with His Kids Shown During Luigi Mangione Sentencing",
-      "summary": "Home video of UnitedHealthcare CEO Brian Thompson swapping silly jokes with his two sons was played in court on Friday, soon before Luigi Mangione was sentenced.",
-      "image": "assets/images/generated/watch home video of brian thompson trading dad jokes with his kids shown during luigi mangione sentencing.jpg",
-      "link": "https://www.mediaite.com/crime/watch-brian-thompson-joking-with-kids-shown-luigi-mangione-sentencing/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2026-12-20T00:04:40+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2315,
-      "signals": {
-        "score": 0.2315,
-        "recency": 0.02200603319601837,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "rahul madanan appointed vice president at wpp media httpshrtodayin",
-      "title": "Rahul Madanan Appointed Vice President at WPP Media - https://hrtoday.in/",
-      "summary": "Rahul Madanan Appointed Vice President at WPP Media &nbsp;&nbsp; https://hrtoday.in/",
-      "image": "assets/images/generated/rahul madanan appointed vice president at wpp media httpshrtodayin.jpg",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4d29ZdTJaM3BkVU1fbExKdXFiOWtPclNpS3V2WTE3cVFrMGJ0TEUxMTBKRjdPRFlxZFQ5ck1XTVBWYTVTemlhQTNHYlB3bkEwbnE4WFd5RnBfQ0Z0V0VUR3YtTXdYcjlFX25jOF91TzlKU0k2Qm5SaFNRNA?oc=5",
+      "id": "is kotex mandate altering the investment case for wpp lsewpp simply wall st",
+      "title": "Is Kotex Mandate Altering The Investment Case For WPP (LSE:WPP)? - Simply Wall St",
+      "summary": "Is Kotex Mandate Altering The Investment Case For WPP (LSE:WPP)?",
+      "image": "assets/images/generated/is kotex mandate altering the investment case for wpp lsewpp simply wall st.jpg",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFBxZGhaM3ZYSmpwdHhjV1ZwUnNLZS1hZC1qYktzSDNtRk51dTZEUDFnQTIxbjh4RGpXYlczanluMXVSZmFUSkNRbGtwbVRkajl1Z21ZM1BYcTVUQ3VNNUVUcm1wcU1wNENxbEZrSHVjVWxhSzIybFRqQ0JDSXMzVllubEw4aWc1RFFxSWc0SVVsSWVHb0lFVXlZdlRtQzQxMld0OWwtbmU5M2FwZ2ROTDc1ZGdreVp2eldWRElMWdIBxAFBVV95cUxNQlhqVk5oY2hZZ0NhZnYwMmRlSVljcTNhMW9iYzRJUFhJa2VMLXJxUl90cW90LXdhRlQ1S2RlS2g2dGp6SDFJcEtuanFyQmpIMEE5VnpUQ3Z0VTIwOElkNjlEUmd1eHRTbk1aYUxqV1o1NzlyQ3RPTmlFSHlWWXAzZVo2a2RhVmRQUDN1bnRUZFpMTXM0bTZUYUJjV1BsRzVTYWpEN3k4R1ZVSWZpa3pBWEU4SGtCaV9mRmNoVFBCYVRfakNa?oc=5",
       "category": "advertising",
       "geo": "global",
-      "published_at": "2026-12-20T06:55:02+00:00",
+      "published_at": "2026-12-20T09:09:19+00:00",
       "source_count": 1,
       "source_names": [
         "Google News - WPP"
       ],
       "keywords": [],
-      "score": 0.2312,
+      "score": 0.2295,
       "signals": {
-        "score": 0.2312,
-        "recency": 0.06880139764582496,
+        "score": 0.2295,
+        "recency": 0.06218337113400162,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.76,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "indian startup ipo tracker 2026",
-      "title": "Indian Startup IPO Tracker 2026",
-      "summary": "Dalal Street emerged as a founder\u2019s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping&#8230",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/01/FTR-2-100.jpg",
-      "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-19T23:41:54+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Inc42"
-      ],
-      "keywords": [],
-      "score": 0.2312,
-      "signals": {
-        "score": 0.2312,
-        "recency": 0.02065744756329903,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "update physicswallah picks up 30 stake in college vidya for 60 cr",
-      "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For \u20b960 Cr",
-      "summary": "Update &#124; December 20, 2026, 05:01 IST Weeks after PhysicsWallah&#8217;s (PW) board approved the acquisition of a stake in College&#8230",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/PhysicsWallah-IPO-ftr-2-1.jpg",
-      "link": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-19T23:31:07+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Inc42"
-      ],
-      "keywords": [],
-      "score": 0.231,
-      "signals": {
-        "score": 0.231,
-        "recency": 0.02004785584230582,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3721,13 +4136,39 @@
         "Tech in Asia"
       ],
       "keywords": [],
-      "score": 0.2278,
+      "score": 0.2249,
       "signals": {
-        "score": 0.2278,
-        "recency": 0.031317812411761736,
+        "score": 0.2249,
+        "recency": 0.019492725069338225,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "rahul madanan appointed vice president at wpp media httpshrtodayin",
+      "title": "Rahul Madanan Appointed Vice President at WPP Media - https://hrtoday.in/",
+      "summary": "Rahul Madanan Appointed Vice President at WPP Media &nbsp;&nbsp; https://hrtoday.in/",
+      "image": "assets/images/generated/rahul madanan appointed vice president at wpp media httpshrtodayin.jpg",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4d29ZdTJaM3BkVU1fbExKdXFiOWtPclNpS3V2WTE3cVFrMGJ0TEUxMTBKRjdPRFlxZFQ5ck1XTVBWYTVTemlhQTNHYlB3bkEwbnE4WFd5RnBfQ0Z0V0VUR3YtTXdYcjlFX25jOF91TzlKU0k2Qm5SaFNRNA?oc=5",
+      "category": "advertising",
+      "geo": "global",
+      "published_at": "2026-12-20T06:55:02+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Google News - WPP"
+      ],
+      "keywords": [],
+      "score": 0.2247,
+      "signals": {
+        "score": 0.2247,
+        "recency": 0.042823129248727644,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.76,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3747,36 +4188,10 @@
         "Tech in Asia"
       ],
       "keywords": [],
-      "score": 0.2276,
+      "score": 0.2247,
       "signals": {
-        "score": 0.2276,
-        "recency": 0.030316345494190884,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "indias physicswallah buys 30 stake in college vidya operator",
-      "title": "India\u2019s PhysicsWallah buys 30% stake in College Vidya operator",
-      "summary": "College Vidya helps students compare online courses and apply to partner institutions.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2026/12/1797725152_1770343066_Alakh-Prateek-JPG.jpg-scaled-1.jpeg",
-      "link": "https://www.techinasia.com/news/indias-physicswallah-buys-30-stake-college-vidya-operator",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2026-12-20T01:45:14+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.2273,
-      "signals": {
-        "score": 0.2273,
-        "recency": 0.029097972662551125,
+        "score": 0.2247,
+        "recency": 0.0188693954755089,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.8,
