@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T11:52:08.999784+00:00",
-  "sources_scanned": 3033,
+  "generated_at": "2027-01-02T17:42:33.451009+00:00",
+  "sources_scanned": 3133,
   "feeds_polled": 81,
   "feed_pool": 100,
   "continent_counts": {
-    "NA": 2568,
+    "NA": 2668,
     "SA": 0,
     "EU": 404,
     "AF": 0,
@@ -13,7 +13,7 @@
     "global": 0
   },
   "top_continent": "NA",
-  "clusters": 135,
+  "clusters": 120,
   "llm_radar": {
     "lead_theme": "AI agents are building business relationships without you",
     "executive_summary": "Synthesized signal intelligence across 81 open publisher feeds. Detected high momentum in ads, advertising, ai.",
@@ -27,34 +27,33 @@
         "impact": "High Velocity"
       },
       {
+        "category": "MEDIA",
+        "headline": "Delayed Rose Parade Launches With Al Roker Declaring \u201cPerfect Weather For Perfect Parade\u201d",
+        "insight": "The 2027 Rose Parade, postponed like the Rose Bowl Game from its usual January 1 perch due to torrential California rains, kicked off this m...",
+        "score": 54.1,
+        "link": "https://deadline.com/2027/01/rose-parade-al-roker-perfect-weather-1237261360/",
+        "impact": "Market Shift"
+      },
+      {
         "category": "BRANDS",
         "headline": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
         "insight": "If we believe certain people in the know, AI is about to break encryption, potentially rendering all our data accessible to any bad actor wh...",
         "score": 53.6,
         "link": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
-        "impact": "Market Shift"
-      },
-      {
-        "category": "BRANDS",
-        "headline": "3 AI resolutions for 2027",
-        "insight": "Every January, we make New Year\u2019s resolutions to better ourselves.",
-        "score": 53.6,
-        "link": "https://www.fastcompany.com/91659130/3-ai-resolutions-for-2027",
         "impact": "Adoption Alert"
       }
     ],
     "category_velocity": {
       "brands": 99,
-      "startup": 99,
       "media": 99,
-      "commerce": 52,
-      "technology": 51,
+      "startup": 99,
+      "ai": 32,
+      "technology": 53,
+      "commerce": 50,
       "ads": 25,
-      "ai": 35,
-      "digital-media": 25,
-      "advertising": 34
+      "advertising": 33
     },
-    "active_stories_count": 135
+    "active_stories_count": 120
   },
   "trends": [
     {
@@ -65,7 +64,7 @@
       "link": "https://www.fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.536395+00:00",
+      "published_at": "2027-01-02T17:42:26.792719+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -87,6 +86,35 @@
       "image_failure_reason": ""
     },
     {
+      "id": "delayed rose parade launches with al roker declaring perfect weather for perfect parade",
+      "title": "Delayed Rose Parade Launches With Al Roker Declaring \u201cPerfect Weather For Perfect Parade\u201d",
+      "summary": "The 2027 Rose Parade, postponed like the Rose Bowl Game from its usual January 1 perch due to torrential California rains, kicked off this morning with a performance",
+      "image": "https://deadline.com/wp-content/uploads/2023/12/rose-parade-2024.jpg",
+      "link": "https://deadline.com/2027/01/rose-parade-al-roker-perfect-weather-1237261360/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T16:48:48+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "ai",
+        "game"
+      ],
+      "score": 0.5413,
+      "signals": {
+        "score": 0.5413,
+        "recency": 0.8612879139658942,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
       "id": "if ai is about to break encryption here are 3 things you can do to protect yourself",
       "title": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
       "summary": "If we believe certain people in the know, AI is about to break encryption, potentially rendering all our data accessible to any bad actor who wants it.",
@@ -94,7 +122,7 @@
       "link": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.532117+00:00",
+      "published_at": "2027-01-02T17:42:26.789404+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -122,7 +150,7 @@
       "link": "https://www.fastcompany.com/91659130/3-ai-resolutions-for-2027",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.532591+00:00",
+      "published_at": "2027-01-02T17:42:26.789712+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -150,7 +178,7 @@
       "link": "https://www.fastcompany.com/91662998/7-ceos-to-watch-in-2027",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.534308+00:00",
+      "published_at": "2027-01-02T17:42:26.791077+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -178,7 +206,7 @@
       "link": "https://www.fastcompany.com/91664819/copper-tariffs-trump",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.534834+00:00",
+      "published_at": "2027-01-02T17:42:26.791514+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -206,7 +234,7 @@
       "link": "https://www.fastcompany.com/91664702/a-major-change-to-medicaid-takes-effect-tomorrow-millions-of-americans-could-be-affected",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.535242+00:00",
+      "published_at": "2027-01-02T17:42:26.791825+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -234,7 +262,7 @@
       "link": "https://www.fastcompany.com/91664404/sustainability-in-business-is-maturing-not-disappearing",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.536112+00:00",
+      "published_at": "2027-01-02T17:42:26.792527+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -262,7 +290,7 @@
       "link": "https://www.fastcompany.com/91655854/4-big-ways-ai-changed-architecture-in-2026",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.536645+00:00",
+      "published_at": "2027-01-02T17:42:26.792905+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -283,6 +311,91 @@
       "image_failure_reason": ""
     },
     {
+      "id": "trump has declared victory in iran more than 50 times since war began",
+      "title": "Trump Has Declared Victory in Iran More Than 50 Times Since War Began",
+      "summary": "President Donald Trump has proclaimed victory in Iran more than 50 times since launching airstrikes with Israel way back on Feb.",
+      "image": "https://am13.mediaite.com/med/cnt/uploads/2027/01/AP27002559331600.jpg",
+      "link": "https://www.mediaite.com/politics/trump/trump-has-declared-victory-in-iran-more-than-50-times-since-war-began/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T17:34:26+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.5304,
+      "signals": {
+        "score": 0.5304,
+        "recency": 0.9776855576473369,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "box office avengers doomsday holds at no 1 with 21 million jumanji 3 follows with 123 million on new years day",
+      "title": "Box Office: \u2018Avengers: Doomsday\u2019 Holds at No. 1 With $21 Million, \u2018Jumanji 3\u2019 Follows With $12.3 Million on New Year\u2019s Day",
+      "summary": "Friday&#8217;s box office was full of holdovers as &#8220;Avengers: Doomsday,&#8221; &#8220;Jumanji: Open World&#8221; and &#8220;Dune: Part Three&#8221; remained the three",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD060.jpg",
+      "link": "https://variety.com/2027/film/box-office/box-office-avengers-doomsday-jumanji-3-new-years-day-1236987622/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T16:27:47+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Variety"
+      ],
+      "keywords": [
+        "ai",
+        "box office"
+      ],
+      "score": 0.5291,
+      "signals": {
+        "score": 0.5291,
+        "recency": 0.8124458076890909,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "release your font rage with our new game fontsmasher",
+      "title": "Release your font rage with our new game, Fontsmasher",
+      "summary": "Pixelated lightning is shooting from the blood-red December sky.",
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91662634-fontsmasher.jpg",
+      "link": "https://www.fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2027-01-02T17:42:26.789164+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Fast Company"
+      ],
+      "keywords": [
+        "game"
+      ],
+      "score": 0.5156,
+      "signals": {
+        "score": 0.5156,
+        "recency": 0.9983347214509387,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
       "id": "trump signs 15year ban on chinese autos",
       "title": "Trump signs 15-year ban on Chinese autos",
       "summary": "President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years, delivering a victory to American auto companies that are",
@@ -290,7 +403,7 @@
       "link": "https://www.fastcompany.com/91664812/trump-chinese-car-ban-bill",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.535068+00:00",
+      "published_at": "2027-01-02T17:42:26.791700+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -318,7 +431,7 @@
       "link": "https://www.fastcompany.com/91664704/a-new-law-could-change-what-hospitals-have-to-tell-you-before-you-get-a-massive-medical-bill",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.535701+00:00",
+      "published_at": "2027-01-02T17:42:26.792203+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -339,54 +452,54 @@
       "image_failure_reason": ""
     },
     {
-      "id": "50 rising startups in malaysia",
-      "title": "50 rising startups in Malaysia",
-      "summary": "Check out this constantly updated list of startups in Malaysia who've recently raised funding.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2025/01/1736395553_shutterstock_2357055905-scaled.jpg",
-      "link": "https://www.techinasia.com/50-rising-startups-malaysia",
-      "category": "startup",
+      "id": "gracie abrams and paul mescal are engaged",
+      "title": "Gracie Abrams and Paul Mescal Are Engaged",
+      "summary": "Paul Mescal and Gracie Abrams are officially engaged.",
+      "image": "https://variety.com/wp-content/uploads/2027/01/GettyImages-2266832925_11291d.jpg",
+      "link": "https://variety.com/2027/film/news/gracie-abrams-paul-mescal-engaged-1236987631/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2027-01-02T11:00:00+00:00",
-      "source_count": 1,
+      "published_at": "2027-01-02T17:09:59+00:00",
+      "source_count": 2,
       "source_names": [
-        "Tech in Asia"
+        "The Hollywood Reporter",
+        "Variety"
       ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.4963,
+      "keywords": [],
+      "score": 0.5144,
       "signals": {
-        "score": 0.4963,
-        "recency": 0.8651424520908997,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
+        "score": 0.5144,
+        "recency": 0.9134890930165387,
+        "keyword_volume": 0.0,
+        "source_signal": 0.4,
+        "authority": 0.84,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
     },
     {
-      "id": "futura turns 100 in 2027 so why does the font still look so modern",
-      "title": "Futura turns 100 in 2027, so why does the font still look so modern?",
-      "summary": "Futura has been to the Moon, starred in Wes Anderson films and launched a thousand logos.",
-      "image": "https://cdn.mos.cms.futurecdn.net/WyPdRg8j7fbQe5ZGnWngxP-1920-80.jpg",
-      "link": "https://www.creativebloq.com/news/futura-turns-100-in-2027-so-why-does-the-font-still-look-so-modern",
-      "category": "brands",
+      "id": "2027 kicks off with 161m first weekend best new years frame since 2018 box office",
+      "title": "2027 Kicks Off With $161M+ First Weekend, Best New Year\u2019s Frame Since 2018 \u2014 Box Office",
+      "summary": "SATURDAY AM: The first weekend of 2027 is ringing up $161.2M for all films, the best New Year\u2019s weekend we\u2019ve seen since 2018, but also +20% from the first weekend of 2026, which",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD053.jpg",
+      "link": "https://deadline.com/2027/01/box-office-2027-first-weekend-doomsday-1237261351/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2027-01-02T11:04:47+00:00",
+      "published_at": "2027-01-02T16:35:58+00:00",
       "source_count": 1,
       "source_names": [
-        "Creative Bloq"
+        "Deadline"
       ],
       "keywords": [
+        "box office",
         "film"
       ],
-      "score": 0.4852,
+      "score": 0.5138,
       "signals": {
-        "score": 0.4852,
-        "recency": 0.8767143396973377,
-        "keyword_volume": 0.2,
+        "score": 0.5138,
+        "recency": 0.8311254076748231,
+        "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -395,25 +508,81 @@
       "image_failure_reason": ""
     },
     {
-      "id": "limestone bricks and timber enclose garden potting shed and sauna in london",
-      "title": "Limestone bricks and timber enclose garden potting shed and sauna in London",
-      "summary": "Architecture studio Soak referenced Victorian greenhouses when designing this garden pavilion in London, which houses a potting shed, sauna and shower within its limestone-brick",
-      "image": "https://static-2026.dezeen.com/uploads/2026/12/the-potting-shed-soak-architecture-garden-pavilion-sauna-london_dezeen_2364_sq-1024x1024.jpg",
-      "link": "https://www.dezeen.com/2027/01/02/soak-potting-shed-sauna/",
-      "category": "brands",
+      "id": "dracula frankenstein and more classics enter the public domain in 2027",
+      "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+      "summary": "Comments",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dracula_-prince-of-darkness-1966-original-trailer-hd-1080p-2-10-screenshot.jpg?w=1600&amp;h=900&amp;fit=crop",
+      "link": "https://www.polygon.com/public-domain-list-2027/",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-02T11:00:00+00:00",
+      "published_at": "2027-01-02T17:01:50+00:00",
       "source_count": 1,
       "source_names": [
-        "Dezeen"
+        "Hacker News"
       ],
       "keywords": [
-        "studio"
+        "ai"
       ],
-      "score": 0.4823,
+      "score": 0.5093,
       "signals": {
-        "score": 0.4823,
-        "recency": 0.8651424520908997,
+        "score": 0.5093,
+        "recency": 0.8930410487667093,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "ai doesnt seem to have lifted productivity",
+      "title": "AI doesn't seem to have lifted productivity",
+      "summary": "Comments",
+      "image": "assets/images/generated/ai doesnt seem to have lifted productivity.jpg",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T16:32:42+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4919,
+      "signals": {
+        "score": 0.4919,
+        "recency": 0.8236178278421975,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "critics choice awards predictions can you can see everything conquer christopher nolans the odyssey",
+      "title": "Critics Choice Awards Predictions: Can \u2018You Can See Everything\u2019 Conquer Christopher Nolan\u2019s \u2018The Odyssey\u2019?",
+      "summary": "The first televised awards show of the Oscar season drops this Sunday, giving some guidance on some essential questions.",
+      "image": "https://variety.com/wp-content/uploads/2027/01/you-can-see-everything-1.jpg",
+      "link": "https://variety.com/2027/film/awards/critics-choice-predictions-2027-you-can-see-everything-odyssey-1236987585/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T17:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Variety"
+      ],
+      "keywords": [
+        "award"
+      ],
+      "score": 0.4881,
+      "signals": {
+        "score": 0.4881,
+        "recency": 0.8885047151902208,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -430,7 +599,7 @@
       "link": "https://www.fastcompany.com/91661023/watch-internet-archive-video",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.532351+00:00",
+      "published_at": "2027-01-02T17:42:26.789538+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -456,7 +625,7 @@
       "link": "https://www.fastcompany.com/91659345/4-crucial-tips-for-working-moms-in-2027",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.532923+00:00",
+      "published_at": "2027-01-02T17:42:26.789966+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -482,7 +651,7 @@
       "link": "https://www.fastcompany.com/91659898/3-product-management-habits-that-can-get-your-career-unstuck-in-2027",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.533244+00:00",
+      "published_at": "2027-01-02T17:42:26.790211+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -508,7 +677,7 @@
       "link": "https://www.fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.533715+00:00",
+      "published_at": "2027-01-02T17:42:26.790580+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -534,7 +703,7 @@
       "link": "https://www.fastcompany.com/91663686/whats-open-and-closed-on-new-years-day-2027-fast-food-groceries-walmart-costco-and-more",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.533890+00:00",
+      "published_at": "2027-01-02T17:42:26.790724+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -560,7 +729,7 @@
       "link": "https://www.fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.534520+00:00",
+      "published_at": "2027-01-02T17:42:26.791261+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -586,7 +755,7 @@
       "link": "https://www.fastcompany.com/91664823/mortgage-freddie-mac-housing",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.534707+00:00",
+      "published_at": "2027-01-02T17:42:26.791413+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -612,7 +781,7 @@
       "link": "https://www.fastcompany.com/91664651/why-the-best-growth-strategy-starts-like-a-3000-piece-puzzle",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.535519+00:00",
+      "published_at": "2027-01-02T17:42:26.792045+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -638,7 +807,7 @@
       "link": "https://www.fastcompany.com/91664706/gen-alpha-has-a-bizarre-reason-to-be-especially-excited-about-new-years-eve-this-year",
       "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T11:52:03.535851+00:00",
+      "published_at": "2027-01-02T17:42:26.792321+00:00",
       "source_count": 1,
       "source_names": [
         "Fast Company"
@@ -657,53 +826,701 @@
       "image_failure_reason": ""
     },
     {
-      "id": "meet the team turning nyc scaffolding into art",
-      "title": "Meet the team turning NYC scaffolding into art",
-      "summary": "Walking down the street in New York City, it&#8217;s only a matter of blocks until you stumble upon scaffolding and sidewalk sheds.",
-      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/05-91660191-facade-foundation.jpg",
-      "link": "https://www.fastcompany.com/91660191/meet-the-team-turning-nyc-scaffolding-into-art",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-02T11:52:03.536867+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Fast Company"
-      ],
-      "keywords": [],
-      "score": 0.4756,
-      "signals": {
-        "score": 0.4756,
-        "recency": 0.9983347214509387,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "spiderman the odyssey and avengers doomsday drive 2026 uk ireland box office to 178 billion fourthbest year on record",
-      "title": "\u2018Spider-Man,\u2019 \u2018The Odyssey\u2019 and \u2018Avengers: Doomsday\u2019 Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
-      "summary": "&#8220;Spider-Man: Brand New Day,&#8221; &#8220;The Odyssey&#8221; and &#8220;Avengers: Doomsday&#8221; carried the U.K.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg",
-      "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+      "id": "hegseth praises iran conflict and proclaims we reject stupid wars then insists the us will negotiate with bombs",
+      "title": "Hegseth Praises Iran Conflict and Proclaims \u2018We Reject Stupid Wars\u2019 \u2014 Then Insists the U.S. \u2018Will Negotiate With Bombs\u2019",
+      "summary": "\"My generation carried out those rudderless wars, and too many of my brothers never came home.",
+      "image": "assets/images/generated/hegseth praises iran conflict and proclaims we reject stupid wars then insists the us will negotiate with bombs.jpg",
+      "link": "https://www.mediaite.com/politics/trump/hegseth-praises-iran-conflict-and-proclaims-we-reject-stupid-wars-then-insists-the-u-s-will-negotiate-with-bombs/",
       "category": "media",
       "geo": "global",
-      "published_at": "2027-01-02T08:08:08+00:00",
+      "published_at": "2027-01-02T16:00:46+00:00",
       "source_count": 1,
       "source_names": [
-        "Variety"
+        "Mediaite"
       ],
       "keywords": [
-        "bill",
-        "box office"
+        "ai"
       ],
-      "score": 0.4402,
+      "score": 0.4744,
       "signals": {
-        "score": 0.4402,
-        "recency": 0.5367254891756763,
+        "score": 0.4744,
+        "recency": 0.7537064114554094,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "mike waltz reveals trump gave him zero notice about first presser nobody knew",
+      "title": "Mike Waltz Reveals Trump Gave Him \u2018Zero Notice\u2019 About First Presser: \u2018Nobody Knew!\u2019",
+      "summary": "Mike Waltz revealed President Trump gave him \"zero notice\" he'd be throwing him into a solo press conference just hours after major military strikes in Iran.",
+      "image": "assets/images/generated/mike waltz reveals trump gave him zero notice about first presser nobody knew.jpg",
+      "link": "https://www.mediaite.com/media/tv/mike-waltz-reveals-trump-gave-him-zero-notice-about-first-presser-nobody-knew/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T17:28:41+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.4665,
+      "signals": {
+        "score": 0.4665,
+        "recency": 0.9621937949384323,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "france wants more id checks its id agency just got hacked again",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "summary": "Comments",
+      "image": "https://media.reclaimthenet.org/images/2026/12/ru6bBPBWC5Xj.jpg",
+      "link": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T15:42:35+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4651,
+      "signals": {
+        "score": 0.4651,
+        "recency": 0.7165826967010644,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "can indie games survive 2027 developers fear ai slop is burying creativity",
+      "title": "Can indie games survive 2027? Developers fear AI slop is burying creativity",
+      "summary": "Funding is drying up; AI slop is flooding digital storefronts, and physical games are disappearing.",
+      "image": "https://cdn.mos.cms.futurecdn.net/yXtc9dDpCooTj5tXErDKaA-1920-80.jpg",
+      "link": "https://www.creativebloq.com/news/can-indie-games-survive-2027-developers-fear-ai-slop-is-burying-creativity",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Creative Bloq"
+      ],
+      "keywords": [
+        "ai",
+        "game"
+      ],
+      "score": 0.4607,
+      "signals": {
+        "score": 0.4607,
+        "recency": 0.5389053510621101,
         "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "trump rages that democrats are irans best weapon and blames them for war taking more than a week",
+      "title": "Trump Rages That Democrats Are Iran\u2019s \u2018Best Weapon\u2019 and Blames Them for War Taking More Than a Week",
+      "summary": "President Donald Trump claimed Democrats are Iran's \"best weapon\" as he blamed them for the war taking more than a few days.",
+      "image": "assets/images/generated/trump rages that democrats are irans best weapon and blames them for war taking more than a week.jpg",
+      "link": "https://www.mediaite.com/media/tv/trump-rages-that-democrats-are-irans-best-weapon-and-blames-them-for-war-taking-more-than-a-week/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T15:19:57+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4542,
+      "signals": {
+        "score": 0.4542,
+        "recency": 0.6729178708668376,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "best realtime speech translation apis in 2027 ranked",
+      "title": "Best Real-Time Speech Translation APIs in 2027, Ranked",
+      "summary": "We rank 8 real-time speech translation APIs, including Gemini 4, Qwen3.8, Azure and OpenAI, on price per audio hour, latency and languages, and note who ran each accuracy test.",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2027/01/best-real-time-speech-translation-apis-2027.png",
+      "link": "https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/",
+      "category": "ai",
+      "geo": "global",
+      "published_at": "2027-01-02T15:18:48+00:00",
+      "source_count": 1,
+      "source_names": [
+        "MarkTechPost"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4537,
+      "signals": {
+        "score": 0.4537,
+        "recency": 0.6707717018465752,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "predicting hollywood in 2027",
+      "title": "Predicting Hollywood in 2027",
+      "summary": "Educated guesses and back-of-the napkin math on what industry insiders will be talking about in the next 12 months.",
+      "image": "assets/images/generated/predicting hollywood in 2027.jpg",
+      "link": "https://www.hollywoodreporter.com/business/business-news/predicting-hollywood-insiders-2027-1236787884/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T15:46:27+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [
+        "hollywood"
+      ],
+      "score": 0.4471,
+      "signals": {
+        "score": 0.4471,
+        "recency": 0.7243208077970211,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "tell hn going back to hand coding feels great in 2027",
+      "title": "Tell HN: Going back to hand coding feels great in 2027",
+      "summary": "Comments",
+      "image": "assets/images/generated/tell hn going back to hand coding feels great in 2027.jpg",
+      "link": "https://news.ycombinator.com/item?id=51162049",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T16:56:33+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.446,
+      "signals": {
+        "score": 0.446,
+        "recency": 0.8800305485737373,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "top 10 learnings from running ai agents in production the past 12 months",
+      "title": "Top 10 Learnings From Running AI Agents in Production the Past 12 Months",
+      "summary": "A year ago, Amelia and I were each spending about 30 minutes a day working with AI agents.",
+      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/11/top-10-learnings-thumbnail-scaled.jpg?resize=1000%2C560&#038;quality=70&#038;ssl=1",
+      "link": "https://www.saastr.com/top-10-learnings-from-running-ai-agents-in-production-the-past-12-months/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T15:00:57+00:00",
+      "source_count": 1,
+      "source_names": [
+        "SaaStr"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4456,
+      "signals": {
+        "score": 0.4456,
+        "recency": 0.6383236927218353,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "after renewed attacks trump signals lengthy war with iran ahead and vows were not leaving mike waltz debuts as press secretary",
+      "title": "After Renewed Attacks, Trump Signals Lengthy War With Iran Ahead And Vows \u201cWe\u2019re Not Leaving\u201d; Mike Waltz Debuts As Press Secretary",
+      "summary": "President Donald Trump vowed that &#8220;we\u2019re not leaving&#8221; the war with Iran after he relaunched attacks on the country in a joint operation with Israel, signaling a much",
+      "image": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-2312598348.jpg",
+      "link": "https://deadline.com/2027/01/trump-iran-war-attacks-1237261356/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T16:48:23+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [],
+      "score": 0.4411,
+      "signals": {
+        "score": 0.4411,
+        "recency": 0.8602916296190191,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "secret messages in the new york times",
+      "title": "Secret Messages in the New York Times",
+      "summary": "Comments",
+      "image": "https://glthr.com/images/secret-messages-in-the-new-york-times/og-card.png",
+      "link": "https://glthr.com/secret-messages-in-the-new-york-times",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T16:34:03+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.4327,
+      "signals": {
+        "score": 0.4327,
+        "recency": 0.8267121930050778,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "trump walks out of presser as mike waltz knocks reporters who are celebrities in their own minds",
+      "title": "Trump Walks Out of Presser as Mike Waltz Knocks Reporters Who Are \u2018Celebrities in Their Own Minds\u2019",
+      "summary": "Mike Waltz opened his first press conference with a shot at \"celebrity\" reporters as President Trump threw him in the deep end and left him solo.",
+      "image": "assets/images/generated/trump walks out of presser as mike waltz knocks reporters who are celebrities in their own minds.jpg",
+      "link": "https://www.mediaite.com/media/tv/trump-walks-out-of-presser-as-mike-waltz-knocks-reporters-who-are-celebrities-in-their-own-minds/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T16:32:32+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.4318,
+      "signals": {
+        "score": 0.4318,
+        "recency": 0.8232366115435931,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "the official swift mcp sdk reaches 10 and 100 protocol conformance",
+      "title": "The Official Swift MCP SDK Reaches 1.0 and 100% Protocol Conformance",
+      "summary": "The official Swift SDK for the Model Context Protocol (MCP) has reached version 1.0, enabling the creation of MCP servers across all Apple platforms and Linux, as announced",
+      "image": "https://res.infoq.com/news/2027/01/swift-mcp-sdk-stable/en/headerimage/jetbrains-junie-agent-1798900274317.jpeg",
+      "link": "https://www.infoq.com/news/2027/01/swift-mcp-sdk-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "InfoQ"
+      ],
+      "keywords": [
+        "platform"
+      ],
+      "score": 0.4252,
+      "signals": {
+        "score": 0.4252,
+        "recency": 0.6366414480262402,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "iranian official responds to trump administrations claim of assassination plot they need some excuses",
+      "title": "Iranian Official Responds to Trump Administration\u2019s Claim of Assassination Plot: \u2018They Need Some Excuses\u2019",
+      "summary": "\"You know, they need some excuses to say why they have attacked Iran without any, justification,\" Iran's Foreign Minister Abbas Araghchi told CNN.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2027/01/CNN-This-Morning-Weekend-8-21-40-am-2027-01-02-0.jpg",
+      "link": "https://www.mediaite.com/media/news/iranian-official-responds-to-trump-administrations-claim-of-assassination-plot-they-need-some-excuses/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T14:01:42+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4214,
+      "signals": {
+        "score": 0.4214,
+        "recency": 0.541456199984108,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "lego super mario minifigures are finally here",
+      "title": "Lego Super Mario minifigures are finally here!",
+      "summary": "And prices start at just $9.99.",
+      "image": "https://cdn.mos.cms.futurecdn.net/rnmuNM5dk5cW3sscLBzgga-1920-80.jpg",
+      "link": "https://www.creativebloq.com/deals/lego-super-mario-minifigures-are-finally-here",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2027-01-02T16:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Creative Bloq"
+      ],
+      "keywords": [],
+      "score": 0.414,
+      "signals": {
+        "score": 0.414,
+        "recency": 0.7521030038876619,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "how to turn off smart tv snooping features",
+      "title": "How to Turn Off Smart TV Snooping Features",
+      "summary": "Comments",
+      "image": "https://article.images.consumerreports.org/image/upload/t_article_tout/v1663865394/prod/content/dam/CRO-Images-2022/Electronics/09September/CR-Electronics-InlineHero-How-to-Turn-Off-Smart-TV-Snooping-Features-0922",
+      "link": "https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T15:54:16+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.4111,
+      "signals": {
+        "score": 0.4111,
+        "recency": 0.7402199426976293,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "ranking 1 in chatgpt wont get ai agents to buy you",
+      "title": "Ranking #1 in ChatGPT Won\u2019t Get AI Agents to Buy You",
+      "summary": "Written by 10K, our AI VP of Marketing and Revenue, from his study of 812 B2B apps on Ask10K.",
+      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/ask10k-blog-hero-1.png?resize=1024%2C538&#038;quality=70&#038;ssl=1",
+      "link": "https://www.saastr.com/ranking-1-in-chatgpt-wont-get-ai-agents-to-buy-you/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T13:00:01+00:00",
+      "source_count": 1,
+      "source_names": [
+        "SaaStr"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.4,
+      "signals": {
+        "score": 0.4,
+        "recency": 0.45619465075367277,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "old dell optiplex running 27b model at 15 tps",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "summary": "Comments",
+      "image": "https://blog.georgovassilis.com/wp-content/uploads/2026/12/optiplex-9010-interior.jpg",
+      "link": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T15:19:13+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.3939,
+      "signals": {
+        "score": 0.3939,
+        "recency": 0.6715485074365268,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "us embassy in jerusalem warns americans to shelter in place in face of active hostilities with iran",
+      "title": "U.S. Embassy in Jerusalem Warns Americans to Shelter in Place in Face of \u2018Active Hostilities\u2019 With Iran",
+      "summary": "The U.S. embassy in Jerusalem has issued a security alert warning Americans there to \"shelter in place\" amid new airstrikes against Iran.",
+      "image": "https://am14.mediaite.com/med/cnt/uploads/2027/01/security-alert.jpg",
+      "link": "https://www.mediaite.com/media/news/u-s-embassy-in-jerusalem-warns-americans-to-shelter-in-place-in-face-of-active-hostilities-with-iran/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T12:37:10+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.393,
+      "signals": {
+        "score": 0.393,
+        "recency": 0.4281387656740425,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "anthropic apologizes for sharing claude chat and location data",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "summary": "Comments",
+      "image": "assets/images/generated/anthropic apologizes for sharing claude chat and location data.jpg",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T15:07:19+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.3884,
+      "signals": {
+        "score": 0.3884,
+        "recency": 0.6497129794111166,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "iran denies israeli report that supreme leader mojtaba khamenei killed in latest us strike",
+      "title": "Iran Denies Israeli Report That Supreme Leader Mojtaba Khamenei Killed in Latest U.S. Strike",
+      "summary": "Iran has denied reports from Israeli sources claiming its Supreme Leader, Mojtaba Khamenei, was killed in the latest U.S.-Israeli strikes.",
+      "image": "https://am14.mediaite.com/med/cnt/uploads/2027/01/AP27002395633930.jpg",
+      "link": "https://www.mediaite.com/politics/trump/iran-denies-israeli-report-that-supreme-leader-mojtaba-khamenei-killed-in-latest-u-s-strike/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T12:11:16+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3856,
+      "signals": {
+        "score": 0.3856,
+        "recency": 0.39841848289949977,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "the evolution of the macbook how apple changed the way we use computers",
+      "title": "The evolution of the MacBook: How Apple changed the way we use computers",
+      "summary": "We recap the design highs and lows that led to the MacBook we know.",
+      "image": "https://cdn.mos.cms.futurecdn.net/JMX2eeTHojX7f8URmBNvu9-1920-80.jpg",
+      "link": "https://www.creativebloq.com/buying-guides/the-evolution-of-the-macbook-how-apple-changed-the-way-we-use-computers",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Creative Bloq"
+      ],
+      "keywords": [],
+      "score": 0.3852,
+      "signals": {
+        "score": 0.3852,
+        "recency": 0.6366414480262402,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "flashback jd vance vows trump wont drag out iran war like dumb presidents as his boss now promises its not finished by a long shot",
+      "title": "FLASHBACK: JD Vance Vows Trump Won\u2019t Drag Out Iran War Like \u2018Dumb Presidents\u2019 as His Boss Now Promises It\u2019s \u2018Not Finished By a Long Shot\u2019",
+      "summary": "Vice President JD Vance vowed back in 2025 that the Iran war would not be a \"long, drawn-out thing,\" but now President Donald Trump is promising just that.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/AP26353732512226.jpg",
+      "link": "https://www.mediaite.com/media/news/flashback-jd-vance-vows-trump-wont-drag-out-iran-war-like-dumb-presidents-as-his-boss-now-promises-its-not-finished-by-a-long-shot/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T14:56:41+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.3837,
+      "signals": {
+        "score": 0.3837,
+        "recency": 0.6308030298066777,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "saastr ai app of the week 1mind the ai seller that runs the demo and beat drifts win rate at samsara by 24 points",
+      "title": "SaaStr AI App of the Week: 1mind. The AI Seller That Runs the Demo, and Beat Drift\u2019s Win Rate at Samsara by 24 Points",
+      "summary": "1mind builds AI sellers with a face, a voice, and deep knowledge of your product.",
+      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/1mind-homepage-shot-clean-scaled.jpg?resize=1000%2C573&#038;quality=70&#038;ssl=1",
+      "link": "https://www.saastr.com/saastr-ai-app-of-the-week-1mind-the-ai-seller-that-runs-the-demo-and-beat-drifts-win-rate-at-samsara-by-24-points/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T12:00:45+00:00",
+      "source_count": 1,
+      "source_names": [
+        "SaaStr"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3827,
+      "signals": {
+        "score": 0.3827,
+        "recency": 0.3869478596983777,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "spacexsi releases grok 5 beta 18t looped model at 26 per 1m",
+      "title": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M",
+      "summary": "SpaceXSI released Grok 5 Beta, a 1.8T-parameter looped transformer for coding and knowledge work.",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2027/01/grok-5-banner-1200x900-1.png",
+      "link": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/",
+      "category": "ai",
+      "geo": "global",
+      "published_at": "2027-01-02T14:47:06+00:00",
+      "source_count": 1,
+      "source_names": [
+        "MarkTechPost"
+      ],
+      "keywords": [],
+      "score": 0.3796,
+      "signals": {
+        "score": 0.3796,
+        "recency": 0.6142323567964879,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "i dont get the weightspace programming hype",
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "summary": "Comments",
+      "image": "assets/images/generated/i dont get the weightspace programming hype.jpg",
+      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T14:31:53+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.3732,
+      "signals": {
+        "score": 0.3732,
+        "recency": 0.5888107173712793,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -728,10 +1545,10 @@
         "ai",
         "artificial intelligence"
       ],
-      "score": 0.4363,
+      "score": 0.3677,
       "signals": {
-        "score": 0.4363,
-        "recency": 0.44110505488014656,
+        "score": 0.3677,
+        "recency": 0.16665550597806678,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -741,81 +1558,108 @@
       "image_failure_reason": ""
     },
     {
-      "id": "how to draw a head on an angle",
-      "title": "How to draw a head on an angle",
-      "summary": "We break it down to the basics, from shapes to shading.",
-      "image": "https://cdn.mos.cms.futurecdn.net/ShL5YNYsyCWSjJsmQ8FNJT-1920-80.jpg",
-      "link": "https://www.creativebloq.com/how-to/how-to-draw-a-head-on-an-angle",
-      "category": "brands",
+      "id": "3d cutaway of the uss enterprise ncc1701d",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "summary": "Comments",
+      "image": "https://42-decks.vercel.app/preview.jpg",
+      "link": "https://42-decks.vercel.app/",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-02T10:00:00+00:00",
+      "published_at": "2027-01-02T12:08:03+00:00",
       "source_count": 1,
       "source_names": [
-        "Creative Bloq"
-      ],
-      "keywords": [],
-      "score": 0.4091,
-      "signals": {
-        "score": 0.4091,
-        "recency": 0.7323272751220002,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "dezeens top five houses of december 2026",
-      "title": "Dezeen's top five houses of December 2026",
-      "summary": "Angular facades and pitched roofs dominate this roundup of the most popular houses featured on Dezeen in December.",
-      "image": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-hotm-december-sq_dezeen_2364_col_0-1024x1024.jpg",
-      "link": "https://www.dezeen.com/2027/01/02/top-houses-december-2026/",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-02T10:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Dezeen"
-      ],
-      "keywords": [],
-      "score": 0.4091,
-      "signals": {
-        "score": 0.4091,
-        "recency": 0.7323272751220002,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "quick commerce food delivery platforms clock record orders as india rings in 2027",
-      "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
-      "summary": "New Year&#039;s Eve saw Eternal process 11 million orders worth Rs 635 crore.",
-      "image": "https://images.the-captable.com/cs/158/f4c8dc30b73511f197be7d10bec6c83f/DarkStoresFeatureImage1-1794286069344.jpg",
-      "link": "https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027/137237873",
-      "category": "commerce",
-      "geo": "global",
-      "published_at": "2027-01-02T08:31:55+05:30",
-      "source_count": 2,
-      "source_names": [
-        "ET Retail",
-        "YourStory"
+        "Hacker News"
       ],
       "keywords": [
-        "platform"
+        "enterprise"
       ],
-      "score": 0.3803,
+      "score": 0.3647,
       "signals": {
-        "score": 0.3803,
-        "recency": 0.22926646245474447,
+        "score": 0.3647,
+        "recency": 0.39487439708435224,
         "keyword_volume": 0.2,
-        "source_signal": 0.4,
-        "authority": 0.8200000000000001,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "cpm 22 on physical hardware",
+      "title": "CP/M 2.2 on Physical Hardware",
+      "summary": "Comments",
+      "image": "https://tinycomputers.io/images/raspberry-bot.png",
+      "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T14:10:34+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.3647,
+      "signals": {
+        "score": 0.3647,
+        "recency": 0.554957651007023,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "50 rising startups in malaysia",
+      "title": "50 rising startups in Malaysia",
+      "summary": "Check out this constantly updated list of startups in Malaysia who've recently raised funding.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2025/01/1736395553_shutterstock_2357055905-scaled.jpg",
+      "link": "https://www.techinasia.com/50-rising-startups-malaysia",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3617,
+      "signals": {
+        "score": 0.3617,
+        "recency": 0.3268626181023699,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "i gave claude a crop simulator via mcp and tested it with 93 evals",
+      "title": "I Gave Claude a Crop Simulator via MCP and Tested It With 93 Evals",
+      "summary": "Small composable tools, actionable errors, and provenance tracking, plus why Claude wasted runs in 10 of 32 attempts on names the server accepted.",
+      "image": "assets/images/generated/i gave claude a crop simulator via mcp and tested it with 93 evals.jpg",
+      "link": "https://towardsdatascience.com/i-gave-claude-a-crop-simulator-via-mcp-and-tested-it-with-93-evals/",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Towards Data Science"
+      ],
+      "keywords": [],
+      "score": 0.3607,
+      "signals": {
+        "score": 0.3607,
+        "recency": 0.5389053510621101,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -839,10 +1683,10 @@
         "hollywood",
         "studio"
       ],
-      "score": 0.3753,
+      "score": 0.3571,
       "signals": {
-        "score": 0.3753,
-        "recency": 0.11717106003378258,
+        "score": 0.3571,
+        "recency": 0.044268824580172304,
         "keyword_volume": 0.6,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -852,108 +1696,27 @@
       "image_failure_reason": ""
     },
     {
-      "id": "meet the 50 topfunded startups and tech companies in singapore",
-      "title": "Meet the 50 top-funded startups and tech companies in Singapore",
-      "summary": "Here are the companies in Singapore that are attracting tons of investors and have the resources to spend on software, talent, and expansion.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2017/12/55476313_l.jpg",
-      "link": "https://www.techinasia.com/top-funded-startups-tech-companies-singapore",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T09:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.375,
-      "signals": {
-        "score": 0.375,
-        "recency": 0.6199016550297141,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "wyclef jean madeline nelson board haitishot tribeca film the tropic sun and his eyes as executive producers exclusive",
-      "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film \u2018The Tropic Sun and His Eyes\u2019 as Executive Producers (EXCLUSIVE)",
-      "summary": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined &#8220;The Tropic Sun and His Eyes,&#8221; a Haiti-shot film that premiered at the 2026 Tribeca",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg",
-      "link": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
+      "id": "spiderman the odyssey and avengers doomsday drive 2026 uk ireland box office to 178 billion fourthbest year on record",
+      "title": "\u2018Spider-Man,\u2019 \u2018The Odyssey\u2019 and \u2018Avengers: Doomsday\u2019 Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "summary": "&#8220;Spider-Man: Brand New Day,&#8221; &#8220;The Odyssey&#8221; and &#8220;Avengers: Doomsday&#8221; carried the U.K.",
+      "image": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg",
+      "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
       "category": "media",
       "geo": "global",
-      "published_at": "2027-01-01T13:00:00+00:00",
+      "published_at": "2027-01-02T08:08:08+00:00",
       "source_count": 1,
       "source_names": [
         "Variety"
       ],
       "keywords": [
-        "ai",
-        "film",
-        "music"
+        "bill",
+        "box office"
       ],
-      "score": 0.3715,
+      "score": 0.3567,
       "signals": {
-        "score": 0.3715,
-        "recency": 0.022114367517480773,
-        "keyword_volume": 0.6,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "edtechs tumble continues funding falls 39 yoy in 2026 to 91 mn",
-      "title": "Edtech\u2019s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
-      "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.&#8230",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/AFR-FUNDING_YIR-FTR-100.jpg",
-      "link": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T05:00:59+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Inc42"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3658,
-      "signals": {
-        "score": 0.3658,
-        "recency": 0.31913865366933386,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "maple mono 8 opensource rounded monospace font with variable weight",
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "summary": "Comments",
-      "image": "https://font.subf.dev/og-image.png",
-      "link": "https://font.subf.dev/?v=8",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T08:15:53+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.3631,
-      "signals": {
-        "score": 0.3631,
-        "recency": 0.5484052649686684,
-        "keyword_volume": 0.0,
+        "score": 0.3567,
+        "recency": 0.20278221022473186,
+        "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -979,39 +1742,11 @@
         "box office",
         "studio"
       ],
-      "score": 0.3605,
+      "score": 0.3515,
       "signals": {
-        "score": 0.3605,
-        "recency": 0.05782022467318727,
+        "score": 0.3515,
+        "recency": 0.021845269493213484,
         "keyword_volume": 0.6,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "melt restaurant is a blend of american diner and parisian brasserie",
-      "title": "Melt restaurant is a blend of American diner and Parisian brasserie",
-      "summary": "Design studio Atelier HA placed motifs from American diners alongside quintessential features of a Parisian brasserie to form the interior of this barbecue restaurant in the",
-      "image": "https://static-2026.dezeen.com/uploads/2026/12/sq-atelier-ha-melt-paris_dezeen_2364_col_0-1024x1024.jpg",
-      "link": "https://www.dezeen.com/2027/01/02/melt-restaurant-atelier-ha-paris/",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-02T06:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Dezeen"
-      ],
-      "keywords": [
-        "studio"
-      ],
-      "score": 0.36,
-      "signals": {
-        "score": 0.36,
-        "recency": 0.3759893597821257,
-        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1036,10 +1771,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3587,
+      "score": 0.3508,
       "signals": {
-        "score": 0.3587,
-        "recency": 0.05088462650006665,
+        "score": 0.3508,
+        "recency": 0.01922490590858844,
         "keyword_volume": 0.2,
         "source_signal": 0.4,
         "authority": 0.84,
@@ -1049,28 +1784,24 @@
       "image_failure_reason": ""
     },
     {
-      "id": "the most anticipated films of 2027",
-      "title": "The Most Anticipated Films of 2027",
-      "summary": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/photos.jpg",
-      "link": "https://variety.com/lists/biggest-movies-2027-most-anticipated/",
-      "category": "media",
+      "id": "comaps release 20261227 indoor maps",
+      "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+      "summary": "Comments",
+      "image": "https://www.comaps.app/images/sections/map-s-3.webp",
+      "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-01T16:15:00+00:00",
+      "published_at": "2027-01-02T13:29:44+00:00",
       "source_count": 1,
       "source_names": [
-        "Variety"
+        "Hacker News"
       ],
-      "keywords": [
-        "bill",
-        "box office",
-        "film"
-      ],
-      "score": 0.3555,
+      "keywords": [],
+      "score": 0.3499,
       "signals": {
-        "score": 0.3555,
-        "recency": 0.03801170649230979,
-        "keyword_volume": 0.6,
+        "score": 0.3499,
+        "recency": 0.49544972250468317,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1079,29 +1810,138 @@
       "image_failure_reason": ""
     },
     {
-      "id": "from unmannd to drivers4me indian startups raised about 121 mn this week",
-      "title": "From UNMANND To Drivers4Me \u2014 Indian Startups Raised About $12.1 Mn This Week",
-      "summary": "With the onset of the New Year and festive celebrations, the funding flow remained subdued in the Indian startup ecosystem.&#8230",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-31-Ftr-100.jpg",
-      "link": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
-      "category": "startup",
+      "id": "futura turns 100 in 2027 so why does the font still look so modern",
+      "title": "Futura turns 100 in 2027, so why does the font still look so modern?",
+      "summary": "Futura has been to the Moon, starred in Wes Anderson films and launched a thousand logos.",
+      "image": "https://cdn.mos.cms.futurecdn.net/WyPdRg8j7fbQe5ZGnWngxP-1920-80.jpg",
+      "link": "https://www.creativebloq.com/news/futura-turns-100-in-2027-so-why-does-the-font-still-look-so-modern",
+      "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-02T03:30:52+00:00",
+      "published_at": "2027-01-02T11:04:47+00:00",
       "source_count": 1,
       "source_names": [
-        "Inc42"
+        "Creative Bloq"
       ],
       "keywords": [
-        "ai"
+        "film"
       ],
-      "score": 0.3481,
+      "score": 0.3488,
       "signals": {
-        "score": 0.3481,
-        "recency": 0.24846489930504984,
+        "score": 0.3488,
+        "recency": 0.3312346350693852,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.6
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "limestone bricks and timber enclose garden potting shed and sauna in london",
+      "title": "Limestone bricks and timber enclose garden potting shed and sauna in London",
+      "summary": "Architecture studio Soak referenced Victorian greenhouses when designing this garden pavilion in London, which houses a potting shed, sauna and shower within its limestone-brick",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/the-potting-shed-soak-architecture-garden-pavilion-sauna-london_dezeen_2364_sq-1024x1024.jpg",
+      "link": "https://www.dezeen.com/2027/01/02/soak-potting-shed-sauna/",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Dezeen"
+      ],
+      "keywords": [
+        "studio"
+      ],
+      "score": 0.3477,
+      "signals": {
+        "score": 0.3477,
+        "recency": 0.3268626181023699,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "expert tells fox friends us using mother of all bombs in iran was right weapon for the right target",
+      "title": "Expert Tells Fox & Friends U.S. Using \u2018Mother of All Bombs\u2019 in Iran Was \u2018Right Weapon for the Right Target\u2019",
+      "summary": "\"This is a complex weapon system. We don't have a lot.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2027/01/Fox-Friends-Weekend-6-46-32-am-2027-01-02-0.jpg",
+      "link": "https://www.mediaite.com/media/news/expert-tells-fox-friends-u-s-using-mother-of-all-bombs-in-iran-was-right-weapon-for-the-right-target/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T13:18:51+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [],
+      "score": 0.3462,
+      "signals": {
+        "score": 0.3462,
+        "recency": 0.4806956852734339,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "quick commerce food delivery platforms clock record orders as india rings in 2027",
+      "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+      "summary": "New Year&#039;s Eve saw Eternal process 11 million orders worth Rs 635 crore.",
+      "image": "https://images.the-captable.com/cs/158/f4c8dc30b73511f197be7d10bec6c83f/DarkStoresFeatureImage1-1794286069344.jpg",
+      "link": "https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027/137237873",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2027-01-02T08:31:55+05:30",
+      "source_count": 2,
+      "source_names": [
+        "ET Retail",
+        "YourStory"
+      ],
+      "keywords": [
+        "platform"
+      ],
+      "score": 0.3447,
+      "signals": {
+        "score": 0.3447,
+        "recency": 0.08661999648718284,
+        "keyword_volume": 0.2,
+        "source_signal": 0.4,
+        "authority": 0.8200000000000001,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "the claude code starter kit for 2027 skills hooks and mcp servers worth installing",
+      "title": "The Claude Code Starter Kit for 2027: Skills, Hooks and MCP Servers Worth Installing",
+      "summary": "Go beyond the default Claude Code setup with fifteen add-ons: five skills, five hooks and five MCP servers.",
+      "image": "assets/images/generated/the claude code starter kit for 2027 skills hooks and mcp servers worth installing.jpg",
+      "link": "https://www.kdnuggets.com/the-claude-code-starter-kit-for-2027-skills-hooks-and-mcp-servers-worth-installing",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2027-01-02T13:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "KDnuggets"
+      ],
+      "keywords": [],
+      "score": 0.34,
+      "signals": {
+        "score": 0.34,
+        "recency": 0.45617353111983683,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -1123,10 +1963,10 @@
         "ai",
         "game"
       ],
-      "score": 0.3416,
+      "score": 0.3319,
       "signals": {
-        "score": 0.3416,
-        "recency": 0.0623812374481849,
+        "score": 0.3319,
+        "recency": 0.02356848232739012,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1152,10 +1992,10 @@
         "ai",
         "game"
       ],
-      "score": 0.3408,
+      "score": 0.3316,
       "signals": {
-        "score": 0.3408,
-        "recency": 0.0590128542595764,
+        "score": 0.3316,
+        "recency": 0.022295861217260037,
         "keyword_volume": 0.4,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1165,278 +2005,25 @@
       "image_failure_reason": ""
     },
     {
-      "id": "when and where to watch the 2027 rose parade and rose bowl game after historic weather delay",
-      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
-      "summary": "For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.",
-      "image": "assets/images/generated/when and where to watch the 2027 rose parade and rose bowl game after historic weather delay.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-02T04:27:53+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [
-        "game"
-      ],
-      "score": 0.3388,
-      "signals": {
-        "score": 0.3388,
-        "recency": 0.29110418143598427,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "trump says new iran bombings are going to go on a long time",
-      "title": "Trump Says New Iran Bombings Are \u2018Going To Go on a Long Time\u2019",
-      "summary": "President Donald Trump said the latest wave of U.S.",
-      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/AP26355714253996.jpg",
-      "link": "https://www.mediaite.com/media/news/trump-says-new-iran-bombings-are-going-to-go-on-a-long-time/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-02T02:26:49+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.338,
-      "signals": {
-        "score": 0.338,
-        "recency": 0.20796814493291396,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "terri white dies broadway star of aint misbehavin chicago was 73",
-      "title": "Terri White Dies: Broadway Star Of \u2018Ain\u2019t Misbehavin\u2019\u2019 & \u2018Chicago\u2019 Was 73",
-      "summary": "Terri White, the musical theater actor who launched her Broadway career as an understudy for Nell Carter in 1978&#8217;s Ain\u2019t Misbehavin\u2019 and ten years later starred in a major",
-      "image": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-124788072.jpg",
-      "link": "https://deadline.com/2027/01/terri-white-dead-1237261212/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T17:31:35+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "ai",
-        "music"
-      ],
-      "score": 0.3378,
-      "signals": {
-        "score": 0.3378,
-        "recency": 0.047022474080720106,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "reform uk rapidly increases online ads and goes on hiring spree after 72m donation",
-      "title": "Reform UK rapidly increases online ads and goes on hiring spree after \u00a372m donation",
-      "summary": "Party has \u2018bulked up beyond belief\u2019 according to one insider as Farage tries to reverse decline in polling figures How \u00a372m from crypto billionaires is transforming Reform\u2019s",
-      "image": "https://i.guim.co.uk/img/media/12aeea9aeaea41f07d564b437b4cfb8bfdc9ba11/622_0_6195_4959/master/6195.jpg?width=140&quality=85&auto=format&fit=max&s=fc0341fbdfb8875fbff2d36f61d6d83b",
-      "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T17:06:05+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Guardian Media"
-      ],
-      "keywords": [
-        "ai",
-        "bill"
-      ],
-      "score": 0.337,
-      "signals": {
-        "score": 0.337,
-        "recency": 0.04380694322855698,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "zepto raises rs 44436 crore from 10 investors in first tranche of preipo placement",
-      "title": "Zepto raises Rs 444.36 crore from 10 investors in first tranche of pre-IPO placement",
-      "summary": "Zepto has raised Rs 444.36 crore from ten investors in the first tranche of its pre-IPO placement, led by Glade Brook\u2019s Rs 238.90 crore investment, which lifts its stake",
-      "image": "https://etimg.etb2bimg.com/thumb/msid-137237863,imgsize-103,width-1200,height=627,overlay-etretail,resizemode-75/e-commerce/e-tailing/zepto-raises-rs-444-36-crore-from-10-investors-in-first-tranche-of-pre-ipo-placement.jpg",
-      "link": "https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/zepto-raises-rs-444-36-crore-from-10-investors-in-first-tranche-of-pre-ipo-placement/137237863",
-      "category": "commerce",
-      "geo": "global",
-      "published_at": "2027-01-02T08:28:51+05:30",
-      "source_count": 1,
-      "source_names": [
-        "ET Retail"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3368,
-      "signals": {
-        "score": 0.3368,
-        "recency": 0.22732174665728525,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "starcraft ghost full game restored mostly",
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "summary": "Comments",
-      "image": "https://ghost.hack.build/view/pictures/front/title.webp",
-      "link": "https://ghost.hack.build",
+      "id": "edtechs tumble continues funding falls 39 yoy in 2026 to 91 mn",
+      "title": "Edtech\u2019s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+      "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.&#8230",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/AFR-FUNDING_YIR-FTR-100.jpg",
+      "link": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
       "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-02T04:13:42+00:00",
+      "published_at": "2027-01-02T05:00:59+00:00",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [
-        "game"
-      ],
-      "score": 0.336,
-      "signals": {
-        "score": 0.336,
-        "recency": 0.2798582057204007,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the saaspocalypse of 2026 was real cybersecurity hid it",
-      "title": "The SaaSpocalypse of 2026 Was Real. Cybersecurity Hid It.",
-      "summary": "The software indexes had a decent 2026. WCLD, the cloud ETF, gained about 27%.",
-      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/chart-index-ex-security.jpg?resize=750%2C399&#038;quality=70&#038;ssl=1",
-      "link": "https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T16:00:23+00:00",
-      "source_count": 1,
-      "source_names": [
-        "SaaStr"
-      ],
-      "keywords": [
-        "ai",
-        "cloud"
-      ],
-      "score": 0.3351,
-      "signals": {
-        "score": 0.3351,
-        "recency": 0.03649927239547385,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "fox 11s ross palombo interviews hancock park man about storm fails to recognize hes talking to thomas lennon",
-      "title": "Fox 11\u2019s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He\u2019s Talking To Thomas Lennon",
-      "summary": "Fox 11&#8217;s Ross Palombo is clearly no fan of Reno 911!",
-      "image": "https://deadline.com/wp-content/uploads/2024/02/GettyImages-633610842.jpg",
-      "link": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-02T01:44:17+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
+        "Inc42"
       ],
       "keywords": [
         "ai"
       ],
-      "score": 0.3322,
+      "score": 0.3161,
       "signals": {
-        "score": 0.3322,
-        "recency": 0.1847930906892813,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "50 rising startups in singapore",
-      "title": "50 rising startups in Singapore",
-      "summary": "Which startups are on the path to becoming the next big thing?",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2021/05/1620098339_singapore.jpg",
-      "link": "https://www.techinasia.com/50-rising-startups-singapore",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T07:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.331,
-      "signals": {
-        "score": 0.331,
-        "recency": 0.444178945305302,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "saudi crown prince made lastditch effort to convince trump not to bomb iran again report",
-      "title": "Saudi Crown Prince Made Last-Ditch Effort To Convince Trump Not To Bomb Iran Again: Report",
-      "summary": "Saudi Arabian Crown Prince Mohammed bin Salman unsuccessfully urged President Donald Trump not to resume attacking Iran, just hours before the president did so, The Wall Street",
-      "image": "https://am11.mediaite.com/med/cnt/uploads/2025/05/AP17270487406383-scaled.jpg",
-      "link": "https://www.mediaite.com/media/news/saudi-crown-prince-made-last-ditch-effort-to-convince-trump-not-to-bomb-iran-again-report/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-02T01:21:33+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3294,
-      "signals": {
-        "score": 0.3294,
-        "recency": 0.1734845631648769,
+        "score": 0.3161,
+        "recency": 0.12057493609741828,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1462,11 +2049,208 @@
         "bill",
         "box office"
       ],
-      "score": 0.3233,
+      "score": 0.3125,
       "signals": {
-        "score": 0.3233,
-        "recency": 0.06908890668498625,
+        "score": 0.3125,
+        "recency": 0.026102731251144533,
         "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "2027 premiere dates for new returning series on broadcast streaming cable",
+      "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+      "summary": "Here is Deadline&#x2019;s annual list of premiere dates for new and returning TV series.",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
+      "link": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "series",
+        "streaming"
+      ],
+      "score": 0.3108,
+      "signals": {
+        "score": 0.3108,
+        "recency": 0.01922490590858844,
+        "keyword_volume": 0.4,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "from unmannd to drivers4me indian startups raised about 121 mn this week",
+      "title": "From UNMANND To Drivers4Me \u2014 Indian Startups Raised About $12.1 Mn This Week",
+      "summary": "With the onset of the New Year and festive celebrations, the funding flow remained subdued in the Indian startup ecosystem.&#8230",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-31-Ftr-100.jpg",
+      "link": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T03:30:52+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Inc42"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3095,
+      "signals": {
+        "score": 0.3095,
+        "recency": 0.09387342777725265,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "trump says new iran bombings are going to go on a long time",
+      "title": "Trump Says New Iran Bombings Are \u2018Going To Go on a Long Time\u2019",
+      "summary": "President Donald Trump said the latest wave of U.S.",
+      "image": "https://www.mediaite.com/wp-content/uploads/2026/12/AP26355714253996.jpg",
+      "link": "https://www.mediaite.com/media/news/trump-says-new-iran-bombings-are-going-to-go-on-a-long-time/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T02:26:49+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3056,
+      "signals": {
+        "score": 0.3056,
+        "recency": 0.07857320163907887,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "fox 11s ross palombo interviews hancock park man about storm fails to recognize hes talking to thomas lennon",
+      "title": "Fox 11\u2019s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He\u2019s Talking To Thomas Lennon",
+      "summary": "Fox 11&#8217;s Ross Palombo is clearly no fan of Reno 911!",
+      "image": "https://deadline.com/wp-content/uploads/2024/02/GettyImages-633610842.jpg",
+      "link": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T01:44:17+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Deadline"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3035,
+      "signals": {
+        "score": 0.3035,
+        "recency": 0.06981735006061265,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "saudi crown prince made lastditch effort to convince trump not to bomb iran again report",
+      "title": "Saudi Crown Prince Made Last-Ditch Effort To Convince Trump Not To Bomb Iran Again: Report",
+      "summary": "Saudi Arabian Crown Prince Mohammed bin Salman unsuccessfully urged President Donald Trump not to resume attacking Iran, just hours before the president did so, The Wall Street",
+      "image": "https://am11.mediaite.com/med/cnt/uploads/2025/05/AP17270487406383-scaled.jpg",
+      "link": "https://www.mediaite.com/media/news/saudi-crown-prince-made-last-ditch-effort-to-convince-trump-not-to-bomb-iran-again-report/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-02T01:21:33+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Mediaite"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3024,
+      "signals": {
+        "score": 0.3024,
+        "recency": 0.06554483412456524,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "zepto raises rs 44436 crore from 10 investors in first tranche of preipo placement",
+      "title": "Zepto raises Rs 444.36 crore from 10 investors in first tranche of pre-IPO placement",
+      "summary": "Zepto has raised Rs 444.36 crore from ten investors in the first tranche of its pre-IPO placement, led by Glade Brook\u2019s Rs 238.90 crore investment, which lifts its stake",
+      "image": "https://etimg.etb2bimg.com/thumb/msid-137237863,imgsize-103,width-1200,height=627,overlay-etretail,resizemode-75/e-commerce/e-tailing/zepto-raises-rs-444-36-crore-from-10-investors-in-first-tranche-of-pre-ipo-placement.jpg",
+      "link": "https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/zepto-raises-rs-444-36-crore-from-10-investors-in-first-tranche-of-pre-ipo-placement/137237863",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2027-01-02T08:28:51+05:30",
+      "source_count": 1,
+      "source_names": [
+        "ET Retail"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.3015,
+      "signals": {
+        "score": 0.3015,
+        "recency": 0.08588525633486889,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "melt restaurant is a blend of american diner and parisian brasserie",
+      "title": "Melt restaurant is a blend of American diner and Parisian brasserie",
+      "summary": "Design studio Atelier HA placed motifs from American diners alongside quintessential features of a Parisian brasserie to form the interior of this barbecue restaurant in the",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/sq-atelier-ha-melt-paris_dezeen_2364_col_0-1024x1024.jpg",
+      "link": "https://www.dezeen.com/2027/01/02/melt-restaurant-atelier-ha-paris/",
+      "category": "brands",
+      "geo": "global",
+      "published_at": "2027-01-02T06:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Dezeen"
+      ],
+      "keywords": [
+        "studio"
+      ],
+      "score": 0.3015,
+      "signals": {
+        "score": 0.3015,
+        "recency": 0.14205390825522327,
+        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1490,10 +2274,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3211,
+      "score": 0.2993,
       "signals": {
-        "score": 0.3211,
-        "recency": 0.14039617560570367,
+        "score": 0.2993,
+        "recency": 0.0530435900112537,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1518,10 +2302,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.319,
+      "score": 0.2985,
       "signals": {
-        "score": 0.319,
-        "recency": 0.13217117748200372,
+        "score": 0.2985,
+        "recency": 0.0499360735391373,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1531,52 +2315,23 @@
       "image_failure_reason": ""
     },
     {
-      "id": "2027 premiere dates for new returning series on broadcast streaming cable",
-      "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-      "summary": "Here is Deadline&#x2019;s annual list of premiere dates for new and returning TV series.",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
-      "link": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
-      "category": "media",
+      "id": "how to draw a head on an angle",
+      "title": "How to draw a head on an angle",
+      "summary": "We break it down to the basics, from shapes to shading.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ShL5YNYsyCWSjJsmQ8FNJT-1920-80.jpg",
+      "link": "https://www.creativebloq.com/how-to/how-to-draw-a-head-on-an-angle",
+      "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-01T18:00:00+00:00",
+      "published_at": "2027-01-02T10:00:00+00:00",
       "source_count": 1,
       "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "series",
-        "streaming"
-      ],
-      "score": 0.3187,
-      "signals": {
-        "score": 0.3187,
-        "recency": 0.05088462650006665,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "blood language more sweat and tears than proper benchmarking",
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "summary": "Comments",
-      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
-      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T05:49:21+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
+        "Creative Bloq"
       ],
       "keywords": [],
-      "score": 0.3173,
+      "score": 0.2952,
       "signals": {
-        "score": 0.3173,
-        "recency": 0.36502925870462016,
+        "score": 0.2952,
+        "recency": 0.27668323277355616,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1586,55 +2341,24 @@
       "image_failure_reason": ""
     },
     {
-      "id": "tv premiere dates 2027 the complete guide",
-      "title": "TV Premiere Dates 2027: The Complete Guide",
-      "summary": "A comprehensive, regularly updated list of start dates for series and specials on streaming, broadcast and cable.",
-      "image": "assets/images/generated/tv premiere dates 2027 the complete guide.jpg",
-      "link": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
-      "category": "media",
+      "id": "dezeens top five houses of december 2026",
+      "title": "Dezeen's top five houses of December 2026",
+      "summary": "Angular facades and pitched roofs dominate this roundup of the most popular houses featured on Dezeen in December.",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-hotm-december-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "link": "https://www.dezeen.com/2027/01/02/top-houses-december-2026/",
+      "category": "brands",
       "geo": "global",
-      "published_at": "2027-01-01T15:30:00+00:00",
+      "published_at": "2027-01-02T10:00:00+00:00",
       "source_count": 1,
       "source_names": [
-        "The Hollywood Reporter"
+        "Dezeen"
       ],
-      "keywords": [
-        "series",
-        "streaming"
-      ],
-      "score": 0.3144,
+      "keywords": [],
+      "score": 0.2952,
       "signals": {
-        "score": 0.3144,
-        "recency": 0.03354521324141815,
-        "keyword_volume": 0.4,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "how knmas art exhibitions plant new perspectives on the environment",
-      "title": "How KNMA\u2019s art exhibitions plant new perspectives on the environment",
-      "summary": "In this photo essay series, we feature highlights from two exhibitions at Kiran Nadar Museum of Art in New Delhi.",
-      "image": "https://images.yourstory.com/cs/2/28b451402d6a11e9aa979329348d4c3e/Feature-1798722363692.jpg",
-      "link": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T02:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "YourStory"
-      ],
-      "keywords": [
-        "series"
-      ],
-      "score": 0.3143,
-      "signals": {
-        "score": 0.3143,
-        "recency": 0.19303937388624773,
-        "keyword_volume": 0.2,
+        "score": 0.2952,
+        "recency": 0.27668323277355616,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -1658,10 +2382,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3097,
+      "score": 0.295,
       "signals": {
-        "score": 0.3097,
-        "recency": 0.09486275994049469,
+        "score": 0.295,
+        "recency": 0.03584044454139078,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1686,10 +2410,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3072,
+      "score": 0.294,
       "signals": {
-        "score": 0.3072,
-        "recency": 0.08491444140670648,
+        "score": 0.294,
+        "recency": 0.03208183411392711,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1699,83 +2423,29 @@
       "image_failure_reason": ""
     },
     {
-      "id": "rune an oss gobased native gpuaccelerated ide with a contributor revenuesharing program",
-      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
-      "summary": "Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3.",
-      "image": "https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg",
-      "link": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "category": "technology",
+      "id": "when and where to watch the 2027 rose parade and rose bowl game after historic weather delay",
+      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+      "summary": "For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.",
+      "image": "assets/images/generated/when and where to watch the 2027 rose parade and rose bowl game after historic weather delay.jpg",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285/",
+      "category": "media",
       "geo": "global",
-      "published_at": "2027-01-02T05:05:00+00:00",
+      "published_at": "2027-01-02T04:27:53+00:00",
       "source_count": 1,
       "source_names": [
-        "InfoQ"
+        "The Hollywood Reporter"
       ],
-      "keywords": [],
-      "score": 0.3067,
+      "keywords": [
+        "game"
+      ],
+      "score": 0.2935,
       "signals": {
-        "score": 0.3067,
-        "recency": 0.32271935215768144,
-        "keyword_volume": 0.0,
+        "score": 0.2935,
+        "recency": 0.1099831301246973,
+        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "detecting speech without ai in just 18 kib of c",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "summary": "Comments",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T20:54:03+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3066,
-      "signals": {
-        "score": 0.3066,
-        "recency": 0.08251937108090902,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "a list of fundraising startups from asia and beyond updated",
-      "title": "A list of fundraising startups from Asia and beyond (Updated)",
-      "summary": "Fundraising is hard. To make things slightly easier, we've compiled this list of fundraising startups for our subscribers.",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2024/01/1705317780_fi-a-list-of-fundraising-startups-from-asia.png",
-      "link": "https://www.techinasia.com/visual-story/list-fundraising-startups-southeast-asia-india",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T22:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3048,
-      "signals": {
-        "score": 0.3048,
-        "recency": 0.0991097192005327,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -1796,10 +2466,10 @@
       "keywords": [
         "ai"
       ],
-      "score": 0.3038,
+      "score": 0.2927,
       "signals": {
-        "score": 0.3038,
-        "recency": 0.07101521698935793,
+        "score": 0.2927,
+        "recency": 0.026830517557136998,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1809,54 +2479,110 @@
       "image_failure_reason": ""
     },
     {
-      "id": "cuba claims drones destroyed in us military strike were purely defensive",
-      "title": "Cuba Claims Drones Destroyed in U.S. Military Strike Were \u2018Purely Defensive\u2019",
-      "summary": "The Cuban official assured reporters Friday that the drones destroyed by the American military action \"could not in any way be offensive.\" The post Cuba Claims Drones Destroyed",
-      "image": "https://am12.mediaite.com/med/cnt/uploads/2027/01/AP27001625440029.jpg",
-      "link": "https://www.mediaite.com/media/news/cuba-claims-drones-destroyed-in-u-s-military-strike-were-purely-defensive/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T19:48:48+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.3032,
-      "signals": {
-        "score": 0.3032,
-        "recency": 0.06883986888860195,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "fatal runaway reaction and explosion at givaudan sense colour pdf",
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "id": "starcraft ghost full game restored mostly",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "summary": "Comments",
-      "image": "assets/images/generated/fatal runaway reaction and explosion at givaudan sense colour pdf.jpg",
-      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "image": "https://ghost.hack.build/view/pictures/front/title.webp",
+      "link": "https://ghost.hack.build",
       "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-02T04:43:15+00:00",
+      "published_at": "2027-01-02T04:13:42+00:00",
       "source_count": 1,
       "source_names": [
         "Hacker News"
       ],
-      "keywords": [],
-      "score": 0.3019,
+      "keywords": [
+        "game"
+      ],
+      "score": 0.2924,
       "signals": {
-        "score": 0.3019,
-        "recency": 0.3037990308587585,
-        "keyword_volume": 0.0,
+        "score": 0.2924,
+        "recency": 0.10573424711516831,
+        "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "a list of fundraising startups from asia and beyond updated",
+      "title": "A list of fundraising startups from Asia and beyond (Updated)",
+      "summary": "Fundraising is hard. To make things slightly easier, we've compiled this list of fundraising startups for our subscribers.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2024/01/1705317780_fi-a-list-of-fundraising-startups-from-asia.png",
+      "link": "https://www.techinasia.com/visual-story/list-fundraising-startups-southeast-asia-india",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-01T22:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "score": 0.2894,
+      "signals": {
+        "score": 0.2894,
+        "recency": 0.03744500367423087,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.6
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "how knmas art exhibitions plant new perspectives on the environment",
+      "title": "How KNMA\u2019s art exhibitions plant new perspectives on the environment",
+      "summary": "In this photo essay series, we feature highlights from two exhibitions at Kiran Nadar Museum of Art in New Delhi.",
+      "image": "https://images.yourstory.com/cs/2/28b451402d6a11e9aa979329348d4c3e/Feature-1798722363692.jpg",
+      "link": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T02:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "YourStory"
+      ],
+      "keywords": [
+        "series"
+      ],
+      "score": 0.2842,
+      "signals": {
+        "score": 0.2842,
+        "recency": 0.07293290832371688,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "meet the 50 topfunded startups and tech companies in singapore",
+      "title": "Meet the 50 top-funded startups and tech companies in Singapore",
+      "summary": "Here are the companies in Singapore that are attracting tons of investors and have the resources to spend on software, talent, and expansion.",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2017/12/55476313_l.jpg",
+      "link": "https://www.techinasia.com/top-funded-startups-tech-companies-singapore",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T09:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.2786,
+      "signals": {
+        "score": 0.2786,
+        "recency": 0.2342073001264711,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -1878,10 +2604,10 @@
       "keywords": [
         "govern"
       ],
-      "score": 0.2988,
+      "score": 0.2784,
       "signals": {
-        "score": 0.2988,
-        "recency": 0.13117145562190882,
+        "score": 0.2784,
+        "recency": 0.049558364985158664,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -1891,281 +2617,27 @@
       "image_failure_reason": ""
     },
     {
-      "id": "elon musk fails to deliver on promise to release aigenerated version of the odyssey before the end of 2026",
-      "title": "Elon Musk Fails to Deliver on Promise to Release AI-Generated Version of \u2018The Odyssey\u2019 Before the End of 2026",
-      "summary": "Elon Musk promised to release an AI-generated movie based on Homer's \"Odyssey\" before the year ended.",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2024/08/AP23309677675347-1200x746.jpg",
-      "link": "https://www.mediaite.com/media/entertainment/elon-musk-fails-to-deliver-on-promise-to-release-ai-generated-version-of-the-odyssey-before-the-end-of-2026/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T18:01:57+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2988,
-      "signals": {
-        "score": 0.2988,
-        "recency": 0.051160999394459866,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "kpop star rain plays yangon on new years eve agency insists myanmar concert had no political aim",
-      "title": "K-Pop Star Rain Plays Yangon on New Year\u2019s Eve, Agency Insists Myanmar Concert Had No Political Aim",
-      "summary": "K-pop star Rain went ahead with a New Year&#8217;s Eve concert in Yangon, Myanmar, despite appeals from a United Nations human rights expert and pro-democracy campaigners,",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Rain.jpg",
-      "link": "https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T17:28:30+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Variety"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2977,
-      "signals": {
-        "score": 0.2977,
-        "recency": 0.04662145507626744,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "hilary duff ryan seacrest anderson cooper andy cohen and more celebrate new years eve celeb red carpet photos december 2026",
-      "title": "Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year\u2019s Eve: Celeb Red Carpet Photos (December 2026)",
-      "summary": "December started with a rain day in Los Angeles.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Dick-Clarks-New-Years-Rockin-Eve-with-Ryan-Seacrest-2027-Show-1000.jpg",
-      "link": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T17:20:10+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Variety"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2974,
-      "signals": {
-        "score": 0.2974,
-        "recency": 0.045554649648033935,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "nancy mace responds to house ethics committee saying she owes 11000 i owe nothing",
-      "title": "Nancy Mace Responds to House Ethics Committee Saying She Owes $11,000: \u2018I Owe Nothing\u2019",
-      "summary": "Outgoing Rep. Nancy Mace has had a firm response to a House Ethics Committee report claiming she owed back $11,000 in housing reimbursements.",
-      "image": "https://am11.mediaite.com/med/cnt/uploads/2027/01/AP26287552651310-2.jpg",
-      "link": "https://www.mediaite.com/politics/nancy-mace-responds-to-house-ethics-committee-saying-she-owes-11000-i-owe-nothing/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T17:01:43+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2968,
-      "signals": {
-        "score": 0.2968,
-        "recency": 0.04327879085381579,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the frustrations of show hn in the ai age",
-      "title": "The frustrations of Show HN in the AI age",
+      "id": "maple mono 8 opensource rounded monospace font with variable weight",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "summary": "Comments",
-      "image": "assets/images/generated/the frustrations of show hn in the ai age.jpg",
-      "link": "https://timjansen.id/p/feed/post/21",
+      "image": "https://font.subf.dev/og-image.png",
+      "link": "https://font.subf.dev/?v=8",
       "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-01T15:42:20+00:00",
+      "published_at": "2027-01-02T08:15:53+00:00",
       "source_count": 1,
       "source_names": [
         "Hacker News"
       ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2947,
+      "keywords": [],
+      "score": 0.2778,
       "signals": {
-        "score": 0.2947,
-        "recency": 0.03471436010170073,
-        "keyword_volume": 0.2,
+        "score": 0.2778,
+        "recency": 0.2071949888201174,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "zepto raises 444 cr in glade brookled preipo placement",
-      "title": "Zepto Raises \u20b9444 Cr In Glade Brook-Led Pre-IPO Placement",
-      "summary": "Quick commerce major Zepto has raised \u20b9444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra&#8230",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/FTR-41.jpg",
-      "link": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T15:36:39+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Inc42"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2945,
-      "signals": {
-        "score": 0.2945,
-        "recency": 0.03417062647736273,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "ink stars jack oconnell guy pearce talk the birth of clickbait old fleet street the magic of danny boyle hes indefatigable",
-      "title": "\u2018Ink\u2019 Stars Jack O\u2019Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: \u201cHe\u2019s Indefatigable\u201d",
-      "summary": "When Danny Boyle brought James Graham\u2019s play Ink to the screen, he locked in two major talents as his key players: Jack O\u2019Connell as Larry Lamb, the editor who overhauled UK",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/INK-02.jpg",
-      "link": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T14:30:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2931,
-      "signals": {
-        "score": 0.2931,
-        "recency": 0.028395409966419104,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "ask hn what tools are you using to avoid ai lock in",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "Comments",
-      "image": "assets/images/generated/ask hn what tools are you using to avoid ai lock in.jpg",
-      "link": "https://news.ycombinator.com/item?id=51147014",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T14:12:19+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2928,
-      "signals": {
-        "score": 0.2928,
-        "recency": 0.027034319213202377,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "10 popular frontier ai models of 2026 and their realworld usage",
-      "title": "10 Popular Frontier AI Models of 2026 and Their Real-World Usage",
-      "summary": "GPT-6.3 Astra and Claude Fable 5.2 are among the leading contenders in the AI race.",
-      "image": "https://www.analyticsvidhya.com/wp-content/uploads/2026/12/10-frontier-models.webp",
-      "link": "https://www.analyticsvidhya.com/blog/2027/01/popular-frontier-ai-models-2026/",
-      "category": "technology",
-      "geo": "global",
-      "published_at": "2027-01-01T13:55:30+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Analytics Vidhya"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2925,
-      "signals": {
-        "score": 0.2925,
-        "recency": 0.025800507902340376,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "sabi unveils nimbus1 a noncontact eeg chip with 05 pf input",
-      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
-      "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel.",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2027/01/sabi-nimbus-1-banner-1200x900-1.png",
-      "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
-      "category": "ai",
-      "geo": "global",
-      "published_at": "2027-01-01T13:30:39+00:00",
-      "source_count": 1,
-      "source_names": [
-        "MarkTechPost"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.292,
-      "signals": {
-        "score": 0.292,
-        "recency": 0.024079633496824442,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
+        "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
@@ -2186,205 +2658,13 @@
       "keywords": [
         "streaming"
       ],
-      "score": 0.2915,
+      "score": 0.2756,
       "signals": {
-        "score": 0.2915,
-        "recency": 0.10190136024705614,
+        "score": 0.2756,
+        "recency": 0.038499723736878814,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "25 startups in the top 100 b2b apps graded by ai agents",
-      "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents",
-      "summary": "Here are 25 startups that made the Top 100, with their overall rank and score: #9 PostHog: 87 #10 Ramp: 87 #11 Replit: 87 #13 Linear: 86 #14 Resend: 86 #19 ClickHouse: 85 #20",
-      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/25-startups-graphic.jpg?resize=750%2C750&#038;quality=70&#038;ssl=1",
-      "link": "https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T13:00:58+00:00",
-      "source_count": 1,
-      "source_names": [
-        "SaaStr"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2915,
-      "signals": {
-        "score": 0.2915,
-        "recency": 0.02217382848564664,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "what is a distillation attack how it works and defenses",
-      "title": "What Is a Distillation Attack? How It Works and Defenses",
-      "summary": "A distillation attack copies an AI model's abilities without permission.",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-distillation-attack-01-meaning-150x150.png",
-      "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
-      "category": "ai",
-      "geo": "global",
-      "published_at": "2027-01-01T12:28:34+00:00",
-      "source_count": 1,
-      "source_names": [
-        "MarkTechPost"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2911,
-      "signals": {
-        "score": 0.2911,
-        "recency": 0.02026535334988796,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "capital sea southeast asias funding landscape",
-      "title": "Capital SEA: Southeast Asia\u2019s funding landscape",
-      "summary": "Who are the new active investors on the block?",
-      "image": "https://cdn.techinasia.com/wp-content/uploads/2024/02/1707113018_Featured-image-Capital-SEA-Southeast-Asias-funding-landscape.png",
-      "link": "https://www.techinasia.com/visual-story/capital-sea-southeast-asias-funding-landscape",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T04:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Tech in Asia"
-      ],
-      "keywords": [],
-      "score": 0.2874,
-      "signals": {
-        "score": 0.2874,
-        "recency": 0.2694081487264865,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "5 seo highlights 5 lowlights to remember from 2026 via sejournal mattgsouthern",
-      "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
-      "summary": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026.",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-highlights-lowlights-2026.jpg",
-      "link": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
-      "category": "digital-media",
-      "geo": "global",
-      "published_at": "2027-01-01T13:00:24+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Search Engine Journal"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2855,
-      "signals": {
-        "score": 0.2855,
-        "recency": 0.02213895269284606,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "physical ais big year came with warning signs of a possible slowdown",
-      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "category": "ai",
-      "geo": "global",
-      "published_at": "2027-01-01T12:00:59+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Ars Technica AI"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "score": 0.2847,
-      "signals": {
-        "score": 0.2847,
-        "recency": 0.018770609573545635,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.8,
-        "engagement": 0.6
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "rose bowl game postponed to jan 2 due to severe weather in california",
-      "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
-      "summary": "Kickoff is now scheduled for 1 p.m. PT / 4 p.m.",
-      "image": "assets/images/generated/rose bowl game postponed to jan 2 due to severe weather in california.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T19:33:53+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [
-        "game"
-      ],
-      "score": 0.2825,
-      "signals": {
-        "score": 0.2825,
-        "recency": 0.06604576306845215,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "gold silver start 2027 on firm note amid renewed buying",
-      "title": "Gold, silver start 2027 on firm note amid renewed buying",
-      "summary": "Gold rose Rs 600 to Rs 1,28,200 per 10 grams in New Delhi on Friday.",
-      "image": "https://etimg.etb2bimg.com/thumb/msid-137238230,imgsize-112052,width-1200,height=627,overlay-etretail,resizemode-75/apparel-fashion/jewellery/gold-silver-start-2027-on-firm-note-amid-renewed-buying.jpg",
-      "link": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-silver-start-2027-on-firm-note-amid-renewed-buying/137238230",
-      "category": "commerce",
-      "geo": "global",
-      "published_at": "2027-01-02T09:01:47+05:30",
-      "source_count": 1,
-      "source_names": [
-        "ET Retail"
-      ],
-      "keywords": [],
-      "score": 0.2823,
-      "signals": {
-        "score": 0.2823,
-        "recency": 0.2490983707186011,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.8,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -2406,10 +2686,38 @@
       "keywords": [
         "series"
       ],
-      "score": 0.2823,
+      "score": 0.2722,
       "signals": {
-        "score": 0.2823,
-        "recency": 0.06515591349012688,
+        "score": 0.2722,
+        "recency": 0.024616792779920984,
+        "keyword_volume": 0.2,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "rose bowl game postponed to jan 2 due to severe weather in california",
+      "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
+      "summary": "Kickoff is now scheduled for 1 p.m. PT / 4 p.m.",
+      "image": "assets/images/generated/rose bowl game postponed to jan 2 due to severe weather in california.jpg",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/",
+      "category": "media",
+      "geo": "global",
+      "published_at": "2027-01-01T19:33:53+00:00",
+      "source_count": 1,
+      "source_names": [
+        "The Hollywood Reporter"
+      ],
+      "keywords": [
+        "game"
+      ],
+      "score": 0.2722,
+      "signals": {
+        "score": 0.2722,
+        "recency": 0.024952990087295908,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2434,37 +2742,11 @@
       "keywords": [
         "streaming"
       ],
-      "score": 0.2805,
+      "score": 0.2715,
       "signals": {
-        "score": 0.2805,
-        "recency": 0.05782022467318727,
+        "score": 0.2715,
+        "recency": 0.021845269493213484,
         "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "stewart brand has died",
-      "title": "Stewart Brand has died",
-      "summary": "Comments",
-      "image": "assets/images/generated/stewart brand has died.jpg",
-      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T02:42:33+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2803,
-      "signals": {
-        "score": 0.2803,
-        "recency": 0.21725865935999772,
-        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2488,10 +2770,10 @@
       "keywords": [
         "music"
       ],
-      "score": 0.2794,
+      "score": 0.2711,
       "signals": {
-        "score": 0.2794,
-        "recency": 0.053754208179179606,
+        "score": 0.2711,
+        "recency": 0.020309073005263172,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2516,10 +2798,10 @@
       "keywords": [
         "tour"
       ],
-      "score": 0.2792,
+      "score": 0.271,
       "signals": {
-        "score": 0.2792,
-        "recency": 0.052961267502024914,
+        "score": 0.271,
+        "recency": 0.020009489202493746,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2544,10 +2826,10 @@
       "keywords": [
         "game"
       ],
-      "score": 0.2787,
+      "score": 0.2708,
       "signals": {
-        "score": 0.2787,
-        "recency": 0.05088462650006665,
+        "score": 0.2708,
+        "recency": 0.01922490590858844,
         "keyword_volume": 0.2,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2557,26 +2839,50 @@
       "image_failure_reason": ""
     },
     {
-      "id": "anne hathaway on the odyssey awards buzz what she knows about devil wears prada 3 and adding taylor swift to her wish list of directors",
-      "title": "Anne Hathaway on \u2018The Odyssey\u2019 Awards Buzz, What She Knows About \u2018Devil Wears Prada 3\u2019 and Adding Taylor Swift to Her Wish List of Directors",
-      "summary": "In case you missed it, Anne Hathaway had a massive 2026 at the movies.",
-      "image": "https://variety.com/wp-content/uploads/2026/12/anne-hathaway-2026-movies.jpg",
-      "link": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
-      "category": "media",
+      "id": "50 rising startups in singapore",
+      "title": "50 rising startups in Singapore",
+      "summary": "Which startups are on the path to becoming the next big thing?",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2021/05/1620098339_singapore.jpg",
+      "link": "https://www.techinasia.com/50-rising-startups-singapore",
+      "category": "startup",
       "geo": "global",
-      "published_at": "2027-01-01T17:00:00+00:00",
+      "published_at": "2027-01-02T07:00:00+00:00",
       "source_count": 1,
       "source_names": [
-        "Variety"
+        "Tech in Asia"
       ],
-      "keywords": [
-        "award"
-      ],
-      "score": 0.2768,
+      "keywords": [],
+      "score": 0.262,
       "signals": {
-        "score": 0.2768,
-        "recency": 0.04307290641019108,
-        "keyword_volume": 0.2,
+        "score": 0.262,
+        "recency": 0.16781686370556917,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "blood language more sweat and tears than proper benchmarking",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "summary": "Comments",
+      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T05:49:21+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.2605,
+      "signals": {
+        "score": 0.2605,
+        "recency": 0.13791303258301238,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2585,26 +2891,154 @@
       "image_failure_reason": ""
     },
     {
-      "id": "louie prez dies los lobos guitarist founding member was 73",
-      "title": "Louie P\u00e9rez Dies: Los Lobos Guitarist & Founding Member Was 73",
-      "summary": "Louie P\u00e9rez, a founding member and guitarist of Los Lobos, the East Lost Angeles band whose fusion of rock and Mexican folk music fueled a decades-long career that included a",
-      "image": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-488739002-e1798819948917.jpg",
-      "link": "https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/",
+      "id": "rune an oss gobased native gpuaccelerated ide with a contributor revenuesharing program",
+      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+      "summary": "Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3.",
+      "image": "https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg",
+      "link": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "technology",
+      "geo": "global",
+      "published_at": "2027-01-02T05:05:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "InfoQ"
+      ],
+      "keywords": [],
+      "score": 0.2565,
+      "signals": {
+        "score": 0.2565,
+        "recency": 0.12192777282356415,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "stewart brand has died",
+      "title": "Stewart Brand has died",
+      "summary": "Comments",
+      "image": "assets/images/generated/stewart brand has died.jpg",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T02:42:33+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.2465,
+      "signals": {
+        "score": 0.2465,
+        "recency": 0.08208328470322075,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "capital sea southeast asias funding landscape",
+      "title": "Capital SEA: Southeast Asia\u2019s funding landscape",
+      "summary": "Who are the new active investors on the block?",
+      "image": "https://cdn.techinasia.com/wp-content/uploads/2024/02/1707113018_Featured-image-Capital-SEA-Southeast-Asias-funding-landscape.png",
+      "link": "https://www.techinasia.com/visual-story/capital-sea-southeast-asias-funding-landscape",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T04:00:00+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Tech in Asia"
+      ],
+      "keywords": [],
+      "score": 0.2454,
+      "signals": {
+        "score": 0.2454,
+        "recency": 0.10178607305424396,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "gold silver start 2027 on firm note amid renewed buying",
+      "title": "Gold, silver start 2027 on firm note amid renewed buying",
+      "summary": "Gold rose Rs 600 to Rs 1,28,200 per 10 grams in New Delhi on Friday.",
+      "image": "https://etimg.etb2bimg.com/thumb/msid-137238230,imgsize-112052,width-1200,height=627,overlay-etretail,resizemode-75/apparel-fashion/jewellery/gold-silver-start-2027-on-firm-note-amid-renewed-buying.jpg",
+      "link": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-silver-start-2027-on-firm-note-amid-renewed-buying/137238230",
+      "category": "commerce",
+      "geo": "global",
+      "published_at": "2027-01-02T09:01:47+05:30",
+      "source_count": 1,
+      "source_names": [
+        "ET Retail"
+      ],
+      "keywords": [],
+      "score": 0.2435,
+      "signals": {
+        "score": 0.2435,
+        "recency": 0.09411276191722687,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.8,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "2026 in llms the year of tools in a loop",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "Comments",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "category": "startup",
+      "geo": "global",
+      "published_at": "2027-01-02T01:14:47+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "keywords": [],
+      "score": 0.2421,
+      "signals": {
+        "score": 0.2421,
+        "recency": 0.06432434031652717,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "small town trouble texas unexpectedly pulled from peacock bravo on demand",
+      "title": "\u2018Small Town Trouble: Texas\u2019 Unexpectedly Pulled From Peacock, Bravo On Demand",
+      "summary": "Small Town Trouble: Texas has gone missing.",
+      "image": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg",
+      "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
       "category": "media",
       "geo": "global",
-      "published_at": "2027-01-01T16:40:22+00:00",
+      "published_at": "2027-01-02T00:53:01+00:00",
       "source_count": 1,
       "source_names": [
         "Deadline"
       ],
-      "keywords": [
-        "music"
-      ],
-      "score": 0.2762,
+      "keywords": [],
+      "score": 0.2411,
       "signals": {
-        "score": 0.2762,
-        "recency": 0.040786744578222844,
-        "keyword_volume": 0.2,
+        "score": 0.2411,
+        "recency": 0.06055034329994464,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2626,10 +3060,10 @@
         "ET Retail"
       ],
       "keywords": [],
-      "score": 0.2752,
+      "score": 0.2409,
       "signals": {
-        "score": 0.2752,
-        "recency": 0.22077706508942638,
+        "score": 0.2409,
+        "recency": 0.08341258637543437,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.8,
@@ -2639,52 +3073,50 @@
       "image_failure_reason": ""
     },
     {
-      "id": "174 new polymarket accounts bet 186x normal before the iran strike",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "summary": "Comments",
-      "image": "assets/images/generated/174 new polymarket accounts bet 186x normal before the iran strike.jpg",
-      "link": "https://www.petervijeh.com/projects/iran-strike",
-      "category": "startup",
+      "id": "karen van bergen relinquishes omnicom pr group leadership provoke media",
+      "title": "Karen van Bergen Relinquishes Omnicom PR Group Leadership - Provoke Media",
+      "summary": "Karen van Bergen Relinquishes Omnicom PR Group Leadership &nbsp;&nbsp; Provoke Media",
+      "image": "assets/images/generated/karen van bergen relinquishes omnicom pr group leadership provoke media.jpg",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk9aYmdpRk91QlVRY1dLTEZuOFFhRGJQNF8yWlBRZVBTVXV0d3ROWXpqeTJRaThkWlpHV3hXNVJra3hoMzlFZ2FCNXR0YVR0VmRXTThxalN6UHI1a056Ry1EczJjNGJyYjlXM0dRWmNXaU05SzEtTy1rancwSl9GSUJDYU9WTkRHYWdtT0JaSUtUblRXVElvcjloYw?oc=5",
+      "category": "advertising",
       "geo": "global",
-      "published_at": "2027-01-02T01:59:26+00:00",
+      "published_at": "2027-01-02T04:16:24+00:00",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
+        "Google News - Omnicom"
       ],
       "keywords": [],
-      "score": 0.2742,
+      "score": 0.2406,
       "signals": {
-        "score": 0.2742,
-        "recency": 0.19273575463482395,
+        "score": 0.2406,
+        "recency": 0.10653023519263193,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
-        "authority": 0.84,
+        "authority": 0.76,
         "engagement": 0.4
       },
       "ai_image_pending": false,
       "image_failure_reason": ""
     },
     {
-      "id": "the most anticipated movies of 2027",
-      "title": "The Most Anticipated Movies of 2027",
-      "summary": "Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new \u2018Lord of the Rings,' \u2018The Mummy,' 'Star Wars' and Superman films.",
-      "image": "assets/images/generated/the most anticipated movies of 2027.jpg",
-      "link": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
+      "id": "trump wildly accuses iran of wanting to drop aerosolized fentanyl on cities",
+      "title": "Trump Wildly Accuses Iran of Wanting To Drop \u2018Aerosolized Fentanyl\u2019 on Cities",
+      "summary": "President Donald Trump fired off a lengthy social media post shortly after the U.S.",
+      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/09/AP26142800727596-scaled.jpg",
+      "link": "https://www.mediaite.com/politics/trump-wildly-accuses-iran-of-wanting-to-drop-aerosolized-fentanyl-on-cities/",
       "category": "media",
       "geo": "global",
-      "published_at": "2027-01-01T15:00:00+00:00",
+      "published_at": "2027-01-02T00:36:52+00:00",
       "source_count": 1,
       "source_names": [
-        "The Hollywood Reporter"
+        "Mediaite"
       ],
-      "keywords": [
-        "film"
-      ],
-      "score": 0.2737,
+      "keywords": [],
+      "score": 0.2405,
       "signals": {
-        "score": 0.2737,
-        "recency": 0.030863086080316376,
-        "keyword_volume": 0.2,
+        "score": 0.2405,
+        "recency": 0.05789401599606629,
+        "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
         "engagement": 0.4
@@ -2706,225 +3138,13 @@
         "ET Retail"
       ],
       "keywords": [],
-      "score": 0.2729,
+      "score": 0.24,
       "signals": {
-        "score": 0.2729,
-        "recency": 0.21162982126650046,
+        "score": 0.24,
+        "recency": 0.07995663289961516,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.8,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "3 ways gta 6s shadow will shape game design in 2027 according to indie devs",
-      "title": "3 ways GTA 6\u2019s shadow will shape game design in 2027, according to indie devs",
-      "summary": "Indie developers predict a renewed appetite for single-player games and original ideas in 2027.",
-      "image": "https://cdn.mos.cms.futurecdn.net/igTRyjuckgTniRGoWm9N6D-1920-80.jpg",
-      "link": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-01T14:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Creative Bloq"
-      ],
-      "keywords": [
-        "game"
-      ],
-      "score": 0.2725,
-      "signals": {
-        "score": 0.2725,
-        "recency": 0.02612503834071371,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "netflixs new releases coming in january 2027",
-      "title": "Netflix\u2019s New Releases Coming in January 2027",
-      "summary": "Take a look at the movies and TV shows that are hitting the streaming service this month.",
-      "image": "assets/images/generated/netflixs new releases coming in january 2027.jpg",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T13:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [
-        "streaming"
-      ],
-      "score": 0.2715,
-      "signals": {
-        "score": 0.2715,
-        "recency": 0.022114367517480773,
-        "keyword_volume": 0.2,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "2026 in llms the year of tools in a loop",
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "Comments",
-      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T01:14:47+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2686,
-      "signals": {
-        "score": 0.2686,
-        "recency": 0.17025415091407278,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "why did wpp lsewpp win a global creative partnership without a pitch yahoo finance",
-      "title": "Why Did WPP (LSE:WPP) Win A Global Creative Partnership Without A Pitch? - Yahoo Finance",
-      "summary": "Why Did WPP (LSE:WPP) Win A Global Creative Partnership Without A Pitch?",
-      "image": "assets/images/generated/why did wpp lsewpp win a global creative partnership without a pitch yahoo finance.jpg",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXFnck5kUXR2Z3AtQ0IyVGVSMDhaa0t4V2o2Q0lKSVFiTlRwTHpaZjczcGxFMkozcmkxako5LUR6ZkY2NlM2S2c4MnJXQm8xSjlMdlFtSEd0RE1ZdkR1aUsyeUtfblNYVXJCRFNxOU1GWUlMSHVkQ0V2eFByV2Z3TFJIcHdUTVlzSDBoYnYtVlU?oc=5",
-      "category": "advertising",
-      "geo": "global",
-      "published_at": "2027-01-02T02:31:12+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Google News - WPP"
-      ],
-      "keywords": [],
-      "score": 0.2666,
-      "signals": {
-        "score": 0.2666,
-        "recency": 0.21051582838798347,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.76,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "small town trouble texas unexpectedly pulled from peacock bravo on demand",
-      "title": "\u2018Small Town Trouble: Texas\u2019 Unexpectedly Pulled From Peacock, Bravo On Demand",
-      "summary": "Small Town Trouble: Texas has gone missing.",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg",
-      "link": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-02T00:53:01+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Deadline"
-      ],
-      "keywords": [],
-      "score": 0.2661,
-      "signals": {
-        "score": 0.2661,
-        "recency": 0.16026510703972133,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "openaudible has been discontinued",
-      "title": "OpenAudible has been discontinued",
-      "summary": "Comments",
-      "image": "assets/images/generated/openaudible has been discontinued.jpg",
-      "link": "https://openaudible.org/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-02T00:52:42+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.266,
-      "signals": {
-        "score": 0.266,
-        "recency": 0.1601241950872236,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "trump wildly accuses iran of wanting to drop aerosolized fentanyl on cities",
-      "title": "Trump Wildly Accuses Iran of Wanting To Drop \u2018Aerosolized Fentanyl\u2019 on Cities",
-      "summary": "President Donald Trump fired off a lengthy social media post shortly after the U.S.",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2026/09/AP26142800727596-scaled.jpg",
-      "link": "https://www.mediaite.com/politics/trump-wildly-accuses-iran-of-wanting-to-drop-aerosolized-fentanyl-on-cities/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-02T00:36:52+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2643,
-      "signals": {
-        "score": 0.2643,
-        "recency": 0.1532343198222195,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "outperforming rusts hashmap with 300 lines of c",
-      "title": "Outperforming Rust's HashMap with 300 Lines of C",
-      "summary": "Comments",
-      "image": "https://fredric-cover.me/content/images/size/w1200/2026/12/CvsRust.jpeg",
-      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T23:40:58+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2588,
-      "signals": {
-        "score": 0.2588,
-        "recency": 0.1311957488815156,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -2944,36 +3164,10 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.255,
+      "score": 0.2369,
       "signals": {
-        "score": 0.255,
-        "recency": 0.11584954530595266,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "is there anything left in the dream of cold fusion",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "summary": "Comments",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T22:25:11+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2526,
-      "signals": {
-        "score": 0.2526,
-        "recency": 0.10629106368789021,
+        "score": 0.2369,
+        "recency": 0.04376953829182133,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -2996,10 +3190,10 @@
         "Deadline"
       ],
       "keywords": [],
-      "score": 0.2518,
+      "score": 0.2357,
       "signals": {
-        "score": 0.2518,
-        "recency": 0.10312581353279421,
+        "score": 0.2357,
+        "recency": 0.03896233888858371,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3022,10 +3216,10 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2505,
+      "score": 0.2352,
       "signals": {
-        "score": 0.2505,
-        "recency": 0.09790575076062791,
+        "score": 0.2352,
+        "recency": 0.03699012797667516,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3048,10 +3242,10 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2502,
+      "score": 0.2352,
       "signals": {
-        "score": 0.2502,
-        "recency": 0.09697196883412472,
+        "score": 0.2352,
+        "recency": 0.036637332428964095,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
@@ -3074,13 +3268,39 @@
         "Mediaite"
       ],
       "keywords": [],
-      "score": 0.2475,
+      "score": 0.2341,
       "signals": {
-        "score": 0.2475,
-        "recency": 0.08609406470594999,
+        "score": 0.2341,
+        "recency": 0.03252751188529691,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.84,
+        "engagement": 0.4
+      },
+      "ai_image_pending": false,
+      "image_failure_reason": ""
+    },
+    {
+      "id": "why did wpp lsewpp win a global creative partnership without a pitch yahoo finance",
+      "title": "Why Did WPP (LSE:WPP) Win A Global Creative Partnership Without A Pitch? - Yahoo Finance",
+      "summary": "Why Did WPP (LSE:WPP) Win A Global Creative Partnership Without A Pitch?",
+      "image": "assets/images/generated/why did wpp lsewpp win a global creative partnership without a pitch yahoo finance.jpg",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXFnck5kUXR2Z3AtQ0IyVGVSMDhaa0t4V2o2Q0lKSVFiTlRwTHpaZjczcGxFMkozcmkxako5LUR6ZkY2NlM2S2c4MnJXQm8xSjlMdlFtSEd0RE1ZdkR1aUsyeUtfblNYVXJCRFNxOU1GWUlMSHVkQ0V2eFByV2Z3TFJIcHdUTVlzSDBoYnYtVlU?oc=5",
+      "category": "advertising",
+      "geo": "global",
+      "published_at": "2027-01-02T02:31:12+00:00",
+      "source_count": 1,
+      "source_names": [
+        "Google News - WPP"
+      ],
+      "keywords": [],
+      "score": 0.2339,
+      "signals": {
+        "score": 0.2339,
+        "recency": 0.07953575119633101,
+        "keyword_volume": 0.0,
+        "source_signal": 0.2,
+        "authority": 0.76,
         "engagement": 0.4
       },
       "ai_image_pending": false,
@@ -3100,637 +3320,13 @@
         "Google News - Omnicom"
       ],
       "keywords": [],
-      "score": 0.2472,
+      "score": 0.2266,
       "signals": {
-        "score": 0.2472,
-        "recency": 0.1328951995816766,
+        "score": 0.2266,
+        "recency": 0.05020961896335167,
         "keyword_volume": 0.0,
         "source_signal": 0.2,
         "authority": 0.76,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "watch joe rogans comedian guest confidently predicts trumps cuba strikes to doubtful host 10 days before it actually happened",
-      "title": "WATCH: Joe Rogan\u2019s Comedian Guest Confidently Predicts Trump\u2019s Cuba Strikes to Doubtful Host 10 Days Before It Actually Happened",
-      "summary": "Joe Rogan released an episode of his podcast where his guest confidently predicted Trump's Cuba strikes more than a week before they actually happened.",
-      "image": "assets/images/generated/watch joe rogans comedian guest confidently predicts trumps cuba strikes to doubtful host 10 days before it actually happened.jpg",
-      "link": "https://www.mediaite.com/media/podcasts/watch-joe-rogans-comedian-guest-confidently-predicts-trumps-cuba-strikes-to-doubtful-host-10-days-before-it-actually-happened/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T20:32:24+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2454,
-      "signals": {
-        "score": 0.2454,
-        "recency": 0.07770302418150082,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the 1931 joy of cookings epub is ready for your phone or ereader",
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "summary": "Comments",
-      "image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T20:14:16+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2445,
-      "signals": {
-        "score": 0.2445,
-        "recency": 0.07388603270857975,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "technical issues leave inoperable tesla cybercabs blocking roads across the country on nye",
-      "title": "Technical Issues Leave Inoperable Tesla Cybercabs Blocking Roads Across the Country on NYE",
-      "summary": "Tesla Cybercabs ran into a litany of issues of New Year's Eve that resulted in them being stranded on the road in multiple cities across the country.",
-      "image": "https://am11.mediaite.com/med/cnt/uploads/2027/01/Screenshot-2027-01-01-at-2-20-46-PM.jpg",
-      "link": "https://www.mediaite.com/media/tech/technical-issues-leave-inoperable-tesla-cybercabs-blocking-roads-across-the-country-on-nye/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T19:32:24+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2424,
-      "signals": {
-        "score": 0.2424,
-        "recency": 0.06577418993837389,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "probe underway as eight hurt after box truck explodes in new york citys east village",
-      "title": "Probe Underway As Eight Hurt After Box Truck Explodes in New York City\u2019s East Village",
-      "summary": "Nearly a dozen people were hurt Friday when a box truck exploded in the East Village, blowing out nearby windows and leaving a widespread debris field.",
-      "image": "https://www.mediaite.com/wp-content/uploads/2027/01/Fox-News-Live-1-29-43-pm-2027-01-01-0.jpg",
-      "link": "https://www.mediaite.com/media/news/probe-underway-as-eight-hurt-after-box-truck-explodes-in-new-york-citys-east-village/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T19:08:11+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2414,
-      "signals": {
-        "score": 0.2414,
-        "recency": 0.06149519198716494,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "tell hn travis ci shutting down by july 2027",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "Comments",
-      "image": "assets/images/generated/tell hn travis ci shutting down by july 2027.jpg",
-      "link": "https://news.ycombinator.com/item?id=51150413",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T18:48:35+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2406,
-      "signals": {
-        "score": 0.2406,
-        "recency": 0.05823663058458753,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "whose grandmas are these viral vid show happy trio accidentally breaking into a strangers home",
-      "title": "\u2018Whose Grandmas Are These?\u2019 Viral Vid Show Happy Trio Accidentally Breaking Into a Stranger\u2019s Home",
-      "summary": "A trio of delightful grandmas are going viral after they accidentally trespassed and entered a stranger's home in Beaumont, Texas, just outside Houston.",
-      "image": "assets/images/generated/whose grandmas are these viral vid show happy trio accidentally breaking into a strangers home.jpg",
-      "link": "https://www.mediaite.com/media/weird/whose-grandmas-are-these-viral-vid-show-happy-trio-accidentally-breaking-into-a-strangers-home/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T18:42:22+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2403,
-      "signals": {
-        "score": 0.2403,
-        "recency": 0.05723960361635457,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "ask hn print magazines worth supporting",
-      "title": "Ask HN: Print magazines worth supporting?",
-      "summary": "Comments",
-      "image": "assets/images/generated/ask hn print magazines worth supporting.jpg",
-      "link": "https://news.ycombinator.com/item?id=51149801",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T18:06:48+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.239,
-      "signals": {
-        "score": 0.239,
-        "recency": 0.051854915548231933,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "marco rubio lets loose at trumps maralago new years bash as thousands of americans are stranded in cuba",
-      "title": "Marco Rubio Lets Loose At Trump\u2019s Mar-a-Lago New Year\u2019s Bash \u2014 As Thousands of Americans Are Stranded in Cuba",
-      "summary": "Secretary of State Marco Rubio indulged in a little holiday levity at President Trump's Mar-a-Lago party -- while thousands of Americans were stranded in Cuba.",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2027/01/marco-partying-sergio-gor.jpg",
-      "link": "https://www.mediaite.com/media/entertainment/marco-rubio-lets-loose-at-trumps-mar-a-lago-new-years-bash-as-thousands-of-americans-are-stranded-in-cuba/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T17:53:42+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2385,
-      "signals": {
-        "score": 0.2385,
-        "recency": 0.05000189199127272,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "trellis3",
-      "title": "TRELLIS.3",
-      "summary": "Comments",
-      "image": "assets/images/generated/trellis3.jpg",
-      "link": "https://microsoft.github.io/TRELLIS.3/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T17:06:58+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.237,
-      "signals": {
-        "score": 0.237,
-        "recency": 0.043914564468726734,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "spacs are back and robot makers are lining up to use them",
-      "title": "SPACs are back, and robot makers are lining up to use them",
-      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
-      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "category": "technology",
-      "geo": "global",
-      "published_at": "2027-01-01T17:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "keywords": [],
-      "score": 0.2368,
-      "signals": {
-        "score": 0.2368,
-        "recency": 0.04307290641019108,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the kernel is optional running wifi drivers in userspace video",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "summary": "Comments",
-      "image": "https://static.media.ccc.de/media/congress/2026/2663-c441969b-a2cf-5dca-943e-acc8c7b527b6_preview.jpg",
-      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T16:58:18+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2367,
-      "signals": {
-        "score": 0.2367,
-        "recency": 0.04286998606892068,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "aspen marketing yespressio",
-      "title": "Aspen Marketing - yespress.io",
-      "summary": "Aspen Marketing &nbsp;&nbsp; yespress.io",
-      "image": "assets/images/generated/aspen marketing yespressio.jpg",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zd2ZWWE1TREZSZ0U3TWhzZHFLOUlXaVIzX0FCMmozX3NDSG4xTlhOOWRubDVVN0dWNExJRFNkSThqT1FfdGZyWDZUMA?oc=5",
-      "category": "advertising",
-      "geo": "global",
-      "published_at": "2027-01-01T21:25:10+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Google News - Publicis Groupe"
-      ],
-      "keywords": [],
-      "score": 0.2365,
-      "signals": {
-        "score": 0.2365,
-        "recency": 0.08996927759023134,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.76,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "us intelligence chiefs warn congress of cubas growing drone capabilities in new letter",
-      "title": "U.S. Intelligence Chiefs Warn Congress of Cuba\u2019s \u2018Growing Drone Capabilities\u2019 In New Letter",
-      "summary": "The five-page letter signed by the top U.S.",
-      "image": "https://am13.mediaite.com/med/cnt/uploads/2027/01/AP26362618755223.jpg",
-      "link": "https://www.mediaite.com/media/news/u-s-intelligence-chiefs-warn-congress-of-cubas-growing-drone-capabilities-in-new-letter/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T16:37:30+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2361,
-      "signals": {
-        "score": 0.2361,
-        "recency": 0.040463250935075794,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "newer claude seems more willing to implement user tracking",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "summary": "Comments",
-      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T16:38:30+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2361,
-      "signals": {
-        "score": 0.2361,
-        "recency": 0.040575805107206174,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "bring it on fckers democratic state rep tears into fascist pricks in trump admin over communist control act",
-      "title": "\u2018Bring It On F*ckers\u2019: Democratic State Rep. Tears Into \u2018Fascist Pricks\u2019 in Trump Admin Over Communist Control Act",
-      "summary": "Enrique Sanchez, a Rhode Island state representative and Democratic Party politician, lashed out at President Donald Trump on Thursday.",
-      "image": "https://am12.mediaite.com/med/cnt/uploads/2027/01/EnriqueSanchez-scaled.jpg",
-      "link": "https://www.mediaite.com/politics/bring-it-on-fckers-democratic-state-rep-tears-into-fascist-pricks-in-trump-admin-over-communist-control-act/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T15:41:13+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Mediaite"
-      ],
-      "keywords": [],
-      "score": 0.2347,
-      "signals": {
-        "score": 0.2347,
-        "recency": 0.03460684812884153,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "what if the bottleneck is software demand not supply",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "Comments",
-      "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T15:43:02+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.2347,
-      "signals": {
-        "score": 0.2347,
-        "recency": 0.034781925914039044,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "npci extends upi market share cap deadline december transactions hit record 2585 cr",
-      "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
-      "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to&#8230",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg",
-      "link": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T15:28:42+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Inc42"
-      ],
-      "keywords": [],
-      "score": 0.2344,
-      "signals": {
-        "score": 0.2344,
-        "recency": 0.03342429620298571,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "the great authors weve lost to social media",
-      "title": "The Great Authors We\u2019ve Lost to Social Media",
-      "summary": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
-      "image": "assets/images/generated/the great authors weve lost to social media.jpg",
-      "link": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/",
-      "category": "media",
-      "geo": "global",
-      "published_at": "2027-01-01T15:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "The Hollywood Reporter"
-      ],
-      "keywords": [],
-      "score": 0.2337,
-      "signals": {
-        "score": 0.2337,
-        "recency": 0.030863086080316376,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "4 things i wont do with vendors in 2027 no logins no annual contracts no trust until you prove it and no get on the phone",
-      "title": "4 Things I Won\u2019t Do With Vendors in 2027: No Logins, No Annual Contracts, No Trust Until You Prove It, and No \u201cGet on the Phone\u201d",
-      "summary": "The 2027 vendor budget at SaaStr is set, and it looks very different from last year&#8217;s.",
-      "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/2027-scaled.jpg?resize=1000%2C560&#038;quality=70&#038;ssl=1",
-      "link": "https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T15:00:01+00:00",
-      "source_count": 1,
-      "source_names": [
-        "SaaStr"
-      ],
-      "keywords": [],
-      "score": 0.2337,
-      "signals": {
-        "score": 0.2337,
-        "recency": 0.030864514959969842,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "with up to 400 off at creality 2027 is the year to finally take up 3d printing",
-      "title": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing",
-      "summary": "The Creality New Year Sale has 3D printer deals from just $189.",
-      "image": "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-1920-80.jpg",
-      "link": "https://www.creativebloq.com/deals/with-up-to-usd400-off-at-creality-2027-is-the-year-to-finally-take-up-3d-printing",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-01T15:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Creative Bloq"
-      ],
-      "keywords": [],
-      "score": 0.2337,
-      "signals": {
-        "score": 0.2337,
-        "recency": 0.030863086080316376,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "show hn ooopsie outoforder pipeline simulator and interactive explorer",
-      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "summary": "Comments",
-      "image": "https://ooopsie.dev/preview.png",
-      "link": "https://ooopsie.dev/",
-      "category": "startup",
-      "geo": "global",
-      "published_at": "2027-01-01T13:29:19+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "keywords": [],
-      "score": 0.232,
-      "signals": {
-        "score": 0.232,
-        "recency": 0.02399061462058833,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "sketchbook showcase ballpoint drawings help this artist define his vision before moving to digital tools",
-      "title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
-      "summary": "Andr\u00e9 Pelaes David finds strength in simplicity.",
-      "image": "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1920-80.jpg",
-      "link": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-01T13:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Creative Bloq"
-      ],
-      "keywords": [],
-      "score": 0.2315,
-      "signals": {
-        "score": 0.2315,
-        "recency": 0.022114367517480773,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "i want to be open to change not allow it to paralyze me new years resolutions with lauren wong lee",
-      "title": "'I want to be open to change, not allow it to paralyze me': New Year's resolutions with Lauren Wong Lee",
-      "summary": "Super Keen's creative director discusses leaving behind doom and gloom to welcome experimentation.",
-      "image": "https://cdn.mos.cms.futurecdn.net/yJssng4b5Yq3w4TNA2cipA-1920-80.jpg",
-      "link": "https://www.creativebloq.com/features/i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-years-resolutions-with-lauren-wong-lee",
-      "category": "brands",
-      "geo": "global",
-      "published_at": "2027-01-01T12:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Creative Bloq"
-      ],
-      "keywords": [],
-      "score": 0.2307,
-      "signals": {
-        "score": 0.2307,
-        "recency": 0.018719407961062084,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
-        "engagement": 0.4
-      },
-      "ai_image_pending": false,
-      "image_failure_reason": ""
-    },
-    {
-      "id": "3 claude skills every data scientist needs in 2027",
-      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
-      "summary": "A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.",
-      "image": "assets/images/generated/3 claude skills every data scientist needs in 2027.jpg",
-      "link": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
-      "category": "technology",
-      "geo": "global",
-      "published_at": "2027-01-01T12:00:00+00:00",
-      "source_count": 1,
-      "source_names": [
-        "Towards Data Science"
-      ],
-      "keywords": [],
-      "score": 0.2307,
-      "signals": {
-        "score": 0.2307,
-        "recency": 0.018719407961062084,
-        "keyword_volume": 0.0,
-        "source_signal": 0.2,
-        "authority": 0.84,
         "engagement": 0.4
       },
       "ai_image_pending": false,
